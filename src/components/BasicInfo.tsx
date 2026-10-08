@@ -32,6 +32,11 @@ export default function BasicInfo() {
             </div>
           )}
         </div>
+        {t('ratingChecked') && (
+          <p className="text-xs mt-4" style={{ color: 'var(--text-muted)' }}>
+            {t('ratingChecked')}
+          </p>
+        )}
       </div>
     </section>
   );

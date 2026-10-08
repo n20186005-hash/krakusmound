@@ -17,6 +17,7 @@ export async function generateMetadata({
   const selfUrl = locale === 'zh' ? zhUrl : locale === 'en' ? enUrl : locale === 'pl' ? plUrl : locale === 'ru' ? ruUrl : deUrl;
 
   return {
+    robots: { index: false, follow: false },
     alternates: {
       canonical: selfUrl,
       languages: {

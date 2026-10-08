@@ -4,70 +4,70 @@
     "description": "Откройте для себя Курган Крака (Kopiec Krakusa) – легендарный доисторический курган и панорамную смотровую площадку в Кракове (Малопольское воеводство). Бесплатно круглосуточно: карта, часы работы, транспорт."
   },
   "header": {
-    "home": "袚谢邪胁薪邪褟",
+    "home": "Главная",
     "stories": "Легенды",
     "facilities": "Удобства",
-    "gallery": "袚邪谢械褉械褟",
-    "reviews": "袨褌蟹褘胁褘",
-    "map": "袣邪褉褌邪",
-    "backToHome": "袙械褉薪褍褌褜褋褟 薪邪 谐谢邪胁薪褍褞",
-    "siteName": "Krakus Mound",
+    "gallery": "Галерея",
+    "reviews": "Отзывы",
+    "map": "Карта",
+    "backToHome": "Вернуться на главную",
+    "siteName": "Курган Крака",
     "faq": "FAQ"
   },
   "hero": {
     "title": "Курган Крака (Краков)",
     "subtitle": "Доисторический курган Кракова・Смотровая площадка и культурное наследие",
     "rating": "4.8",
-    "reviewCount": "11,297",
+    "reviewCount": "11,403",
     "hours": "Открыто круглосуточно",
     "openMaps": "Показать на карте",
     "imageSrc": "/gallery/krakus-mound-1.jpg",
     "imgAlt": "Курган Крака – доисторический курган в Кракове, Польша"
   },
   "intro": {
-    "title": "Discover Krakus Mound",
-    "description": "The moment you climb to the top of Krakus Mound, you'll be instantly moved by the primal and vast atmosphere. Unlike exquisite man-made monuments, this thousand-year-old earth mound sits quietly in the suburbs of Kraków, covered with grass and plants, with wind sweeping through the wild grass, carrying a profound sense of ancient history. I visited at dusk, when the entire mound is quiet and soothing, far from the hustle and bustle of the old town, surrounded by lush greenery, with views stretching outward.\n\nWalking slowly along the gentle slope trail to the summit, the entire city of Kraków unfolds before your eyes, with continuous red-roofed old town, winding river and distant mountains complementing each other, with transparent and healing views. There aren't many people on the mound, with occasional visitors walking quietly and waiting for sunset, no commercial stalls, only pure natural wilderness and ancient ruins.\n\nHere hides the oldest legend of the city. Every inch of rammed earth under your feet bears the traces left by prehistoric civilization. Standing at the top of the highland and looking into the distance, you can feel the mysterious atmosphere of ancient legends while overlooking the daily life of the modern city, where ancient and modern gently intersect.\n\nWhen the sunset slowly descends, warm yellow light spreads across the entire wilderness, the outline of the mound becomes soft and long, and the city tone becomes gentle and hazy. At this moment, you'll understand why locals prefer to come here to relax. The ancient mound is not just a historical site, but also the quietest viewing secret and spiritual sanctuary of the city. Посещая Курган Крака, вы легко осмотрите и другие достопримечательности поблизости – легендарный Курган Ванды и Фабрику Шиндлера, оба в районе Подгуже.",
+    "title": "Откройте для себя Курган Крака",
+    "description": "Тот момент, когда вы поднимаетесь на вершину Кургана Крака, сразу поражает своей первозданной и необъятной атмосферой. В отличие от изысканных рукотворных памятников, этот древний земляной курган тихо возвышается на окраине Кракова, поросший травой и растениями, по которым гуляет ветер, хранящий дыхание глубокой старины. Курган открыт круглосуточно и редко переполнен — это идеальное место для спокойной прогулки и встречи заката. С вершины открывается панорама всего города: красные крыши Старого города, извивающаяся Висла и дальние холмы. Здесь нет торговых палаток — только открытые зелёные пространства и древнее земляное сооружение, где миф о возникновении города встречается с повседневностью. По соседству можно совместить посещение других достопримечательностей Подгуже, а также второго великого доисторического кургана города — Кургана Ванды, что расположен в районе Нова-Хута, — и Фабрики Шиндлера.",
     "visitGuide": {
-      "title": "Visit Tips",
+      "title": "Советы по посещению",
       "items": [
-        "Recommended to visit at dusk for panoramic city views and beautiful light",
-        "Sunset is the best time to visit with fewer tourists and excellent experience",
-        "Public area of Krakus Mound is free, no entrance fee, no viewing platform charge",
-        "Wear, be careful of wet and muddy roads after rain"
+        "Приходите в сумерках, чтобы увидеть панораму города в красивом свете",
+        "Лучшее время для посещения — закат: меньше туристов и прекрасные впечатления",
+        "Общественная зона Кургана Крака бесплатна, входа нет, платы за смотровую площадку тоже",
+        "Носите нескользящую удобную обувь; после дождя тропы мокрые и грязные"
       ]
     },
     "alsoKnownAs": {
-      "title": "Highlights",
+      "title": "Главные особенности",
       "items": [
-        "One of the oldest prehistoric artificial mounds in Poland",
-        "Core site of Kraków city origin legend",
-        "Important prehistoric civilization relic in Central Europe",
-        "Excellent viewpoint overlooking Kraków old town"
+        "Один из древнейших искусственных курганов Польши",
+        "Ключевое место легенды о возникновении Кракова",
+        "Важный доисторический памятник Центральной Европы",
+        "Отличная смотровая площадка с видом на Старый город"
       ]
     }
   },
   "knowledge": {
-    "title": "The Charm of Krakus Mound",
+    "title": "Очарование Кургана Крака",
     "sections": [
       {
         "id": "history",
-        "title": "Millennium Mound History",
-        "content": "The construction of Krakus Mound can be traced back to the prehistoric Iron Age, built by ancient Slavic tribes through rammed earth stacking, with a history of more than two thousand years. Legend has it that this is the burial place of Krakus, the founding king of Kraków. Since ancient times, it has been endowed with sacred significance and served as a sanctuary for tribal sacrifices and ritual gatherings. During the medieval period, the mound was recorded in local historical records and became a landmark of Kraków territory,。In modern times, the surrounding area has been planned as public green space, with walking trails and leisure facilities improved, opening to tourists under the premise of completely protecting the original appearance of the site. After thousands of years of wind and rain erosion and vegetation changes, this primitive mound has been well preserved to this day, without large-scale artificial transformation, completely retaining the ancient style. It witnesses Kraków's growth from tribal settlement to famous Central European city, carrying multiple historical significance of mythology, burial, and sacrifice, and is a rare prehistoric living site in Poland."
+        "title": "История тысячелетнего кургана",
+        "content": "Происхождение Кургана Крака до конца не ясно. Археологические исследования обычно датируют его примерно VI–X веками нашей эры, а его изначальное назначение остаётся предметом споров — традиция связывает его с могилой Кракуса, легендарного основателя Кракова, хотя также предлагались ритуальные и астрономические версии. Средневековые хронисты (Винценты Кадлубек и Ян Длугош) записали предание о царском погребении, что придало холму сакральный характер.\n\nВ новое время окружающее пространство было превращено в общественную зелёную зону, проложены пешеходные дорожки и зоны отдыха; памятник открыли для посетителей, сохранив его первоначальный облик. Курган пережил столетия почти нетронутым, без крупных перестроек.\n\nЭто редкий живой доисторический памятник Кракова, несущий многослойный смысл мифа, погребения и ритуала, и сопровождающий долгий путь города от племенного поселения до центральноевропейской столицы."
       },
       {
         "id": "architecture",
-        "title": "Architectural Features",
-        "content": "The whole is a huge artificial rammed earth mountain, with round and regular shape, flat and open mountaintop. You can overlook Kraków city and Vistula River valley 360 degrees from the top. The mound is surrounded by natural green space, forest trails and memorial pieces, with strong wilderness atmosphere, where nature and ancient ruins are integrated. Simple prehistoric rammed earth architectural style, without complicated artificial decoration, mainly native vegetation, open highland, and primitive mound, the whole is primitive and simple, full of ancient mysterious atmosphere."
+        "title": "Архитектурные особенности",
+        "content": "В целом это огромный искусственно насыпанный земляной холм округлой правильной формы с плоской открытой вершиной. С вершины на 360 градусов открывается вид на Краков и долину Вислы. Курган окружён естественной зеленью, лесными тропами и памятными знаками, создавая атмосферу дикой природы, где природа сливается с древними руинами. Простой доисторический стиль утрамбованной земли без сложного декора, с преимущественно местной растительностью и открытым плато, выглядит первозданно и полон древней таинственности."
       },
       {
         "id": "culture",
-        "title": "Cultural Value",
-        "content": "According to legend, it is the burial place of Krakus, the founder of Kraków legend. Since ancient times, it has been a place for sacrifice, gathering and traditional festival celebrations. It carries the ancient mythology and folk culture of the Slavic nation. Nowadays, it is a niche highland for locals to hike, relax and watch sunset, with both historical mystery and natural leisure value. Small cultural activities and traditional festival ceremonies are held all year round, making it one of the most mysterious cultural sites in Kraków."
+        "title": "Культурная ценность",
+        "content": "Согласно легенде, это место погребения Кракуса, основателя краковской легенды. Испокон веков здесь совершались жертвоприношения, собрания и традиционные празднества. Курган несёт древнюю мифологию и народную культуру славянского народа. Ныне это тихий уголок для местных жителей — прогулки, отдых и встреча заката, сочетающие историческую тайну и природную ценность. В течение года проводятся небольшие культурные мероприятия и традиционные праздники, что делает курган одним из самых таинственных культурных мест Кракова."
       },
       {
         "id": "experience",
-        "title": "Core Experience",
-        "content": "The sunset moment is the highlight here. The warm orange sunset slowly descends, and the soft glow spreads across Kraków old town and river valley. The outline of the mound is wrapped in gentle light. The evening breeze is cool, and the city noise is isolated by the suburban green space. You don't need to deliberately find a viewing angle. The entire highland is an excellent view. Watching the sunset dye the sky quietly, you can understand the gentle and mysterious city temperament of Kraków."
+        "title": "Главное впечатление",
+        "content": "Кульминация здесь — момент заката. Тёплое оранжевое солнце медленно опускается, мягкий свет разливается над старым городом Кракова и долиной реки. Очертания кургана окутаны нежным светом. Вечерний ветер прохладен, а городской шум отгорожен пригородной зеленью. Не нужно специально искать ракурс — всё плато — отличный вид. Наблюдая, как закат неспешно окрашивает небо, вы постигаете мягкий и таинственный нрав города Кракова."
       }
     ]
   },
@@ -82,7 +82,8 @@
     "city": "Город",
     "cityValue": "Краков",
     "googleRating": "Рейтинг Google",
-    "googleRatingValue": "4.8 (11,297)",
+    "googleRatingValue": "4.8 (11,403)",
+    "ratingChecked": "Данные оценки проверены в октябре 2026 г.",
     "phone": "Phone",
     "phoneValue": "",
     "address": "Адрес",
@@ -104,177 +105,177 @@
     "tip": "Recommended to visit at off-peak dusk, more comfortable avoiding daytime crowds"
   },
   "tickets": {
-    "title": "Ticket Prices",
-    "outdoor": "Krakus Mound public area",
-    "outdoorPrice": "Free opening, free summit viewing, no entrance fee",
-    "lighthouse": "Surrounding small history exhibition hall & interpretation area",
-    "adults": "Adults",
-    "adultsPrice": "Separate payment, affordable price",
-    "students": "Students",
-    "studentsPrice": "Enjoy preferential policies",
-    "children": "Children",
-    "childrenPrice": "Subject to venue announcement",
-    "card": "Kraków City Tour Card",
-    "cardPrice": "Can deduct related venue fees, suitable for multi-point tours"
+    "title": "Вход и билеты",
+    "outdoor": "Территория Кургана Крака",
+    "outdoorPrice": "Бесплатный вход и бесплатная смотровая площадка на вершине — билет не нужен",
+    "lighthouse": "Рядом платные достопримечательности (например, музеи, выставки)",
+    "adults": "Взрослые",
+    "adultsPrice": "Сам курган бесплатен для посещения",
+    "students": "Студенты и школьники",
+    "studentsPrice": "Курган бесплатен; уточняйте платные площадки поблизости по официальным источникам",
+    "children": "Дети",
+    "childrenPrice": "Курган бесплатен для посещения",
+    "card": "Краковская туристическая карта",
+    "cardPrice": "Полезна для транспорта; для посещения кургана не требуется"
   },
   "transport": {
-    "title": "How to Get Here",
-    "airport": "From Kraków John Paul II International Airport",
-    "airportDesc": "Take city bus and tram to city center, transfer to south line public transport to mound area, about 35 minutes; airport rideshare and taxi are convenient, suitable for quick direct access with luggage.",
-    "selfDrive": "City Public Transport (Recommended)",
-    "selfDriveDesc": "From Kraków Central Railway Station, take tram and short-distance bus, arrive at scenic spot nearby station within 20 minutes, short walk to entrance, frequent public transport.",
-    "bus": "From Kraków Old Town Core Area",
-    "busDesc": "Walking or cycling are both feasible, along the suburbs greenland scenery is beautiful, suitable for short slow travel. City supports public cycling, mound foot has parking area, short-distance travel is very convenient.",
-    "intercity": "From Kraków Central Railway Station",
-    "intercityDesc": "Take tram and short-distance bus, arrive at scenic spot nearby station within 20 minutes, short walk to entrance, frequent public transport.",
-    "cycling": "Cycling/Public Bike",
-    "cyclingDesc": "City supports public cycling, mound foot has parking area, short-distance travel is very convenient. Recommended to buy Kraków public transport day ticket, unlimited tram and bus rides.",
-    "tips": "Travel Tips",
-    "tipsDesc": "Recommended to buy Kraków public transport day ticket, unlimited tram and bus rides, suitable for multi-point tours. From old town, you can walk along the river to the mountain, with rich riverside street scenes along the way."
+    "title": "Как добраться",
+    "airport": "Из аэропорта Краков имени Иоанна Павла II",
+    "airportDesc": "Сядьте на городской автобус и трамвай в центр, пересадитесь на южный общественный транспорт до кургана, около 35 минут; каршеринг и такси из аэропорта удобны для быстрой поездки с багажом.",
+    "selfDrive": "Городской общественный транспорт (рекомендуется)",
+    "selfDriveDesc": "С главного железнодорожного вокзала Кракова на трамвае и маршрутном автобусе до ближайшей остановки за 20 минут, короткая прогулка до входа; движение частое.",
+    "bus": "Из центральной части Старого города Кракова",
+    "busDesc": "Можно пешком или на велосипеде; вдоль пригородной зелени красивые виды, подходят для неспешных коротких прогулок. В городе есть общественные велопрокаты, у подножия кургана есть парковка — короткие поездки очень удобны.",
+    "intercity": "С главного железнодорожного вокзала Кракова",
+    "intercityDesc": "На трамвае и маршрутном автобусе до ближайшей остановки за 20 минут, короткая прогулка до входа; движение частое.",
+    "cycling": "Велосипед / городской прокат",
+    "cyclingDesc": "В городе есть общественные велопрокаты, у подножия кургана есть парковка — короткие поездки очень удобны. Рекомендуем купить дневной билет на транспорт Кракова с неограниченными поездками на трамваях и автобусах.",
+    "tips": "Советы по поездке",
+    "tipsDesc": "Рекомендуем купить дневной билет на транспорт Кракова с неограниченными поездками — удобно для посещения нескольких мест. От Старого города можно дойти пешком вдоль реки до холма, по пути — живописные набережные."
   },
   "route": {
-    "title": "Recommended Route",
-    "overview": "Recommended to depart at dusk, enter from the main trail at the foot of the mountain, slowly climb to the top along the gentle slope trail, overlooking the panoramic view of Kraków city in all directions; walk around the mountaintop platform, enjoy the surrounding wilderness and river valley scenery, then go down the mountain along the back mountain trail, walk in the surrounding forest green space, the whole journey is slow and relaxing, pure tour about 1 hour, with walking and relaxing can be extended to half a day.",
-    "supplementsTitle": "Travel Tips",
+    "title": "Рекомендуемый маршрут",
+    "overview": "Рекомендуем отправляться в сумерках: войдите по главной тропе у подножия, медленно поднимайтесь на вершину по пологой тропе, любуясь панорамой Кракова во все стороны; обойдите смотровую площадку, насладитесь окружающей дикой природой и видом на долину реки, затем спуститесь по задней тропе и прогуляйтесь по лесной зелени вокруг кургана. Вся прогулка спокойная и расслабляющая, около 1 часа чистого осмотра, с прогулкой и отдыхом — до полудня.",
+    "supplementsTitle": "Советы по посещению",
     "steps": [
-      "Arrive at the bus station around the mound, walk to the main entrance of the scenic spot at the foot of the mountain",
-      "Slowly walk up along the gentle uphill trail in the forest, enjoy the native grassland and natural vegetation along the way",
-      "Step by step to the top platform of Krakus Mound, stop to overlook the panoramic view of the entire Kraków city",
-      "Walk around the highland on the top of the mountain for a circle, shoot city distant view and wilderness scenery from multiple angles",
-      "Find a quiet corner at the edge of the platform, sit quietly and wait for sunset, feel the highland evening breeze and broad vision",
-      "Go down along the niche trail on the west side, walk through the quiet forest path, experience the natural quiet atmosphere",
-      "Walk on the green lawn outside the mound, feel the original ecological leisure environment in the suburbs",
-      "Walk back along the main road, connect with surrounding transportation, continue Kraków itinerary arrangement"
+      "Дойдите до остановки у кургана и направляйтесь к главному входу у подножия",
+      "Медленно поднимайтесь по пологой лесной тропе, любуясь местной растительностью по пути",
+      "Шаг за шагом — на вершинную площадку Кургана Крака, остановитесь полюбоваться панорамой всего Кракова",
+      "Обойдите плато по кругу, фотографируя город и дикую природу под разными углами",
+      "Найдите тихий уголок у края площадки, сядьте и дождитесь заката, почувствуйте вечерний ветер и простор",
+      "Спуститесь по боковой тропе с западной стороны, пройдите по тихой лесной дорожке",
+      "Прогуляйтесь по зелённому лугу у подножия, почувствуйте первозданную природу пригорода",
+      "Вернитесь по главной дороге, пересадитесь на транспорт и продолжите знакомство с Краковом"
     ],
     "supplements": [
-      "The slope surface of the mound is mainly grassland and dirt road, recommended to wear anti-slip comfortable shoes",
-      "Be careful of wet and muddy roads after rain, highland wind is strong, pay attention to wind protection in spring and autumn",
-      "Excavation, destruction of vegetation and earthwork are prohibited in the entire site, consciously protect prehistoric monuments",
-      "The site has no excessive commercial facilities, recommended to prepare drinking water in advance",
-      "The site is public green space, take good care of grass and plants, prohibit trampling greening and littering"
+      "Склон кургана — в основном травяной и грунтовый, носите нескользящую удобную обувь",
+      "После дождя тропы мокрые и грязные; на плато часто сильный ветер, весной и осенью тепло одевайтесь",
+      "На всей территории запрещены раскопки, повреждение растительности и земляных работ — берегите доисторический памятник",
+      "Коммерческих объектов почти нет; возьмите с собой воду",
+      "Территория — общественная зелёная зона; берегите траву и растения, не вытаптывайте газоны и не сорите"
     ]
   },
   "photoSpots": {
-    "title": "Photo Spots",
+    "title": "Фотолокации",
     "spots": [
       {
-        "name": "Mountaintop Central Platform",
-        "desc": "360-degree unobstructed view, shooting Kraków city panorama and river valley distant view, sunset masterpiece first choice"
+        "name": "Центральная площадка на вершине",
+        "desc": "Обзор на 360 градусов, панорама Кракова и долины реки, лучшее место для кадров на закате"
       },
       {
-        "name": "Mound Slope Grassland",
-        "desc": "Large area of wild grassland as foreground, matching distant city, atmospheric wilderness healing"
+        "name": "Травяной склон кургана",
+        "desc": "Большой массив дикой травы как передний план в сочетании с дальним городом — атмосферная природа"
       },
       {
-        "name": "West Side Downhill Trail",
-        "desc": "Sunset exclusive photo spot, backlight outlines mound outline, sunset scenery has great texture"
+        "name": "Спуск с западной стороны",
+        "desc": "Эксклюзивная точка для заката, контровой свет очерчивает силуэт кургана, красивая фактура вечернего света"
       },
       {
-        "name": "Forest Mountain Trail",
-        "desc": "Forest frame composition, creating niche secret style scenery picture"
+        "name": "Лесная горная тропа",
+        "desc": "Лесная рамка композиции, создаёт уединённый таинственный кадр"
       },
       {
-        "name": "Open Area Outside Mountain Foot",
-        "desc": "Long-distance shooting of the entire Krakus Mound complete shape and mountain body outline"
+        "name": "Открытая зона у подножия",
+        "desc": "Съёмка всего кургана целиком и его формы с дальнего расстояния"
       }
     ],
-    "tips": "Photography Tips",
-    "tipsContent": "Highland has no shelter, strong ultraviolet rays during the day, take good sun protection measures. Drone flight is prohibited in the entire area, abide by cultural relic protection management regulations. Few tourists in the site, easy to shoot empty mirror masterpieces. Autumn and winter vegetation is withered, monument atmosphere is stronger, suitable for retro and niche style shooting."
+    "tips": "Советы по фотосъёмке",
+    "tipsContent": "На плато нет укрытия, днём сильное ультрафиолетовое излучение — защищайтесь от солнца. Полёты дронов на всей территории запрещены, соблюдайте правила охраны памятников. Мало туристов, легко сделать кадры без людей. Осенью и зимой растительность увядает, атмосфера памятника сильнее — подходит для ретро и авторских съёмок."
   },
   "hotels": {
-    "title": "Accommodation",
+    "title": "Проживание",
     "hotels": [
       {
-        "name": "Quiet Accommodation on Kraków Old Town Edge (Noble Not Expensive)",
-        "desc": "Convenient travel, quiet and livable, short-distance bus can reach mound scenic spot, outstanding cost performance",
-        "price": "Price varies by season"
+        "name": "Тихое жильё у края Старого города (благородно и недорого)",
+        "desc": "Удобная транспортная связь, тихо и комфортно, до кургана можно доехать на маршрутке, отличное соотношение цены и качества",
+        "price": "Цена зависит от сезона"
       },
       {
-        "name": "Riverside Modern Minimalist Residence (Design Choice)",
-        "desc": "Broad vision, perfect transportation, taking into account playing and rest experience, suitable for design lovers",
-        "price": "Price varies by season"
+        "name": "Современное минималистичное жильё у реки (для ценителей дизайна)",
+        "desc": "Широкий вид, отличная транспортная связь, сочетает досуг и отдых, подходит для любителей дизайна",
+        "price": "Цена зависит от сезона"
       },
       {
-        "name": "Old Town Retro Courtyard Accommodation (Characteristic Experience)",
-        "desc": "European old building renovation, deeply feel Kraków Central European old town customs, strong atmosphere",
-        "price": "Price varies by season"
+        "name": "Старогородский дворик в ретро-стиле (особый опыт)",
+        "desc": "Реконструкция европейского старинного здания, глубокое погружение в атмосферу центральноевропейского старого города Кракова",
+        "price": "Цена зависит от сезона"
       },
       {
-        "name": "High Cost Performance Accommodation Along Suburban Transportation (Budget Choice)",
-        "desc": "Convenient public transport, lower travel cost, complete facilities, suitable for free travel tourists with limited budget",
-        "price": "Price varies by season"
+        "name": "Недорогое жильё вдоль пригородного транспорта (бюджетный выбор)",
+        "desc": "Удобный общественный транспорт, меньше расходы на поездку, полная инфраструктура, подходит для путешественников с ограниченным бюджетом",
+        "price": "Цена зависит от сезона"
       }
     ],
-    "supplements": "Accommodation Tips",
-    "supplementsContent": "Kraków overall public security is excellent, suburban area travel safety is stable. Accommodation prices will rise during tourism peak season, recommended to plan and book in advance. Prioritize choosing lots along old town to mound, convenient round-trip travel, can simultaneously connect old town attractions and prehistoric mound ruins."
+    "supplements": "Советы по проживанию",
+    "supplementsContent": "В целом в Кракове безопасно, пригородные районы тоже спокойные. В высокий сезон цены на жильё растут — планируйте и бронируйте заранее. Выбирайте места между Старым городом и курганом для удобных поездок туда и обратно, чтобы совместить старогородские достопримечательности и доисторические курганы."
   },
   "gallery": {
-    "title": "Photo Gallery",
-    "subtitle": "Krakus Mound Prehistoric Ruins & Kraków Panoramic Scenery",
+    "title": "Фотогалерея",
+    "subtitle": "Курган Крака: доисторические руины и панорамы Кракова",
     "captions": [
-      "Krakus Mound Panoramic View",
-      "Kraków Old Town Distant View",
-      "Vistula River Valley",
-      "Mound Top Platform",
-      "Forest Trail",
-      "Mound Sunset",
-      "Kraków City Panorama",
-      "Green Lawn"
+      "Панорама Кургана Крака",
+      "Вид на Старый город Кракова издалека",
+      "Долина Вислы",
+      "Площадка на вершине",
+      "Лесная тропа",
+      "Закат на кургане",
+      "Городская панорама Кракова",
+      "Зелёный луг"
     ],
-    "showAll": "Show all photos",
-    "viewAll": "View more photos on Google Maps",
+    "showAll": "Показать все фото",
+    "viewAll": "Смотреть больше фото на Google Maps",
     "photos": [
       {
         "src": "/gallery/krakus-mound-1.jpg",
-        "alt": "Krakus Mound Panoramic View"
+        "alt": "Панорама Кургана Крака"
       },
       {
         "src": "/gallery/krakus-mound-2.jpg",
-        "alt": "Kraków Old Town Distant View"
+        "alt": "Вид на Старый город Кракова издалека"
       },
       {
         "src": "/gallery/krakus-mound-3.jpg",
-        "alt": "Vistula River Valley"
+        "alt": "Долина Вислы"
       },
       {
         "src": "/gallery/krakus-mound-4.jpg",
-        "alt": "Mound Top Platform"
+        "alt": "Площадка на вершине"
       },
       {
         "src": "/gallery/krakus-mound-5.jpg",
-        "alt": "Forest Trail"
+        "alt": "Лесная тропа"
       },
       {
         "src": "/gallery/krakus-mound-6.jpg",
-        "alt": "Mound Sunset"
+        "alt": "Закат на кургане"
       },
       {
         "src": "/gallery/krakus-mound-7.jpg",
-        "alt": "Kraków City Panorama"
+        "alt": "Городская панорама Кракова"
       },
       {
         "src": "/gallery/krakus-mound-8.jpg",
-        "alt": "Green Lawn"
+        "alt": "Зелёный луг"
       },
       {
         "src": "/gallery/krakus-mound-9.jpg",
-        "alt": "Mound Panorama"
+        "alt": "Панорама кургана"
       },
       {
         "src": "/gallery/krakus-mound-10.jpg",
-        "alt": "Vistula River"
+        "alt": "Висла"
       },
       {
         "src": "/gallery/krakus-mound-11.jpg",
-        "alt": "Kraków Scenery"
+        "alt": "Виды Кракова"
       },
       {
         "src": "/gallery/krakus-mound-12.jpg",
-        "alt": "Mound Silhouette"
+        "alt": "Силуэт кургана"
       },
       {
         "src": "/gallery/krakus-mound-13.jpg",
-        "alt": "Nature Scenery"
+        "alt": "Природный пейзаж"
       }
     ],
     "mapsUrl": "https://maps.app.goo.gl/nKLB2UWiMWqCKgoV8"
@@ -354,36 +355,11 @@
     "note": "Примечание об источниках: легенды, традиции и исторические сведения относятся к разным категориям — мы стараемся помечать их соответствующим образом. Что касается датировки, размеров и состояния памятника, опирайтесь на информационные таблички у кургана и официальные источники краковского туризма."
   },
   "reviews": {
-    "title": "Visitor Reviews",
-    "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
-    "moreReviews": "View more reviews on Google Maps",
+    "title": "Отзывы посетителей",
+    "declaration": "Отзывы можно посмотреть через Google Maps (внешняя ссылка).",
+    "moreReviews": "Смотреть больше отзывов на Google Maps",
     "moreReviewsUrl": "https://maps.app.goo.gl/nKLB2UWiMWqCKgoV8",
-    "items": [
-      {
-        "name": "Traveler Xiaoya",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "The most unforgettable place in Kraków! Standing on the mound watching sunset, the entire old town is dyed golden, too romantic. The atmosphere of locals walking on the grass slope is also super great."
-      },
-      {
-        "name": "Photography Enthusiast Ajie",
-        "date": "March 2026",
-        "rating": 5,
-        "text": "Photography holy land! Every angle is postcard-level scenery. Evening light is most beautiful, recommended to occupy good photo spot in advance."
-      },
-      {
-        "name": "European Backpacker Marek",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "Excellent place to escape crowds! Sat on the mound for an afternoon, watching clouds roll, too healing. Vistula River and city distant view are particularly beautiful."
-      },
-      {
-        "name": "Literary Youth Anna",
-        "date": "January 2026",
-        "rating": 5,
-        "text": "Compared to popular attractions, I prefer here. No overdevelopment, only quiet integration of nature and history. Mound and trails are very atmospheric."
-      }
-    ]
+    "items": []
   },
   "weather": {
     "title": "Погода сейчас и прогноз для кургана Крака",
@@ -472,13 +448,13 @@
         "url": "https://krakow.travel/"
       }
     ],
-    "disclaimer": "This website is an independent third-party tourist information project. We are not affiliated with the local government or any other official institutions.",
+    "disclaimer": "Этот сайт — независимый туристический информационный проект третьей стороны. Мы не связаны с местными властями или какими-либо официальными учреждениями.",
     "siteName": "Krakus Mound",
     "photoCredit": "Все фотографии, представленные на этом сайте, принадлежат их авторам."
   },
   "officialManagement": {
-    "title": "About Krakus Mound",
-    "text": "Krakus Mound is one of the most important prehistoric cultural heritages in Kraków, and also a precious cultural site in Poland.\n\nAs the core landmark of Kraków city origin legend, Krakus Mound has witnessed more than two thousand years of changes and civilization evolution. Today, the scenic area is open to the public free of charge, offering an excellent destination for exploring Kraków prehistoric civilization and panoramic viewing, and an important window for visitors worldwide to experience Central European ancient cultural charm."
+    "title": "О Кургане Крака",
+    "text": "Курган Крака — одно из важнейших доисторических культурных наследий Кракова и драгоценный культурный памятник Польши.\n\nКак ключевой символ легенды о возникновении Кракова, Курган Крака отражает века перемен и цивилизационной эволюции. Сегодня территория бесплатно открыта для публики и предлагает отличное место для знакомства с доисторической цивилизацией Кракова и панорамными видами — важное окно для путешественников со всего мира, чтобы ощутить древнее очарование Центральной Европы."
   },
   "privacy": {
     "title": "Политика конфиденциальности",

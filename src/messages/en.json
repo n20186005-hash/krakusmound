@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Krakus Mound (Kraków) – Visitor Guide & Location",
-    "description": "Discover Krakus Mound (Kopiec Krakusa), the prehistoric burial mound and panoramic viewpoint in Kraków, Lesser Poland Voivodeship. Free 24/7; map, opening hours, transport and travel tips."
+    "title": "Krakus Mound (Kopiec Krakusa) – Sunset & Visit Guide",
+    "description": "Plan your visit to Krakus Mound in Kraków. Find free entry information, directions, sunset viewpoints, history, photos and practical travel tips."
   },
   "header": {
     "siteName": "Krakus Mound",
@@ -18,7 +18,7 @@
     "title": "Krakus Mound (Kraków)",
     "subtitle": "Kraków Prehistoric Burial Mound・Panoramic Viewpoint & Cultural Heritage",
     "rating": "4.8",
-    "reviewCount": "11,297",
+    "reviewCount": "11,403",
     "hours": "Open 24/7",
     "openMaps": "View Location",
     "imageSrc": "/gallery/krakus-mound-1.jpg",
@@ -26,7 +26,7 @@
   },
   "intro": {
     "title": "Discover Krakus Mound",
-    "description": "The moment you climb to the top of Krakus Mound, you'll be instantly moved by the primal and vast atmosphere. Unlike exquisite man-made monuments, this thousand-year-old earth mound sits quietly in the suburbs of Kraków, covered with grass and plants, with wind sweeping through the wild grass, carrying a profound sense of ancient history. I visited at dusk, when the entire mound is quiet and soothing, far from the hustle and bustle of the old town, surrounded by lush greenery, with views stretching outward.\n\nWalking slowly along the gentle slope trail to the summit, the entire city of Kraków unfolds before your eyes, with continuous red-roofed old town, winding river and distant mountains complementing each other, with transparent and healing views. There aren't many people on the mound, with occasional visitors walking quietly and waiting for sunset, no commercial stalls, only pure natural wilderness and ancient ruins.\n\nHere hides the oldest legend of the city. Every inch of rammed earth under your feet bears the traces left by prehistoric civilization. Standing at the top of the highland and looking into the distance, you can feel the mysterious atmosphere of ancient legends while overlooking the daily life of the modern city, where ancient and modern gently intersect.\n\nWhen the sunset slowly descends, warm yellow light spreads across the entire wilderness, the outline of the mound becomes soft and long, and the city tone becomes gentle and hazy. At this moment, you'll understand why locals prefer to come here to relax. The ancient mound is not just a historical site, but also the quietest viewing secret and spiritual sanctuary of the city. When visiting Krakus Mound, you can easily explore surrounding landmarks and points of interest, including the legendary Wanda Mound (Kopiec Wandy) and Oskar Schindler’s Enamel Factory, both in the same Podgórze district.",
+    "description": "The moment you climb to the top of Krakus Mound, you'll be instantly moved by the primal and vast atmosphere. Unlike exquisite man-made monuments, this ancient earth mound sits quietly in the suburbs of Kraków, covered with grass and plants, with wind sweeping through the wild grass, carrying a profound sense of ancient history. The mound is open around the clock and rarely crowded, making it an ideal place for a calm walk and to watch the sunset. From the summit you get a panorama of the whole city: the red rooftops of the Old Town, the winding Vistula River and the distant hills. There are no commercial stalls — only open green space and an ancient earthwork where the city's founding myth meets its everyday life. Nearby you can combine your visit with other Podgórze attractions, and with Wanda Mound — the city's other great prehistoric mound, which lies in the Nowa Huta district — as well as Oskar Schindler's Enamel Factory.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -52,7 +52,7 @@
       {
         "id": "history",
         "title": "Millennium Mound History",
-        "content": "The construction of Krakus Mound can be traced back to the prehistoric Iron Age, built by ancient Slavic tribes through rammed earth stacking, with a history of more than two thousand years. Legend has it that this is the burial place of Krakus, the founding king of Kraków. Since ancient times, it has been endowed with sacred significance and served as a sanctuary for tribal sacrifices and ritual gatherings.\n\nDuring the medieval period, the mound was recorded in local historical records and became a landmark of Kraków territory,In modern times, the surrounding area has been planned as public green space, with walking trails and leisure facilities improved, opening to tourists under the premise of completely protecting the original appearance of the site.\n\nAfter thousands of years of wind and rain erosion and vegetation changes, this primitive mound has been well preserved to this day, without large-scale artificial transformation, completely retaining the ancient style. It witnesses Kraków's growth from tribal settlement to famous Central European city, carrying multiple historical significance of mythology, burial, and sacrifice, and is a rare prehistoric living site in Poland."
+        "content": "The origins of Krakus Mound are not fully explained. Archaeological research generally dates it to roughly the 6th–10th centuries AD, and its original purpose remains debated — tradition links it to the grave of Krakus, the legendary founder of Kraków, though ritual and astronomical uses have also been proposed. Medieval chroniclers (Wincenty Kadłubek and Jan Długosz) recorded the tradition of a royal burial, which gave the hill a sacred character.\n\nIn modern times the surrounding area was laid out as public green space, with walking trails and leisure facilities added, and the site was opened to visitors while its original form was preserved. The mound has survived the centuries almost intact, without major reconstruction.\n\nIt stands as a rare living prehistoric monument of Kraków, carrying the layered significance of myth, burial and ritual, and witnessing the city's long journey from a tribal settlement to a Central European metropolis."
       },
       {
         "id": "architecture",
@@ -82,7 +82,8 @@
     "city": "City",
     "cityValue": "Kraków",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.8 (11,297)",
+    "googleRatingValue": "4.8 (11,403)",
+    "ratingChecked": "Rating data verified in October 2026",
     "phone": "Phone",
     "phoneValue": "",
     "address": "Address",
@@ -104,18 +105,18 @@
     "tip": "Recommended to visit at off-peak dusk, more comfortable avoiding daytime crowds"
   },
   "tickets": {
-    "title": "Ticket Prices",
-    "outdoor": "Krakus Mound public area",
-    "outdoorPrice": "Free opening, free summit viewing, no entrance fee",
-    "lighthouse": "Surrounding small history exhibition hall & interpretation area",
+    "title": "Entry & Tickets",
+    "outdoor": "Krakus Mound site",
+    "outdoorPrice": "Free entry and free summit viewpoint — no ticket required",
+    "lighthouse": "Nearby paid attractions (e.g. museums, exhibitions)",
     "adults": "Adults",
-    "adultsPrice": "Separate payment, affordable price",
-    "students": "Students",
-    "studentsPrice": "Enjoy preferential policies",
+    "adultsPrice": "The mound itself is free to enter",
+    "students": "Students & pupils",
+    "studentsPrice": "The mound is free; check official sources for any nearby paid venues",
     "children": "Children",
-    "childrenPrice": "Subject to venue announcement",
-    "card": "Kraków City Tour Card",
-    "cardPrice": "Can deduct related venue fees, suitable for multi-point tours"
+    "childrenPrice": "The mound is free to enter",
+    "card": "Kraków tourist card",
+    "cardPrice": "Useful for transport; not required to visit the mound"
   },
   "transport": {
     "title": "How to Get Here",
@@ -358,32 +359,7 @@
     "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
     "moreReviews": "View more reviews on Google Maps",
     "moreReviewsUrl": "https://maps.app.goo.gl/nKLB2UWiMWqCKgoV8",
-    "items": [
-      {
-        "name": "Traveler Xiaoya",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "The most unforgettable place in Kraków! Standing on the mound watching sunset, the entire old town is dyed golden, too romantic. The atmosphere of locals walking on the grass slope is also super great."
-      },
-      {
-        "name": "Photography Enthusiast Ajie",
-        "date": "March 2026",
-        "rating": 5,
-        "text": "Photography holy land! Every angle is postcard-level scenery. Evening light is most beautiful, recommended to occupy good photo spot in advance."
-      },
-      {
-        "name": "European Backpacker Marek",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "Excellent place to escape crowds! Sat on the mound for an afternoon, watching clouds roll, too healing. Vistula River and city distant view are particularly beautiful."
-      },
-      {
-        "name": "Literary Youth Anna",
-        "date": "January 2026",
-        "rating": 5,
-        "text": "Compared to popular attractions, I prefer here. No overdevelopment, only quiet integration of nature and history. Mound and trails are very atmospheric."
-      }
-    ]
+    "items": []
   },
   "siteName": "Krakus Mound",
   "weather": {
@@ -479,7 +455,7 @@
   },
   "officialManagement": {
     "title": "About Krakus Mound",
-    "text": "Krakus Mound is one of the most important prehistoric cultural heritages in Kraków, and also a precious cultural site in Poland.\n\nAs the core landmark of Kraków city origin legend, Krakus Mound has witnessed more than two thousand years of changes and civilization evolution. Today, the scenic area is open to the public free of charge, offering an excellent destination for exploring Kraków prehistoric civilization and panoramic viewing, and an important window for visitors worldwide to experience Central European ancient cultural charm."
+    "text": "Krakus Mound is one of the most important prehistoric cultural heritages in Kraków, and also a precious cultural site in Poland.\n\nAs the core landmark of Kraków city origin legend, Krakus Mound reflects centuries of change and civilisational evolution. Today, the scenic area is open to the public free of charge, offering an excellent destination for exploring Kraków prehistoric civilization and panoramic viewing, and an important window for visitors worldwide to experience Central European ancient cultural charm."
   },
   "privacy": {
     "title": "Privacy Policy",

@@ -165,7 +165,7 @@ export default async function LocaleLayout({
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.8',
-      reviewCount: 11297,
+      reviewCount: 11403,
       bestRating: 5,
     },
     openingHoursSpecification: {
@@ -204,9 +204,52 @@ export default async function LocaleLayout({
     publisher: { '@id': `${baseUrl}/#organization` },
   };
 
+  const faqItems = ((messages as any)?.faq?.items || []).map((it: any) => ({
+    '@type': 'Question',
+    name: it.q,
+    acceptedAnswer: { '@type': 'Answer', text: it.a },
+  }));
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${baseUrl}/#faq`,
+    mainEntity: faqItems,
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${baseUrl}/#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+      { '@type': 'ListItem', position: 2, name: localeName[locale] || 'Krakus Mound', item: selfUrl },
+    ],
+  };
+
+  const webPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${selfUrl}#webpage`,
+    name: messages.meta.title,
+    description: messages.meta.description,
+    url: selfUrl,
+    inLanguage: htmlLang[locale] || 'en',
+    isPartOf: { '@id': `${baseUrl}/#website` },
+    primaryImageOfPage: { '@id': `${baseUrl}/#attraction` },
+    breadcrumb: { '@id': `${baseUrl}/#breadcrumb` },
+  };
+
   const jsonLd = JSON.stringify({
     '@context': 'https://schema.org',
-    '@graph': [organizationSchema, websiteSchema, touristAttractionSchema],
+    '@graph': [
+      organizationSchema,
+      websiteSchema,
+      touristAttractionSchema,
+      faqSchema,
+      breadcrumbSchema,
+      webPageSchema,
+    ],
   });
 
   return (
