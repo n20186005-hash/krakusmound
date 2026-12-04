@@ -764,7 +764,127 @@
     },
     "operator": "Paulini",
     "official": "https://skalka.paulini.pl/",
-    "next": "st-catherine-church",
+    "next": "manggha",
     "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "manggha",
+    "names": {
+      "pl": "Muzeum Manggha",
+      "zh": "芒加日本艺术与科技博物馆",
+      "en": "Manggha Museum of Japanese Art and Technology",
+      "ru": "Музей японского искусства и техники Манггха",
+      "de": "Manggha-Museum für japanische Kunst und Technik"
+    },
+    "image": "/nearby/manggha.webp",
+    "photoPage": "https://manggha.pl/en",
+    "address": "ul. Marii Konopnickiej 26",
+    "copy": {
+      "zh": "从台阶上方的街道入口进馆，先看临河建筑的波浪形屋顶，再按当天展览选展厅。离馆后走登布尼茨基桥过河，向瓦维尔山上行。",
+      "en": "Enter from Marii Konopnickiej Street. Take in the riverside building’s curved roof and choose your galleries from the current exhibitions. Afterwards, cross Dębnicki Bridge and head uphill to Wawel.",
+      "pl": "Wejdź od ulicy Marii Konopnickiej. Zwróć uwagę na falisty dach i wybierz sale według programu wystaw. Po wizycie przejdź mostem Dębnickim i podejdź na Wawel.",
+      "ru": "Войдите с улицы Марии Конопницкой. Обратите внимание на волнистую крышу и выберите залы по текущей программе. После музея перейдите мост Дембницкий и поднимитесь к Вавелю.",
+      "de": "Geh von der Marii Konopnickiej ins Museum. Achte auf das geschwungene Dach und wähle die Galerien nach dem aktuellen Programm. Über die Dębnicki-Brücke und bergauf erreichst du danach den Wawel."
+    },
+    "operator": "Muzeum Sztuki i Techniki Japońskiej Manggha",
+    "official": "https://manggha.pl/en/access-admission",
+    "next": "wawel-royal-castle",
+    "stop": "Centrum Kongresowe ICE"
+  },
+  {
+    "slug": "wawel-royal-castle",
+    "names": {
+      "pl": "Zamek Królewski na Wawelu",
+      "zh": "瓦维尔皇家城堡",
+      "en": "Wawel Royal Castle",
+      "ru": "Вавельский королевский замок",
+      "de": "Königsschloss Wawel"
+    },
+    "image": "/nearby/wawel-royal-castle.webp",
+    "photoPage": "https://wawel.krakow.pl/fundatorzy-dziedzinca-arkadowego",
+    "address": "Wawel 5",
+    "copy": {
+      "zh": "从卡诺尼恰街一侧上山，进文艺复兴拱廊庭院，抬头看层层柱廊。王室展厅按展线和时段安排，先从城堡官网选票。",
+      "en": "Walk uphill from Kanonicza into the Renaissance courtyard and look up at the stacked galleries. Choose and book a timed museum route for the royal interiors before your visit.",
+      "pl": "Podejdź od Kanoniczej na renesansowy dziedziniec i spójrz na piętra krużganków. Przed wizytą wybierz trasę po wnętrzach królewskich i godzinę wejścia.",
+      "ru": "Поднимитесь со стороны Каноничей во двор эпохи Возрождения и посмотрите на ярусы аркад. Заранее выберите маршрут по королевским залам и время входа.",
+      "de": "Steig von der Kanonicza zum Renaissancehof hinauf und schau zu den Arkadengeschossen. Wähle für die Königsräume vorab einen Rundgang und ein Einlasszeitfenster."
+    },
+    "operator": "Zamek Królewski na Wawelu – Państwowe Zbiory Sztuki",
+    "official": "https://wawel.krakow.pl/en/explore",
+    "next": "wawel-cathedral",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "wawel-cathedral",
+    "names": {
+      "pl": "Katedra Wawelska",
+      "zh": "瓦维尔主教座堂",
+      "en": "Wawel Cathedral",
+      "ru": "Вавельский кафедральный собор",
+      "de": "Wawel-Kathedrale"
+    },
+    "image": "/nearby/wawel-cathedral.webp",
+    "photoPage": "https://www.getyourguide.com/krakow-l40/krakow-wawel-castle-and-cathedral-guided-tour-t924056/",
+    "address": "Wawel 3",
+    "copy": {
+      "zh": "从山顶广场走向正门，先看外侧的金色圆顶，再进教堂看王室墓葬。主教座堂单独售票，普通票 26 波兰兹罗提，优惠票 18 兹罗提。",
+      "en": "From the upper square, head to the cathedral door. Look for the gilded dome outside, then visit the royal tombs. The cathedral sells its own ticket, 26 PLN standard or 18 PLN concession.",
+      "pl": "Z górnego placu podejdź do drzwi katedry. Zobacz złoconą kopułę, a w środku groby królewskie. Osobny bilet kosztuje 26 zł, ulgowy 18 zł.",
+      "ru": "С верхней площади подойдите ко входу. Снаружи обратите внимание на позолоченный купол, внутри — на королевские гробницы. Отдельный билет стоит 26 злотых, льготный — 18.",
+      "de": "Geh vom oberen Platz zur Kathedrale. Schau draußen zur vergoldeten Kuppel und besuche drinnen die Königsgräber. Das separate Ticket kostet regulär 26 PLN, ermäßigt 18 PLN."
+    },
+    "operator": "Katedra Wawelska",
+    "official": "https://www.katedra-wawelska.pl/en/katedra-wawelska/zaplanuj-wizyte/",
+    "next": "sandomierska-tower",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "sandomierska-tower",
+    "names": {
+      "pl": "Baszta Sandomierska",
+      "zh": "桑多梅日塔",
+      "en": "Sandomierska Tower",
+      "ru": "Сандомирская башня",
+      "de": "Sandomirer Turm"
+    },
+    "image": "/nearby/sandomierska-tower.webp",
+    "photoPage": "https://www.tripadvisor.nl/Attraction_Review-g274772-d11492817-Reviews-Baszta_Sandomierska_Sandomierska_Tower-Krakow_Lesser_Poland_Province_Southern_Po.html",
+    "address": "Wawel 5 · Baszta Sandomierska",
+    "copy": {
+      "zh": "到山顶南侧防御墙找塔门。砖塔约建于 1460 年，先从院内看塔身，再按当天开放安排登楼。",
+      "en": "Find the tower door on the south side of the hilltop defences. The brick tower dates to around 1460. Look at its exterior from the grounds before checking the day’s admission for the climb.",
+      "pl": "Odszukaj wejście przy południowych murach. Ceglana baszta powstała około 1460 roku. Obejrzyj ją z dziedzińca i sprawdź dostępność wejścia na górę.",
+      "ru": "Найдите дверь у южных укреплений. Кирпичная башня построена около 1460 года. Осмотрите её с площадки и проверьте расписание подъёма.",
+      "de": "Finde den Eingang an der südlichen Befestigung. Der Backsteinturm entstand um 1460. Sieh ihn dir vom Burggelände aus an und prüfe dann die Einlasszeiten für den Aufstieg."
+    },
+    "operator": "Zamek Królewski na Wawelu – Państwowe Zbiory Sztuki",
+    "official": "https://wawel.krakow.pl/wystawa-stala/baszta-sandomierska",
+    "next": "dragons-den",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "dragons-den",
+    "names": {
+      "pl": "Smocza Jama",
+      "zh": "瓦维尔龙洞",
+      "en": "Dragon’s Den",
+      "ru": "Пещера Вавельского дракона",
+      "de": "Drachenhöhle am Wawel"
+    },
+    "image": "/nearby/dragons-den.webp",
+    "photoPage": "https://turystyka.wp.pl/smocza-jama-na-wawelu-w-przeszlosci-pelnila-role-nawet-domu-publicznego-6152656750778497a",
+    "address": "Wawel 5 · wejście na wzgórzu",
+    "copy": {
+      "zh": "从山顶防御墙旁的入口下楼进入石灰岩洞，出口在维斯瓦河畔。想接着走河岸，把龙洞放在瓦维尔山参观的最后一站。",
+      "en": "Enter by the hilltop walls and descend into the limestone cave. The exit leads to the Vistula. Make this your last hilltop stop if you want to continue along the river.",
+      "pl": "Wejdź od murów na wzgórzu i zejdź do wapiennej jaskini. Wyjście prowadzi nad Wisłę. Zostaw Smoczą Jamę na koniec zwiedzania wzgórza, jeśli dalej idziesz bulwarem.",
+      "ru": "Войдите у стен на холме и спуститесь в известняковую пещеру. Выход ведёт к Висле. Оставьте пещеру напоследок, если дальше хотите идти по набережной.",
+      "de": "Geh an der Befestigung auf dem Hügel hinein und steige in die Kalksteinhöhle hinab. Der Ausgang führt ans Weichselufer. Plane die Höhle zum Abschluss ein, wenn du am Fluss weitergehen möchtest."
+    },
+    "operator": "Zamek Królewski na Wawelu – Państwowe Zbiory Sztuki",
+    "official": "https://wawel.krakow.pl/en/route/looking-for-the-dragon",
+    "next": "manggha",
+    "stop": "Wawel"
   }
 ]
