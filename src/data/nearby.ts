@@ -23,8 +23,12 @@ export function alternates(path: string, locale: Locale) {
   };
 }
 
+export function placeQuery(place: Place) {
+  return `${place.names.pl}, ${place.address}, Kraków, Poland`;
+}
+
 export function placeMap(place: Place) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.names.pl}, ${place.address}, Kraków`)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeQuery(place))}`;
 }
 
 export const visitLabels = {
