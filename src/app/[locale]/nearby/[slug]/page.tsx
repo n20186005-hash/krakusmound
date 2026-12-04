@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { alternates, baseUrl, labels, openingHours, placeMap, placeQuery, places, visitLabels } from '@/data/nearby';
 import { editorialLabels, getPlaceEditorial, localVisitorInfo, management } from '@/data/nearby-editorial';
+import { practicalInfo, travelLabels, visitFaq } from '@/data/nearby-practical';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -31,11 +32,12 @@ export default async function PlacePage({ params }: Props) {
   if (!place) notFound();
   setRequestLocale(locale);
 
-  const [nearby, , address, directions, reviews, hours, operator, photo, route, transit, more] = labels[locale];
-  const [faq, mapQuestion, transportQuestion, nextQuestion, hoursQuestion, reviewQuestion, hoursHeading, walk] = visitLabels[locale];
+  const [nearby, , address, directions, reviews, , operator, photo, route, transit, more] = labels[locale];
+  const [faq, mapQuestion, transportQuestion, nextQuestion, , , hoursHeading, walk] = visitLabels[locale];
   const next = places.find(item => item.slug === place.next);
   const nextHref = next && `/${locale}/nearby/${next.slug}`;
-  const schedule = openingHours(place, locale);
+  const practical = practicalInfo(slug, locale, openingHours(place, locale));
+  const specificQuestion = visitFaq[slug];
   const name = place.names[locale];
   const editorial = getPlaceEditorial(slug, locale);
   const content = editorialLabels[locale];
@@ -45,6 +47,7 @@ export default async function PlacePage({ params }: Props) {
     ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(placeQuery(place))}&destination=${encodeURIComponent(placeQuery(next))}&travelmode=walking`
     : null;
   const manager = management[slug] ?? (place.operator ? { name: place.operator, url: place.official } : null);
+  const visitorSource = practical.source ?? place.official ?? manager?.url ?? localVisitorInfo[slug];
   const url = alternates(`/nearby/${slug}`, locale).canonical;
   const schema = {
     '@context': 'https://schema.org',
@@ -64,13 +67,21 @@ export default async function PlacePage({ params }: Props) {
       <div>
         <a className="underline" href={`/${locale}/nearby`}>{nearby}</a>
         <h1 className="mt-4 font-display text-4xl font-bold sm:text-5xl">{name}</h1>
-        <p className="my-4 text-lg">{place.address}, Kraków</p>
-        <a className="underline" href={map}>{content.map} · {name}</a>
+        <p className="mt-4 text-lg">{practical.kind} · {travelLabels.location[locale]}</p>
+        <p className="mt-2">{practical.schedule}</p>
+        <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+          <a className="underline" href={map}>{content.map} · {name}</a>
+          <a className="underline" href={map}>{travelLabels.reviews[locale]}</a>
+        </div>
       </div>
       <figure>
         <img className="max-h-[32rem] w-full rounded-xl object-contain" src={place.image} alt={name} />
         <figcaption className="mt-2 text-sm"><a className="underline" href={place.photoPage}>{photo}</a></figcaption>
       </figure>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.introduction[locale]}</h2>
+        <p>{place.copy[locale]}</p>
+      </section>
       <section className="rounded-xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }} id="about">
         <h2 className="mb-3 font-display text-2xl font-semibold">{content.about} · {name}</h2>
         {manager && (
@@ -80,19 +91,40 @@ export default async function PlacePage({ params }: Props) {
               : manager.name}
           </p>
         )}
-        <p>{editorial.history}</p>
         {!manager && (
           <a className="mt-3 inline-block underline" href={localVisitorInfo[slug] ?? "https://krakow.travel/"}>{content.city}</a>
         )}
       </section>
-      <dl className="grid gap-4 rounded-xl border p-5 sm:grid-cols-2" style={{ borderColor: 'var(--border-color)' }}>
-        <div><dt className="font-semibold">{address}</dt><dd>{place.address}, Kraków</dd></div>
-        {schedule && <div><dt className="font-semibold">{hoursHeading}</dt><dd>{schedule}</dd></div>}
-        <div><dt className="font-semibold">{directions}</dt><dd>{place.stop}</dd></div>
-      </dl>
+      <section aria-labelledby="essential-info">
+        <h2 id="essential-info" className="mb-3 font-display text-2xl font-semibold">{travelLabels.basics[locale]}</h2>
+        <table className="w-full border text-left" style={{ borderColor: 'var(--border-color)' }}>
+          <tbody className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
+            <tr><th scope="row" className="p-3">{travelLabels.type[locale]}</th><td className="p-3">{practical.kind}</td></tr>
+            <tr><th scope="row" className="p-3">{address}</th><td className="p-3">{place.address}, Kraków</td></tr>
+            <tr><th scope="row" className="p-3">{hoursHeading}</th><td className="p-3">{practical.schedule}</td></tr>
+            <tr><th scope="row" className="p-3">{travelLabels.tickets[locale]}</th><td className="p-3">{practical.admission}</td></tr>
+            <tr><th scope="row" className="p-3">{travelLabels.transport[locale]}</th><td className="p-3">{place.stop}</td></tr>
+            {manager && <tr><th scope="row" className="p-3">{operator}</th><td className="p-3">{manager.name}</td></tr>}
+          </tbody>
+        </table>
+      </section>
       <section id="visit">
         <h2 className="mb-2 font-display text-2xl font-semibold">{content.visit}</h2>
-        <p>{place.copy[locale]}</p>
+        <dl className="mt-3 space-y-3">
+          <div><dt className="font-semibold">{hoursHeading}</dt><dd>{practical.schedule}</dd></div>
+          <div><dt className="font-semibold">{travelLabels.tickets[locale]}</dt><dd>{practical.admission}</dd></div>
+        </dl>
+        {visitorSource && <a className="mt-3 inline-block underline" href={visitorSource}>{travelLabels.source[locale]}</a>}
+      </section>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.transport[locale]}</h2>
+        {slug === 'liban-quarry'
+          ? <p>{practical.notice}</p>
+          : <a className="underline" href={transitUrl}>{transit} · {place.stop}</a>}
+      </section>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold" id="highlights">{travelLabels.highlights[locale]}</h2>
+        <p>{editorial.history}</p>
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{route}</h2>
@@ -101,7 +133,7 @@ export default async function PlacePage({ params }: Props) {
             ? <a className="underline" href="#visit">{content.visit} · {name}</a>
             : <a className="underline" href={transitUrl}>{place.stop} · {place.address}, Kraków</a>}
           </li>
-          <li><a className="underline" href="#photos">{content.photography} · {name}</a></li>
+          <li><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></li>
           {next && (
             <li>
               <a className="underline" href={nextHref}>{next.names[locale]}</a>
@@ -110,18 +142,26 @@ export default async function PlacePage({ params }: Props) {
           )}
         </ol>
       </section>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.notice[locale]}</h2>
+        <p>{practical.notice}</p>
+      </section>
       <section id="photos">
         <h2 className="mb-2 font-display text-2xl font-semibold">{content.photography}</h2>
         <p>{editorial.photoTip}</p>
       </section>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.stay[locale]}</h2>
+        <p>{practical.stay}</p>
+      </section>
+      <section>
+        <h2 className="mb-2 font-display text-2xl font-semibold">{reviews}</h2>
+        <a className="underline" href={map}>{travelLabels.reviews[locale]} · {name}</a>
+      </section>
       <section id="directions">
         <h2 className="mb-2 font-display text-2xl font-semibold">{directions}</h2>
-        <ul className="space-y-2">
-          {slug !== 'liban-quarry' && <li><a className="underline" href={transitUrl}>{transit} · {place.stop}</a></li>}
-          <li><a className="underline" href={map}>{content.map} · {name}</a></li>
-          <li><a className="underline" href={map}>{reviews}</a></li>
-          {place.official && <li><a className="underline" href={place.official}>{slug === 'liban-quarry' ? place.names[locale] : hours}</a></li>}
-        </ul>
+        <p>{place.address}, Kraków</p>
+        <a className="underline" href={map}>{content.map} · {name}</a>
       </section>
       <section>
         <h2 className="mb-3 font-display text-2xl font-semibold">{faq}</h2>
@@ -129,10 +169,11 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{mapQuestion}</dt><dd>{place.names.pl}, {place.address}, Kraków</dd></div>
           <div><dt className="font-semibold">{transportQuestion}</dt><dd>{slug === 'liban-quarry' ? place.stop : <a className="underline" href={transitUrl}>{transit} · {place.stop}</a>}</dd></div>
           {next && <div><dt className="font-semibold">{nextQuestion}</dt><dd><a className="underline" href={nextHref}>{next.names[locale]}</a></dd></div>}
-          {place.official && place.slug !== 'liban-quarry' && <div><dt className="font-semibold">{hoursQuestion}</dt><dd>{schedule && <p>{schedule}</p>}<a className="underline" href={place.official}>{hours}</a></dd></div>}
-          <div><dt className="font-semibold">{content.photoQuestion}</dt><dd><a className="underline" href="#photos">{content.photography} · {name}</a></dd></div>
-          <div><dt className="font-semibold">{content.historyQuestion}</dt><dd><a className="underline" href="#about">{content.about} · {name}</a></dd></div>
-          <div><dt className="font-semibold">{reviewQuestion}</dt><dd><a className="underline" href={map}>{reviews}</a></dd></div>
+          {specificQuestion && <div><dt className="font-semibold">{specificQuestion.question[locale]}</dt><dd>{specificQuestion.answer[locale]}</dd></div>}
+          <div><dt className="font-semibold">{travelLabels.bookingQuestion[locale]}</dt><dd>{practical.schedule} {practical.admission}</dd></div>
+          <div><dt className="font-semibold">{travelLabels.noticeQuestion[locale]}</dt><dd>{practical.notice}</dd></div>
+          <div><dt className="font-semibold">{content.photoQuestion}</dt><dd>{editorial.photoTip}</dd></div>
+          <div><dt className="font-semibold">{content.historyQuestion}</dt><dd><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></dd></div>
         </dl>
       </section>
       <a className="inline-block underline" href={`/${locale}/nearby`}>{more}</a>

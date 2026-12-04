@@ -10,7 +10,7 @@
     },
     "image": "/nearby/bednarski-park.webp",
     "photoPage": "https://glos24.pl/jest-zupelnie-inny-ale-klimat-tego-miejsca-nie-zmienil-sie-juz-jutro-otwarcie-parki-bednarskiego",
-    "address": "Lasota",
+    "address": "ul. Parkowa / ul. Krzemionki",
     "copy": {
       "zh": "从旧采石场改造的公园，沿树荫小径看裸露的石灰岩。",
       "en": "Walk the shaded paths of a former quarry and look for exposed limestone.",
@@ -82,7 +82,7 @@
     },
     "image": "/nearby/st-benedict-fort.webp",
     "photoPage": "https://www.fakt.pl/wydarzenia/polska/krakow/w-niedziele-koniecznie-odwiedz-fort-sw-benedykt/xn2f00q",
-    "address": "Wzgórze Lasoty",
+    "address": "ul. Porucznika Stawarza 29",
     "copy": {
       "zh": "沿公共道路看十九世纪砖砌防御塔的外观。",
       "en": "See the nineteenth-century brick defensive tower from the public approach.",
@@ -645,7 +645,7 @@
     "operator": "Żydowskie Muzeum Galicja",
     "official": "https://galiciajewishmuseum.org/",
     "next": "old-synagogue",
-    "stop": "Wawrzyńca"
+    "stop": "Miodowa"
   },
   {
     "slug": "plac-nowy",
@@ -789,7 +789,7 @@
     "operator": "Muzeum Sztuki i Techniki Japońskiej Manggha",
     "official": "https://manggha.pl/en/access-admission",
     "next": "wawel-royal-castle",
-    "stop": "Centrum Kongresowe ICE"
+    "stop": "Rondo Grunwaldzkie"
   },
   {
     "slug": "wawel-royal-castle",
