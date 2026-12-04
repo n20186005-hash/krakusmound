@@ -1,0 +1,770 @@
+[
+  {
+    "slug": "bednarski-park",
+    "names": {
+      "pl": "Park Bednarskiego",
+      "zh": "贝德纳尔斯基公园",
+      "en": "Bednarski Park",
+      "ru": "Парк Беднарского",
+      "de": "Bednarski-Park"
+    },
+    "image": "/nearby/bednarski-park.webp",
+    "photoPage": "https://glos24.pl/jest-zupelnie-inny-ale-klimat-tego-miejsca-nie-zmienil-sie-juz-jutro-otwarcie-parki-bednarskiego",
+    "address": "Lasota",
+    "copy": {
+      "zh": "从旧采石场改造的公园，沿树荫小径看裸露的石灰岩。",
+      "en": "Walk the shaded paths of a former quarry and look for exposed limestone.",
+      "pl": "Przejdź cienistymi alejkami dawnego kamieniołomu i wypatruj wapiennych skał.",
+      "ru": "Пройдите по тенистым дорожкам бывшего карьера среди известняковых скал.",
+      "de": "Folge den schattigen Wegen des früheren Steinbruchs zu den Kalkfelsen."
+    },
+    "operator": "Zarząd Zieleni Miejskiej w Krakowie",
+    "official": "https://zzm.krakow.pl/",
+    "next": "st-joseph-church",
+    "stop": "Korona"
+  },
+  {
+    "slug": "st-joseph-church",
+    "names": {
+      "pl": "Kościół św. Józefa",
+      "zh": "圣若瑟教堂",
+      "en": "St Joseph’s Church",
+      "ru": "Костёл Святого Иосифа",
+      "de": "St.-Josef-Kirche"
+    },
+    "image": "/nearby/st-joseph-church.webp",
+    "photoPage": "https://marcinkarpinski.pl/sanktuarium-sw-jozefa-w-krakowie/",
+    "address": "Rynek Podgórski",
+    "copy": {
+      "zh": "从广场正面看新哥特式教堂的红砖尖塔和尖拱门。",
+      "en": "From the market square, take in the Gothic Revival brick spire and pointed portals.",
+      "pl": "Z rynku obejrzyj neogotycką ceglaną wieżę i ostrołukowe portale.",
+      "ru": "С площади хорошо видны неоготический кирпичный шпиль и стрельчатые порталы.",
+      "de": "Vom Marktplatz siehst du den neugotischen Backsteinturm und die Spitzbogenportale."
+    },
+    "operator": null,
+    "official": null,
+    "next": "bednarski-park",
+    "stop": "Korona"
+  },
+  {
+    "slug": "st-benedict-church",
+    "names": {
+      "pl": "Kościół św. Benedykta",
+      "zh": "圣本笃教堂",
+      "en": "St Benedict’s Church",
+      "ru": "Костёл Святого Бенедикта",
+      "de": "St.-Benedikt-Kirche"
+    },
+    "image": "/nearby/st-benedict-church.webp",
+    "photoPage": "https://lifeinkrakow.pl/w-miescie/8537%2Cnajmniejszy-i-najbardziej-tajemniczy-kosciol-krakowie-rzadka-okazja-by-wejsc-do-srodka",
+    "address": "Wzgórze Lasoty",
+    "copy": {
+      "zh": "拉索塔山上的小教堂，先从山坡看白墙、木瓦和小钟楼。",
+      "en": "On Lasota Hill, view the chapel’s white walls, shingles and bell turret from the slope.",
+      "pl": "Na wzgórzu Lasoty obejrzyj białe ściany, gont i sygnaturkę kaplicy.",
+      "ru": "На склоне холма Ласоты видны белые стены часовни, гонтовая крыша и звонница.",
+      "de": "Am Lasota-Hügel fallen die weißen Mauern, Schindeln und der Dachreiter der Kapelle auf."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-benedict-fort",
+    "stop": "Cmentarz Podgórski"
+  },
+  {
+    "slug": "st-benedict-fort",
+    "names": {
+      "pl": "Fort św. Benedykt",
+      "zh": "圣本笃堡垒",
+      "en": "Fort St Benedict",
+      "ru": "Форт Святого Бенедикта",
+      "de": "Fort St. Benedikt"
+    },
+    "image": "/nearby/st-benedict-fort.webp",
+    "photoPage": "https://www.fakt.pl/wydarzenia/polska/krakow/w-niedziele-koniecznie-odwiedz-fort-sw-benedykt/xn2f00q",
+    "address": "Wzgórze Lasoty",
+    "copy": {
+      "zh": "沿公共道路看十九世纪砖砌防御塔的外观。",
+      "en": "See the nineteenth-century brick defensive tower from the public approach.",
+      "pl": "Z drogi publicznej obejrzyj XIX-wieczną ceglaną wieżę obronną.",
+      "ru": "С общественной дороги осмотрите кирпичную оборонительную башню XIX века.",
+      "de": "Vom öffentlichen Weg aus siehst du den Backstein-Wehrturm aus dem 19. Jahrhundert."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-benedict-church",
+    "stop": "Cmentarz Podgórski"
+  },
+  {
+    "slug": "old-podgorze-cemetery",
+    "names": {
+      "pl": "Stary Cmentarz Podgórski",
+      "zh": "波德古热旧公墓",
+      "en": "Old Podgórze Cemetery",
+      "ru": "Старое Подгурское кладбище",
+      "de": "Alter Podgórze-Friedhof"
+    },
+    "image": "/nearby/old-podgorze-cemetery.webp",
+    "photoPage": "https://www.zck-krakow.pl/",
+    "address": "al. Powstańców Śląskich",
+    "copy": {
+      "zh": "从石拱门进入，沿主径辨认老墓碑的铭文和雕刻。",
+      "en": "Enter through the stone arch and follow the main path past historic inscriptions and carvings.",
+      "pl": "Wejdź przez kamienną bramę i odczytaj inskrypcje na dawnych nagrobkach przy głównej alejce.",
+      "ru": "Пройдите через каменную арку к старым надписям и резьбе на надгробиях вдоль главной аллеи.",
+      "de": "Geh durch das Steintor und achte am Hauptweg auf Inschriften und Reliefs alter Grabsteine."
+    },
+    "operator": "Zarząd Cmentarzy Komunalnych w Krakowie",
+    "official": "https://www.zck-krakow.pl/",
+    "next": "st-benedict-church",
+    "stop": "Cmentarz Podgórski"
+  },
+  {
+    "slug": "liban-quarry",
+    "names": {
+      "pl": "Kamieniołom Liban",
+      "zh": "利班采石场",
+      "en": "Liban Quarry",
+      "ru": "Карьер Либан",
+      "de": "Liban-Steinbruch"
+    },
+    "image": "/nearby/liban-quarry-view.jpg",
+    "photoPage": "https://krakow.pl/aktualnosci/256873%2C26%2Ckomunikat%2Ckamieniolom_libana___wez_udzial_w_spotkaniu_online.html",
+    "address": "ul. Za Torem",
+    "copy": {
+      "zh": "从克拉库斯丘一侧远望旧石灰岩采石场。沿山丘步道行走，遵守围栏和现场标识。",
+      "en": "Look toward the old limestone quarry from the Krakus Mound side. Stay on the mound paths and respect fences and signs.",
+      "pl": "Spójrz na dawny kamieniołom wapienia od strony kopca Krakusa. Pozostań na ścieżkach i stosuj się do oznaczeń oraz ogrodzeń.",
+      "ru": "Посмотрите на бывший известняковый карьер со стороны кургана Крака. Оставайтесь на тропах холма и соблюдайте указания у ограждений.",
+      "de": "Blicke vom Krakus-Hügel auf den ehemaligen Kalksteinbruch. Bleib auf den Wegen und beachte Zäune und Schilder."
+    },
+    "operator": null,
+    "official": "https://www.krakow.pl/getHtml?dok_id=290276",
+    "next": "bednarski-park",
+    "stop": "Cmentarz Podgórski"
+  },
+  {
+    "slug": "kl-plaszow",
+    "names": {
+      "pl": "KL Plaszow",
+      "zh": "普瓦舒夫集中营纪念地",
+      "en": "KL Plaszow Memorial",
+      "ru": "Мемориал КЛ Плашов",
+      "de": "Gedenkstätte KL Plaszow"
+    },
+    "image": "/nearby/kl-plaszow.webp",
+    "photoPage": "https://www.rmf24.pl/regiony/krakow/news-muzeum-kl-plaszow-jest-umowa-dotyczaca-uporzadkowania-terenu%2CnId%2C6818088",
+    "address": "ul. Jerozolimska",
+    "copy": {
+      "zh": "沿纪念地标识了解原集中营遗址，留出时间阅读展板。",
+      "en": "Follow the memorial signs across the former camp grounds and allow time to read the panels.",
+      "pl": "Przejdź oznakowaną trasą po terenie dawnego obozu i przeczytaj tablice.",
+      "ru": "Идите по указателям бывшего лагеря и выделите время на чтение стендов.",
+      "de": "Folge der Beschilderung auf dem ehemaligen Lagergelände und nimm dir Zeit für die Tafeln."
+    },
+    "operator": "Muzeum KL Plaszow",
+    "official": "https://plaszow.org/en/for-visitors/visiting-hours",
+    "next": "ghetto-heroes-square",
+    "stop": "Cmentarz Podgórski"
+  },
+  {
+    "slug": "podgorze-market-square",
+    "names": {
+      "pl": "Rynek Podgórski",
+      "zh": "波德古热广场",
+      "en": "Podgórze Market Square",
+      "ru": "Рыночная площадь Подгуже",
+      "de": "Podgórzer Marktplatz"
+    },
+    "image": "/nearby/podgorze-market-square.jpg",
+    "photoPage": "https://www.dzielnica13.krakow.pl/dzielnica/piekno-podgorza?start=12",
+    "address": "Rynek Podgórski",
+    "copy": {
+      "zh": "先看广场两侧的街屋，再穿过广场走向圣若瑟教堂。",
+      "en": "Look at the townhouses on either side before crossing the square toward St Joseph’s.",
+      "pl": "Spójrz na kamienice po obu stronach rynku, potem przejdź w stronę kościoła św. Józefa.",
+      "ru": "Осмотрите дома по краям площади, затем пройдите к костёлу Святого Иосифа.",
+      "de": "Sieh dir die Häuser an den Platzseiten an und geh dann auf die Josefskirche zu."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-joseph-church",
+    "stop": "Korona"
+  },
+  {
+    "slug": "ghetto-heroes-square",
+    "names": {
+      "pl": "Plac Bohaterów Getta",
+      "zh": "隔都英雄广场",
+      "en": "Ghetto Heroes Square",
+      "ru": "Площадь Героев гетто",
+      "de": "Platz der Ghettohelden"
+    },
+    "image": "/nearby/ghetto-heroes-square.jpg",
+    "photoPage": "https://www.salutbyebye.com/podgorze-cracovie/",
+    "address": "pl. Bohaterów Getta",
+    "copy": {
+      "zh": "在广场上看散列的金属空椅，随后到街角老鹰药房了解隔都历史。",
+      "en": "See the empty metal chairs scattered across the square, then visit the corner pharmacy to learn about the ghetto.",
+      "pl": "Zobacz puste metalowe krzesła na placu, a historię getta poznaj w narożnej aptece.",
+      "ru": "Осмотрите пустые металлические стулья на площади, затем узнайте историю гетто в угловой аптеке.",
+      "de": "Sieh dir die leeren Metallstühle auf dem Platz an und erfahre in der Eckapotheke mehr über das Ghetto."
+    },
+    "operator": null,
+    "official": null,
+    "next": "eagle-pharmacy",
+    "stop": "Plac Bohaterów Getta"
+  },
+  {
+    "slug": "eagle-pharmacy",
+    "names": {
+      "pl": "Apteka Pod Orłem",
+      "zh": "老鹰药房",
+      "en": "Eagle Pharmacy",
+      "ru": "Аптека под Орлом",
+      "de": "Adler-Apotheke"
+    },
+    "image": "/nearby/eagle-pharmacy.jpg",
+    "photoPage": "https://krakow.pl/24649%2Cartykul%2Capteka-tadeusza-pankiewicza-w-getcie-krakowskim.html",
+    "address": "pl. Bohaterów Getta 18",
+    "copy": {
+      "zh": "走进塔德乌什·潘凯维奇的旧药房，了解药房在隔都时期的作用。",
+      "en": "Visit Tadeusz Pankiewicz’s former pharmacy and learn about its role in the ghetto.",
+      "pl": "Odwiedź dawną aptekę Tadeusza Pankiewicza i poznaj jej rolę w getcie.",
+      "ru": "Посетите бывшую аптеку Тадеуша Панкевича и узнайте о её роли в гетто.",
+      "de": "Besuche Tadeusz Pankiewiczs frühere Apotheke und erfahre, welche Rolle sie im Ghetto hatte."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/branches/eagle-pharmacy",
+    "next": "ghetto-heroes-square",
+    "stop": "Plac Bohaterów Getta"
+  },
+  {
+    "slug": "museum-of-podgorze",
+    "names": {
+      "pl": "Muzeum Podgórza",
+      "zh": "波德古热博物馆",
+      "en": "Museum of Podgórze",
+      "ru": "Музей Подгуже",
+      "de": "Museum von Podgórze"
+    },
+    "image": "/nearby/museum-of-podgorze.jpg",
+    "photoPage": "https://www.modernizacjaroku.org.pl/pl/edition/1691/object/2097/muzeum-podgorza-oddzial-muzeum-historycznego-miasta-krakowa-adaptacja",
+    "address": "ul. Powstańców Wielkopolskich 1",
+    "copy": {
+      "zh": "在区史展里了解波德古热如何从河对岸的独立城市成为克拉科夫的一部分。",
+      "en": "Explore how the once independent town across the river became part of Kraków.",
+      "pl": "Dowiedz się, jak samodzielne miasto po drugiej stronie rzeki stało się częścią Krakowa.",
+      "ru": "Узнайте, как самостоятельный город за рекой стал частью Кракова.",
+      "de": "Erfahre, wie die einst eigenständige Stadt am anderen Ufer Teil von Krakau wurde."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/opening-hours-and-ticket-prices",
+    "next": "podgorze-market-square",
+    "stop": "Podgórze SKA"
+  },
+  {
+    "slug": "schindler-factory",
+    "names": {
+      "pl": "Fabryka Emalia Oskara Schindlera",
+      "zh": "辛德勒搪瓷工厂",
+      "en": "Oskar Schindler’s Enamel Factory",
+      "ru": "Фабрика Оскара Шиндлера",
+      "de": "Oskar Schindlers Emaillefabrik"
+    },
+    "image": "/nearby/schindler-factory.jpg",
+    "photoPage": "https://visitcracovia.it/en/attraction/schindlers-factory",
+    "address": "ul. Lipowa 4",
+    "copy": {
+      "zh": "从挂着搪瓷工厂招牌的大门入馆，展览沿街景与档案讲述占领时期的克拉科夫。",
+      "en": "Enter beneath the enamel factory sign to explore occupied Kraków through street scenes and archives.",
+      "pl": "Wejdź pod szyldem fabryki emalii. Uliczne sceny i archiwalia przybliżają okupowany Kraków.",
+      "ru": "Войдите под вывеской фабрики: уличные сцены и архивы рассказывают об оккупированном Кракове.",
+      "de": "Unter dem Fabrikschild beginnt der Besuch. Straßenszenen und Archivmaterial zeigen Krakau unter Besatzung."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/opening-hours-and-ticket-prices",
+    "next": "mocak",
+    "stop": "Zabłocie"
+  },
+  {
+    "slug": "mocak",
+    "names": {
+      "pl": "MOCAK",
+      "zh": "克拉科夫当代艺术博物馆",
+      "en": "MOCAK Museum of Contemporary Art",
+      "ru": "Музей современного искусства MOCAK",
+      "de": "Museum für Gegenwartskunst MOCAK"
+    },
+    "image": "/nearby/mocak.webp",
+    "photoPage": "https://mocak.pl/o-muzeum",
+    "address": "ul. Lipowa 4",
+    "copy": {
+      "zh": "在扎布沃切看当代艺术，进馆前先留意入口的玻璃和工业建筑线条。",
+      "en": "See contemporary art in Zabłocie, starting with the glass and industrial lines of the entrance.",
+      "pl": "Zobacz sztukę współczesną na Zabłociu i zwróć uwagę na szkło i przemysłowe linie wejścia.",
+      "ru": "Посмотрите современное искусство в Заблоче, начав со стеклянного входа и индустриальных форм.",
+      "de": "Entdecke Gegenwartskunst in Zabłocie und achte am Eingang auf Glas und industrielle Formen."
+    },
+    "operator": "MOCAK",
+    "official": "https://en.mocak.pl/visiting",
+    "next": "schindler-factory",
+    "stop": "Zabłocie"
+  },
+  {
+    "slug": "cricoteka",
+    "names": {
+      "pl": "Cricoteka",
+      "zh": "克里科特卡剧场艺术中心",
+      "en": "Cricoteka",
+      "ru": "Крикотека",
+      "de": "Cricoteka"
+    },
+    "image": "/nearby/cricoteka.webp",
+    "photoPage": "https://www.pelago.com/en-US/activity/pocnechjs-art-documentation-centre-cricoteka-krakow-entrance-ticket-krakow/",
+    "address": "ul. Nadwiślańska 2–4",
+    "copy": {
+      "zh": "从维斯瓦河边看新展馆横跨旧电厂，进馆认识剧场艺术家塔德乌什·康托尔。",
+      "en": "See the new galleries straddle the old power station, then discover theatre artist Tadeusz Kantor inside.",
+      "pl": "Z brzegu Wisły zobacz nową galerię nad dawną elektrownią, a w środku poznaj teatr Tadeusza Kantora.",
+      "ru": "С берега Вислы видно новый корпус над бывшей электростанцией. Внутри познакомьтесь с театром Тадеуша Кантора.",
+      "de": "Vom Weichselufer siehst du den Neubau über dem alten Kraftwerk. Drinnen lernst du Tadeusz Kantors Theater kennen."
+    },
+    "operator": "Cricoteka",
+    "official": "https://cricoteka.pl/en_us/for-visitors/practical-information/",
+    "next": "bernatek-footbridge",
+    "stop": "Plac Bohaterów Getta"
+  },
+  {
+    "slug": "bernatek-footbridge",
+    "names": {
+      "pl": "Kładka Ojca Bernatka",
+      "zh": "贝尔纳泰克步行桥",
+      "en": "Father Bernatek Footbridge",
+      "ru": "Пешеходный мост отца Бернатека",
+      "de": "Pater-Bernatek-Steg"
+    },
+    "image": "/nearby/bernatek-footbridge.webp",
+    "photoPage": "https://freewalkingtour.com/pl/krakow/",
+    "address": "Kładka Ojca Bernatka",
+    "copy": {
+      "zh": "走人行道过维斯瓦河，抬头找桥索间的平衡雕塑。",
+      "en": "Cross the Vistula on the footway and look up at the balancing sculptures among the cables.",
+      "pl": "Przejdź pieszo nad Wisłą i poszukaj balansujących rzeźb między linami.",
+      "ru": "Перейдите Вислу по пешеходной дорожке и поднимите взгляд на балансирующие скульптуры.",
+      "de": "Überquere die Weichsel zu Fuß und schau zu den balancierenden Figuren zwischen den Seilen hinauf."
+    },
+    "operator": null,
+    "official": null,
+    "next": "cricoteka",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "pilsudski-bridge",
+    "names": {
+      "pl": "Most Józefa Piłsudskiego",
+      "zh": "毕苏斯基桥",
+      "en": "Józef Piłsudski Bridge",
+      "ru": "Мост Юзефа Пилсудского",
+      "de": "Józef-Piłsudski-Brücke"
+    },
+    "image": "/nearby/pilsudski-bridge.jpg",
+    "photoPage": "https://pol.sika.com/pl/realizacje/most-pilsudskiego-krakow.html",
+    "address": "Most Józefa Piłsudskiego",
+    "copy": {
+      "zh": "从河岸看钢拱和电车，再沿人行道过河。",
+      "en": "Watch trams pass under the steel arches from the riverbank, then cross by the footway.",
+      "pl": "Z nabrzeża obserwuj tramwaje pod stalowymi łukami, po czym przejdź chodnikiem na drugi brzeg.",
+      "ru": "С набережной посмотрите на трамваи под стальными арками, затем перейдите по тротуару.",
+      "de": "Beobachte vom Ufer die Straßenbahnen unter den Stahlbögen und geh dann über den Gehweg hinüber."
+    },
+    "operator": null,
+    "official": null,
+    "next": "wolnica-square",
+    "stop": "Korona"
+  },
+  {
+    "slug": "ethnographic-museum",
+    "names": {
+      "pl": "Muzeum Etnograficzne",
+      "zh": "克拉科夫民族志博物馆",
+      "en": "Ethnographic Museum of Kraków",
+      "ru": "Этнографический музей Кракова",
+      "de": "Ethnografisches Museum Krakau"
+    },
+    "image": "/nearby/ethnographic-museum.webp",
+    "photoPage": "https://film-commission.pl/en/locations/wolnica-square/",
+    "address": "pl. Wolnica 1",
+    "copy": {
+      "zh": "在原卡齐米日市政厅看民间服饰、家居陈设与手工艺。",
+      "en": "See folk dress, domestic interiors and crafts in the former Kazimierz town hall.",
+      "pl": "W dawnym ratuszu Kazimierza zobacz stroje ludowe, wnętrza i rzemiosło.",
+      "ru": "В бывшей ратуше Казимежа посмотрите народные костюмы, интерьеры и ремесленные изделия.",
+      "de": "Im früheren Rathaus von Kazimierz findest du Trachten, Wohnräume und Handwerk."
+    },
+    "operator": "Muzeum Etnograficzne im. Seweryna Udzieli w Krakowie",
+    "official": "https://etnomuzeum.eu/tickets",
+    "next": "wolnica-square",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "engineering-museum",
+    "names": {
+      "pl": "Muzeum Inżynierii i Techniki",
+      "zh": "城市工程与技术博物馆",
+      "en": "Museum of Engineering and Technology",
+      "ru": "Музей инженерии и техники",
+      "de": "Museum für Ingenieurwesen und Technik"
+    },
+    "image": "/nearby/engineering-museum.webp",
+    "photoPage": "https://www.inyourpocket.com/krakow/museum-of-engineering-technology-mit_17102v",
+    "address": "ul. św. Wawrzyńca 15",
+    "copy": {
+      "zh": "从旧电车车库入馆，在城市技术展里看交通工具和日常机械。",
+      "en": "Enter the old tram depot to see vehicles and everyday machinery in the urban technology exhibition.",
+      "pl": "W dawnej zajezdni zobacz pojazdy i codzienne urządzenia na wystawie techniki miejskiej.",
+      "ru": "В бывшем трамвайном депо посмотрите транспорт и бытовые механизмы на выставке городских технологий.",
+      "de": "Im alten Straßenbahndepot zeigt die Ausstellung zur Stadttechnik Fahrzeuge und Alltagsmaschinen."
+    },
+    "operator": "Muzeum Inżynierii i Techniki",
+    "official": "https://www.mit.krakow.pl/",
+    "next": "bernatek-footbridge",
+    "stop": "Wawrzyńca"
+  },
+  {
+    "slug": "old-synagogue",
+    "names": {
+      "pl": "Synagoga Stara",
+      "zh": "老犹太会堂",
+      "en": "Old Synagogue",
+      "ru": "Старая синагога",
+      "de": "Alte Synagoge"
+    },
+    "image": "/nearby/old-synagogue.jpg",
+    "photoPage": "https://krakow.wyborcza.pl/krakow/7%2C44425%2C18250125%2Cjozef-bosak-dawny-mieszkaniec-kazimierza-bylismy-tacy-sami.html",
+    "address": "ul. Szeroka 24",
+    "copy": {
+      "zh": "从塞罗卡街走到砖砌山墙前，再入馆看克拉科夫犹太历史展。",
+      "en": "Approach the brick gable from Szeroka, then explore the exhibition on Jewish life in Kraków.",
+      "pl": "Podejdź od Szerokiej pod ceglany szczyt, potem obejrzyj wystawę o krakowskich Żydach.",
+      "ru": "Подойдите с улицы Шерокой к кирпичному фронтону и посетите выставку о евреях Кракова.",
+      "de": "Geh von der Szeroka zum Backsteingiebel und besuche die Ausstellung zum jüdischen Leben in Krakau."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/branches/old-synagogue",
+    "next": "remuh-synagogue",
+    "stop": "Wawrzyńca"
+  },
+  {
+    "slug": "remuh-synagogue",
+    "names": {
+      "pl": "Synagoga Remu",
+      "zh": "雷穆犹太会堂",
+      "en": "Remuh Synagogue",
+      "ru": "Синагога Рему",
+      "de": "Remuh-Synagoge"
+    },
+    "image": "/nearby/remuh-synagogue.jpg",
+    "photoPage": "https://film-commission.pl/baza-lokacji/synagoga-remuh/",
+    "address": "ul. Szeroka 40",
+    "copy": {
+      "zh": "从塞罗卡街的门楼进庭院，给仍在使用的祈祷空间和墓园留出安静。",
+      "en": "Enter the courtyard from Szeroka and keep the active prayer space and cemetery quiet.",
+      "pl": "Wejdź na dziedziniec od Szerokiej i zachowaj ciszę przy czynnej synagodze i cmentarzu.",
+      "ru": "Войдите во двор с улицы Шерокой и соблюдайте тишину у действующей синагоги и кладбища.",
+      "de": "Betritt den Hof von der Szeroka und verhalte dich an der genutzten Synagoge und am Friedhof ruhig."
+    },
+    "operator": null,
+    "official": null,
+    "next": "old-synagogue",
+    "stop": "Miodowa"
+  },
+  {
+    "slug": "isaac-synagogue",
+    "names": {
+      "pl": "Synagoga Izaaka",
+      "zh": "以撒犹太会堂",
+      "en": "Isaac Synagogue",
+      "ru": "Синагога Исаака",
+      "de": "Isaak-Synagoge"
+    },
+    "image": "/nearby/isaac-synagogue.webp",
+    "photoPage": "https://film-commission.pl/en/locations/izaak-synagogue/",
+    "address": "ul. Kupa 18 / ul. Izaaka",
+    "copy": {
+      "zh": "从街角看两侧台阶和拱窗，入内留意祈祷厅的巴洛克灰泥装饰。",
+      "en": "View the twin stairs and arched windows from the corner, then look for Baroque stucco in the prayer hall.",
+      "pl": "Z rogu ulicy obejrzyj podwójne schody i łukowe okna, a wewnątrz barokowe stiuki sali modlitw.",
+      "ru": "С угла улицы видны парные лестницы и арочные окна. В зале обратите внимание на барочную лепнину.",
+      "de": "Von der Ecke siehst du die Doppeltreppe und Bogenfenster, im Betsaal den barocken Stuck."
+    },
+    "operator": null,
+    "official": null,
+    "next": "kupa-synagogue",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "kupa-synagogue",
+    "names": {
+      "pl": "Synagoga Kupa",
+      "zh": "库帕犹太会堂",
+      "en": "Kupa Synagogue",
+      "ru": "Синагога Купа",
+      "de": "Kupa-Synagoge"
+    },
+    "image": "/nearby/kupa-synagogue.jpg",
+    "photoPage": "https://film-commission.pl/en/locations/kupa-synagogue/",
+    "address": "ul. Miodowa 27",
+    "copy": {
+      "zh": "从米奥多瓦街看低矮石墙和高拱窗，把这处小会堂串入卡齐米日步行路线。",
+      "en": "See the low stonework and tall arched windows on Miodowa during a walk through Kazimierz.",
+      "pl": "Na Miodowej zobacz niski kamienny mur i wysokie łukowe okna podczas spaceru po Kazimierzu.",
+      "ru": "На Медовой улице обратите внимание на низкую каменную кладку и высокие арочные окна.",
+      "de": "Achte beim Spaziergang durch Kazimierz an der Miodowa auf das niedrige Mauerwerk und die hohen Bogenfenster."
+    },
+    "operator": null,
+    "official": null,
+    "next": "tempel-synagogue",
+    "stop": "Miodowa"
+  },
+  {
+    "slug": "tempel-synagogue",
+    "names": {
+      "pl": "Synagoga Tempel",
+      "zh": "坦佩尔犹太会堂",
+      "en": "Tempel Synagogue",
+      "ru": "Синагога Темпель",
+      "de": "Tempel-Synagoge"
+    },
+    "image": "/nearby/tempel-synagogue.webp",
+    "photoPage": "https://www.wmf.org/projects/tempel-synagogue",
+    "address": "ul. Miodowa 24",
+    "copy": {
+      "zh": "先看米奥多瓦街的对称外墙，入内时留意彩色玻璃和装饰画。",
+      "en": "Start at the symmetrical Miodowa façade and look for stained glass and painted decoration inside.",
+      "pl": "Zacznij przy symetrycznej fasadzie od Miodowej, a w środku wypatruj witraży i malowideł.",
+      "ru": "Начните с симметричного фасада на Медовой и обратите внимание на витражи и росписи внутри.",
+      "de": "Beginne an der symmetrischen Fassade an der Miodowa und achte innen auf Glasfenster und Malereien."
+    },
+    "operator": null,
+    "official": null,
+    "next": "kupa-synagogue",
+    "stop": "Miodowa"
+  },
+  {
+    "slug": "high-synagogue",
+    "names": {
+      "pl": "Synagoga Wysoka",
+      "zh": "高犹太会堂",
+      "en": "High Synagogue",
+      "ru": "Высокая синагога",
+      "de": "Hohe Synagoge"
+    },
+    "image": "/nearby/high-synagogue.webp",
+    "photoPage": "https://aordycz-krakow.blogspot.com/2017/03/synagoga-wysoka-w-krakowie.html",
+    "address": "ul. Józefa 38",
+    "copy": {
+      "zh": "沿约瑟夫街找上层高拱窗，这座会堂因祈祷厅位于楼上得名。",
+      "en": "Look for the upper arched windows on Józefa. The synagogue takes its name from its upstairs prayer hall.",
+      "pl": "Na Józefa poszukaj wysokich okien na piętrze. Stąd nazwa synagogi z salą modlitw na górze.",
+      "ru": "На улице Юзефа найдите высокие арочные окна. Название синагоги связано с залом на верхнем этаже.",
+      "de": "Suche an der Józefa nach den oberen Bogenfenstern. Der Name verweist auf den Betsaal im Obergeschoss."
+    },
+    "operator": null,
+    "official": null,
+    "next": "isaac-synagogue",
+    "stop": "Wawrzyńca"
+  },
+  {
+    "slug": "popper-synagogue",
+    "names": {
+      "pl": "Synagoga Poppera",
+      "zh": "波珀犹太会堂",
+      "en": "Popper Synagogue",
+      "ru": "Синагога Поппера",
+      "de": "Popper-Synagoge"
+    },
+    "image": "/nearby/popper-synagogue.jpg",
+    "photoPage": "https://kolekcje.polin.pl/synagoga-poppera-w-krakowie",
+    "address": "ul. Szeroka 16",
+    "copy": {
+      "zh": "从塞罗卡街辨认院门和扶壁，和同街的老犹太会堂一起看。",
+      "en": "Pick out the courtyard gate and buttresses on Szeroka, then continue to the Old Synagogue on the same street.",
+      "pl": "Rozpoznaj bramę i przypory przy Szerokiej, a potem przejdź tą ulicą do Starej Synagogi.",
+      "ru": "На Шерокой найдите ворота двора и контрфорсы, затем пройдите по той же улице к Старой синагоге.",
+      "de": "Achte an der Szeroka auf Hoftor und Strebepfeiler und geh weiter zur Alten Synagoge."
+    },
+    "operator": null,
+    "official": null,
+    "next": "old-synagogue",
+    "stop": "Miodowa"
+  },
+  {
+    "slug": "new-jewish-cemetery",
+    "names": {
+      "pl": "Nowy cmentarz żydowski",
+      "zh": "克拉科夫新犹太公墓",
+      "en": "New Jewish Cemetery",
+      "ru": "Новое еврейское кладбище",
+      "de": "Neuer Jüdischer Friedhof"
+    },
+    "image": "/nearby/new-jewish-cemetery.jpg",
+    "photoPage": "https://krakpawel.blogspot.com/2010/07/nowy-cmentarz-zydowski-w-krakowie-cz-i.html",
+    "address": "ul. Miodowa 55",
+    "copy": {
+      "zh": "沿墓园主径缓行，留意墓碑上的希伯来铭文和象征纹样。",
+      "en": "Walk quietly along the main path and notice the Hebrew inscriptions and symbols on the headstones.",
+      "pl": "Przejdź w ciszy główną aleją i przyjrzyj się hebrajskim inskrypcjom i symbolom na nagrobkach.",
+      "ru": "Тихо пройдите по главной аллее и рассмотрите надписи на иврите и символы на надгробиях.",
+      "de": "Geh leise den Hauptweg entlang und achte auf hebräische Inschriften und Symbole auf den Grabsteinen."
+    },
+    "operator": null,
+    "official": null,
+    "next": "galicia-jewish-museum",
+    "stop": "Miodowa"
+  },
+  {
+    "slug": "galicia-jewish-museum",
+    "names": {
+      "pl": "Żydowskie Muzeum Galicja",
+      "zh": "加利西亚犹太博物馆",
+      "en": "Galicia Jewish Museum",
+      "ru": "Еврейский музей «Галиция»",
+      "de": "Jüdisches Museum Galizien"
+    },
+    "image": "/nearby/galicia-jewish-museum.jpg",
+    "photoPage": "https://visitkrakow.com/kazimierz/",
+    "address": "ul. Dajwór 18",
+    "copy": {
+      "zh": "从墙画旁的入口进馆，通过摄影认识加利西亚的犹太遗产。",
+      "en": "Enter by the mural to explore Jewish heritage in Galicia through photography.",
+      "pl": "Wejdź obok muralu i poznaj żydowskie dziedzictwo Galicji poprzez fotografię.",
+      "ru": "Войдите рядом с муралом и познакомьтесь с еврейским наследием Галиции через фотографии.",
+      "de": "Geh am Wandbild hinein und entdecke das jüdische Erbe Galiziens anhand von Fotografien."
+    },
+    "operator": "Żydowskie Muzeum Galicja",
+    "official": "https://galiciajewishmuseum.org/",
+    "next": "old-synagogue",
+    "stop": "Wawrzyńca"
+  },
+  {
+    "slug": "plac-nowy",
+    "names": {
+      "pl": "Plac Nowy",
+      "zh": "新广场",
+      "en": "Plac Nowy",
+      "ru": "Новая площадь",
+      "de": "Plac Nowy"
+    },
+    "image": "/nearby/plac-nowy-view.jpg",
+    "photoPage": "https://zabytek.pl/pl/obiekty/g-280477",
+    "address": "Plac Nowy",
+    "copy": {
+      "zh": "绕中央圆形市场一圈，从窗口买一份烤面包小吃。",
+      "en": "Circle the round market hall and order a zapiekanka from a serving window.",
+      "pl": "Obejdź Okrąglak i zamów zapiekankę w jednym z okienek.",
+      "ru": "Обойдите круглый рынок и закажите запеканку у одного из окошек.",
+      "de": "Geh um die runde Markthalle und bestell eine Zapiekanka an einem der Fenster."
+    },
+    "operator": null,
+    "official": null,
+    "next": "wolnica-square",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "wolnica-square",
+    "names": {
+      "pl": "Plac Wolnica",
+      "zh": "沃尔尼察广场",
+      "en": "Wolnica Square",
+      "ru": "Площадь Вольница",
+      "de": "Wolnica-Platz"
+    },
+    "image": "/nearby/wolnica-square.webp",
+    "photoPage": "https://lovekrakow.pl/drewniany-plac-wolnica-radni-mowia-nie",
+    "address": "Plac Wolnica",
+    "copy": {
+      "zh": "从开阔广场看卡齐米日旧市政厅，再走向圣体圣殿。",
+      "en": "View the former Kazimierz town hall from the open square, then walk to Corpus Christi Basilica.",
+      "pl": "Spójrz z placu na dawny ratusz Kazimierza, a potem idź w stronę bazyliki Bożego Ciała.",
+      "ru": "Посмотрите с площади на бывшую ратушу Казимежа, затем пройдите к базилике Тела Христова.",
+      "de": "Schau vom Platz auf das alte Rathaus von Kazimierz und geh dann zur Fronleichnamsbasilika."
+    },
+    "operator": null,
+    "official": null,
+    "next": "ethnographic-museum",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "corpus-christi-basilica",
+    "names": {
+      "pl": "Bazylika Bożego Ciała",
+      "zh": "圣体圣殿",
+      "en": "Corpus Christi Basilica",
+      "ru": "Базилика Тела Христова",
+      "de": "Fronleichnamsbasilika"
+    },
+    "image": "/nearby/corpus-christi-basilica.jpg",
+    "photoPage": "https://www.inyourpocket.com/krakow/corpus-christi-church_50555v",
+    "address": "ul. Bożego Ciała 26",
+    "copy": {
+      "zh": "从街上看高耸的砖墙和尖拱，进殿后留意巴洛克主祭坛。",
+      "en": "See the tall brick walls and pointed arches from the street, then look for the Baroque high altar inside.",
+      "pl": "Z ulicy obejrzyj ceglane mury i ostre łuki, a w środku barokowy ołtarz główny.",
+      "ru": "С улицы видны высокие кирпичные стены и стрельчатые арки, внутри — барочный главный алтарь.",
+      "de": "Von der Straße siehst du hohe Backsteinmauern und Spitzbögen. Innen lohnt der Blick auf den barocken Hochaltar."
+    },
+    "operator": null,
+    "official": null,
+    "next": "wolnica-square",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "st-catherine-church",
+    "names": {
+      "pl": "Kościół św. Katarzyny",
+      "zh": "圣凯瑟琳教堂",
+      "en": "St Catherine’s Church",
+      "ru": "Костёл Святой Екатерины",
+      "de": "Katharinenkirche"
+    },
+    "image": "/nearby/st-catherine-church.webp",
+    "photoPage": "https://www.inyourpocket.com/krakow/st-catherines-church_17090v",
+    "address": "ul. Augustiańska 7",
+    "copy": {
+      "zh": "沿奥古斯丁街看哥特式扶壁和南侧门廊，入内留意主祭坛。",
+      "en": "Follow Augustiańska to see the Gothic buttresses and south porch, then look for the high altar inside.",
+      "pl": "Idź Augustiańską wzdłuż gotyckich przypór i południowej kruchty, a w środku zobacz ołtarz główny.",
+      "ru": "Пройдите по Августинской вдоль готических контрфорсов и южного портика, внутри осмотрите главный алтарь.",
+      "de": "Folge der Augustiańska zu den gotischen Strebepfeilern und der Südvorhalle. Drinnen siehst du den Hochaltar."
+    },
+    "operator": null,
+    "official": null,
+    "next": "skalka",
+    "stop": "Plac Wolnica"
+  },
+  {
+    "slug": "skalka",
+    "names": {
+      "pl": "Skałka",
+      "zh": "斯卡乌卡圣殿",
+      "en": "Skałka Basilica",
+      "ru": "Базилика на Скалке",
+      "de": "Basilika auf der Skałka"
+    },
+    "image": "/nearby/skalka.jpg",
+    "photoPage": "https://www.krakow.pl/turystyka/1297%2Cartykul%2Ctrasa-sw--stanislawa.html",
+    "address": "ul. Skałeczna 15",
+    "copy": {
+      "zh": "经台阶看巴洛克双塔正面，再了解教堂与圣斯坦尼斯瓦夫的联系。",
+      "en": "Approach the twin-towered Baroque façade by the steps and learn how the church is linked to St Stanislaus.",
+      "pl": "Podejdź schodami pod barokową fasadę z dwiema wieżami i poznaj związek kościoła ze św. Stanisławem.",
+      "ru": "Поднимитесь к барочному фасаду с двумя башнями и узнайте о связи храма со святым Станиславом.",
+      "de": "Geh die Stufen zur barocken Doppelturmfassade hinauf und erfahre, wie die Kirche mit dem heiligen Stanislaus verbunden ist."
+    },
+    "operator": "Paulini",
+    "official": "https://skalka.paulini.pl/",
+    "next": "st-catherine-church",
+    "stop": "Plac Wolnica"
+  }
+]

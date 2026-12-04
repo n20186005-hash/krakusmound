@@ -1,4 +1,7 @@
+import { HomeSchema, homeMetadata } from '@/components/HomeSchema';
 import { setRequestLocale } from 'next-intl/server';
+import { labels } from '@/data/nearby';
+import type { Locale } from '@/i18n/routing';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -20,6 +23,8 @@ import WeatherSection from '@/components/WeatherSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 
+export const generateMetadata = homeMetadata;
+
 export default async function HomePage({
   params,
 }: {
@@ -30,6 +35,7 @@ export default async function HomePage({
 
   return (
     <>
+      <HomeSchema locale={locale} />
       <Header />
       <main>
         <Hero />
@@ -49,6 +55,11 @@ export default async function HomePage({
         <FAQSection />
         <WeatherSection />
         <MapEmbed />
+        <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+          <a href={`/${locale}/nearby`} className="font-display text-xl font-semibold underline">
+            {labels[locale as Locale][0]}
+          </a>
+        </section>
         <SourcesSection />
       </main>
       <Footer />

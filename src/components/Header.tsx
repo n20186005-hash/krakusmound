@@ -1,20 +1,23 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
+export default function Header({ solid = false }: { solid?: boolean }) {
+  const locale = useLocale();
   const t = useTranslations('header');
   const siteName = t('siteName') || 'Krakus Mound';
-  const [scrolled, setScrolled] = useState(false);
+  const [hasScrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handler, { passive: true });
     return () => window.removeEventListener('scroll', handler);
   }, []);
+
+  const scrolled = solid || hasScrolled;
 
   return (
     <header
@@ -26,7 +29,7 @@ export default function Header() {
       }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href="/" className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
+        <a href={solid ? `/${locale}` : "/"} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
           {siteName}
         </a>
 
@@ -34,7 +37,7 @@ export default function Header() {
           {(['stories', 'facilities', 'gallery', 'reviews', 'faq', 'map'] as const).map((section) => (
             <a
               key={section}
-              href={`/#${section}`}
+              href={solid ? `/${locale}#${section}` : `/#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
