@@ -1,0 +1,237 @@
+import type { Metadata } from 'next';
+import { routing } from '@/i18n/routing';
+import { getMessages } from 'next-intl/server';
+
+const baseUrl = 'https://krakusmound.com';
+const MAPS_URL = 'https://maps.app.goo.gl/nKLB2UWiMWqCKgoV8';
+const HERO_IMAGE = `${baseUrl}/gallery/krakus-mound-1.jpg`;
+const SECOND_IMAGE = `${baseUrl}/gallery/krakus-mound-2.jpg`;
+
+const htmlLang: Record<string, string> = {
+  zh: 'zh-CN',
+  en: 'en',
+  pl: 'pl',
+  ru: 'ru',
+  de: 'de',
+};
+
+const localeName: Record<string, string> = {
+  zh: '克拉庫斯丘',
+  en: 'Krakus Mound',
+  pl: 'Kopiec Krakusa',
+  ru: 'Курган Крака',
+  de: 'Krakus-Hügel',
+};
+
+const addressRegion: Record<string, string> = {
+  zh: '小波兰省',
+  en: 'Lesser Poland Voivodeship',
+  pl: 'małopolskie',
+  ru: 'Малопольское воеводство',
+  de: 'Woiwodschaft Kleinpolen',
+};
+
+const addressCountryName: Record<string, string> = {
+  zh: '波兰',
+  en: 'Poland',
+  pl: 'Polska',
+  ru: 'Польша',
+  de: 'Polen',
+};
+
+const addressLocality: Record<string, string> = {
+  zh: '克拉科夫',
+  en: 'Kraków',
+  pl: 'Kraków',
+  ru: 'Краков',
+  de: 'Krakau',
+};
+
+const alternateNames = [
+  'Krakus Mound',
+  'Kopiec Krakusa',
+  '克拉庫斯丘',
+  'Kurhan Krakusa',
+  'Krakus Mound (Kraków)',
+];
+
+const LATITUDE = 50.0380786;
+const LONGITUDE = 19.9584364;
+
+export async function homeMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const messages = (await import(`@/messages/${locale}.json`)).default;
+  const selfUrl = `${baseUrl}/${locale}`;
+
+  const languages: Record<string, string> = {};
+  for (const [lang, url] of Object.entries({ zh: `${baseUrl}/zh`, en: `${baseUrl}/en`, pl: `${baseUrl}/pl`, ru: `${baseUrl}/ru`, de: `${baseUrl}/de` })) {
+    if (lang === 'zh') languages['zh-CN'] = url;
+    else if (lang === 'en') languages['en-US'] = url;
+    else languages[lang] = url;
+  }
+  languages['x-default'] = `${baseUrl}/pl`;
+
+  const ogLocaleMap: Record<string, string> = {
+    zh: 'zh_CN',
+    en: 'en_US',
+    pl: 'pl_PL',
+    ru: 'ru_RU',
+    de: 'de_DE',
+  };
+
+  return {
+    metadataBase: new URL(baseUrl),
+    title: messages.meta.title,
+    description: messages.meta.description,
+    alternates: {
+      canonical: selfUrl,
+      languages,
+    },
+    openGraph: {
+      title: messages.meta.title,
+      description: messages.meta.description,
+      url: selfUrl,
+      siteName: 'Krakus Mound',
+      locale: ogLocaleMap[locale] || 'en_US',
+      type: 'website',
+      images: [
+        {
+          url: HERO_IMAGE,
+          alt: `${localeName[locale]} – main view in ${addressLocality[locale]}, ${addressCountryName[locale]}`,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: messages.meta.title,
+      description: messages.meta.description,
+      images: [HERO_IMAGE],
+    },
+  };
+}
+
+
+export async function HomeSchema({ locale }: { locale: string }) {
+  const messages = await getMessages();
+  const selfUrl = `${baseUrl}/${locale}`;
+
+  const touristAttractionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    '@id': `${baseUrl}/#attraction`,
+    name: localeName[locale],
+    alternateName: alternateNames,
+    description: messages.meta.description,
+    url: selfUrl,
+    image: [HERO_IMAGE, SECOND_IMAGE],
+    isAccessibleForFree: true,
+    touristType: ['Prehistoric burial mound', 'Panoramic viewpoint', 'Historical landmark'],
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: addressLocality[locale],
+      addressRegion: addressRegion[locale],
+      postalCode: '30-543',
+      addressCountry: 'PL',
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: LATITUDE,
+      longitude: LONGITUDE,
+    },
+    hasMap: MAPS_URL,
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '4.8',
+      reviewCount: 11403,
+      bestRating: 5,
+    },
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: [
+        'Monday',
+        'Tuesday',
+        'Wednesday',
+        'Thursday',
+        'Friday',
+        'Saturday',
+        'Sunday',
+      ],
+      opens: '00:00',
+      closes: '23:59',
+    },
+    sameAs: [MAPS_URL, 'https://www.poland.travel/en', 'https://visitkrakow.com/'],
+  };
+
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${baseUrl}/#organization`,
+    name: 'Krakus Mound',
+    url: baseUrl,
+    logo: `${baseUrl}/icons/icon.svg`,
+  };
+
+  const websiteSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${baseUrl}/#website`,
+    url: baseUrl,
+    name: 'Krakus Mound',
+    inLanguage: htmlLang[locale] || 'en',
+    publisher: { '@id': `${baseUrl}/#organization` },
+  };
+
+  const faqItems = ((messages as any)?.faq?.items || []).map((it: any) => ({
+    '@type': 'Question',
+    name: it.q,
+    acceptedAnswer: { '@type': 'Answer', text: it.a },
+  }));
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${baseUrl}/#faq`,
+    mainEntity: faqItems,
+  };
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${baseUrl}/#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+      { '@type': 'ListItem', position: 2, name: localeName[locale] || 'Krakus Mound', item: selfUrl },
+    ],
+  };
+
+  const webPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${selfUrl}#webpage`,
+    name: messages.meta.title,
+    description: messages.meta.description,
+    url: selfUrl,
+    inLanguage: htmlLang[locale] || 'en',
+    isPartOf: { '@id': `${baseUrl}/#website` },
+    primaryImageOfPage: { '@id': `${baseUrl}/#attraction` },
+    breadcrumb: { '@id': `${baseUrl}/#breadcrumb` },
+  };
+
+  const jsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      organizationSchema,
+      websiteSchema,
+      touristAttractionSchema,
+      faqSchema,
+      breadcrumbSchema,
+      webPageSchema,
+    ],
+  });
+
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />;
+}

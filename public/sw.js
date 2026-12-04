@@ -2,7 +2,7 @@
  * Network-first for navigation, stale-while-revalidate for assets,
  * offline fallback to the Polish home page (/pl).
  */
-const PAGES_CACHE = 'krakusmound-pages-v1';
+const PAGES_CACHE = 'krakusmound-pages-v2';
 const ASSETS_CACHE = 'krakusmound-assets-v1';
 const OFFLINE_URL = '/pl';
 
@@ -34,11 +34,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(PAGES_CACHE).then((cache) => {
-            cache.put(OFFLINE_URL, copy);
-            cache.put('/pl', response.clone());
-          });
+          if (response.ok && !response.redirected) {
+            const copy = response.clone();
+            event.waitUntil(caches.open(PAGES_CACHE).then(cache => cache.put(request, copy)));
+          }
           return response;
         })
         .catch(() =>

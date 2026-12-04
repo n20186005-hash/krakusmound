@@ -1,4 +1,8 @@
+import { HomeSchema, homeMetadata } from '@/components/HomeSchema';
 import { setRequestLocale } from 'next-intl/server';
+import { labels, places } from '@/data/nearby';
+import { editorialLabels } from '@/data/nearby-editorial';
+import type { Locale } from '@/i18n/routing';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -20,6 +24,8 @@ import WeatherSection from '@/components/WeatherSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 
+export const generateMetadata = homeMetadata;
+
 export default async function HomePage({
   params,
 }: {
@@ -27,9 +33,12 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const lang = locale as Locale;
+  const featured = ['bednarski-park', 'eagle-pharmacy', 'bernatek-footbridge', 'old-synagogue', 'manggha', 'wawel-royal-castle'];
 
   return (
     <>
+      <HomeSchema locale={locale} />
       <Header />
       <main>
         <Hero />
@@ -49,6 +58,18 @@ export default async function HomePage({
         <FAQSection />
         <WeatherSection />
         <MapEmbed />
+        <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6" aria-labelledby="nearby-heading">
+          <h2 id="nearby-heading" className="font-display text-3xl font-bold">{editorialLabels[lang].home}</h2>
+          <p className="mt-3">{labels[lang][1]}</p>
+          <ul className="my-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {places.filter(place => featured.includes(place.slug)).map(place => (
+              <li key={place.slug} className="rounded-lg border p-4" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+                <a href={`/${locale}/nearby/${place.slug}`} className="font-semibold underline">{place.names[lang]}</a>
+              </li>
+            ))}
+          </ul>
+          <a href={`/${locale}/nearby`} className="font-semibold underline">{labels[lang][10]}</a>
+        </section>
         <SourcesSection />
       </main>
       <Footer />

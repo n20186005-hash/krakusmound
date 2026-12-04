@@ -1,0 +1,816 @@
+{
+  "bednarski-park": {
+    "zh": {
+      "history": "公园由贝德纳尔斯基推动营建，1896 年在旧石灰岩采场开放。",
+      "photoTip": "从上层步道把岩壁和树冠拍在同一画面，沿主径返回。"
+    },
+    "en": {
+      "history": "Bednarski championed the park, opened in 1896 on a former limestone quarry.",
+      "photoTip": "Frame the quarry wall and canopy from an upper path, then return by the main avenue."
+    },
+    "pl": {
+      "history": "Park otwarto w 1896 r. w dawnym kamieniołomie z inicjatywy Bednarskiego.",
+      "photoTip": "Z górnej ścieżki obejmij kadrem skały i korony drzew, a wróć główną aleją."
+    },
+    "ru": {
+      "history": "Парк открыли в 1896 году в бывшем карьере по инициативе Беднарского.",
+      "photoTip": "С верхней дорожки снимите скалы и кроны в одном кадре, затем вернитесь по главной аллее."
+    },
+    "de": {
+      "history": "Der Park entstand auf Bednarskis Initiative und öffnete 1896 im früheren Kalksteinbruch.",
+      "photoTip": "Fasse Fels und Baumkronen vom oberen Weg ins Bild und gehe über die Hauptallee zurück."
+    }
+  },
+  "st-joseph-church": {
+    "zh": {
+      "history": "这座新哥特式教堂建于 20 世纪初，中央尖塔把广场的视线引向山坡。",
+      "photoTip": "从广场下端拍整座立面，礼拜期间在广场停留。"
+    },
+    "en": {
+      "history": "The early twentieth-century Gothic Revival church uses its central spire to draw the square’s sightline uphill.",
+      "photoTip": "Frame the whole façade from the lower end of the square and stay outside during services."
+    },
+    "pl": {
+      "history": "Neogotycki kościół z początku XX w. zamyka oś rynku wysoką wieżą.",
+      "photoTip": "Ujmij całą fasadę z dolnego krańca rynku, a podczas nabożeństw zostań na placu."
+    },
+    "ru": {
+      "history": "Неоготический храм начала XX века замыкает перспективу площади высоким шпилем.",
+      "photoTip": "Снимите весь фасад с нижнего края площади, а во время службы оставайтесь снаружи."
+    },
+    "de": {
+      "history": "Die neugotische Kirche vom Anfang des 20. Jahrhunderts schließt die Platzachse mit ihrem hohen Turm ab.",
+      "photoTip": "Fotografiere die ganze Fassade vom unteren Platzende und bleib während des Gottesdienstes auf dem Platz."
+    }
+  },
+  "st-benedict-church": {
+    "zh": {
+      "history": "拉索塔山上的小教堂保留了早期礼拜建筑的遗存，白墙和低矮木瓦屋顶十分醒目。",
+      "photoTip": "从草坡步道斜拍山墙和小钟楼，把室内参观留给开放日。"
+    },
+    "en": {
+      "history": "The chapel on Lasota Hill preserves traces of an earlier sanctuary beneath its low shingled roof.",
+      "photoTip": "Photograph the gable and bell turret from the hillside path and save the interior for an open day."
+    },
+    "pl": {
+      "history": "Kaplica na wzgórzu Lasoty kryje relikty wcześniejszej świątyni pod niskim gontowym dachem.",
+      "photoTip": "Sfotografuj szczyt i sygnaturkę ze ścieżki na zboczu, a wnętrze zostaw na dzień otwarty."
+    },
+    "ru": {
+      "history": "Часовня на холме Ласоты хранит следы раннего храма под низкой гонтовой крышей.",
+      "photoTip": "Снимите фронтон и звонницу с тропы на склоне, а интерьер оставьте на день открытых дверей."
+    },
+    "de": {
+      "history": "Die Kapelle auf dem Lasota-Hügel bewahrt Reste eines älteren Sakralbaus unter ihrem niedrigen Schindeldach.",
+      "photoTip": "Fotografiere Giebel und Dachreiter vom Hangweg und besichtige das Innere an einem Öffnungstag."
+    }
+  },
+  "st-benedict-fort": {
+    "zh": {
+      "history": "十九世纪奥地利防御体系留下这座砖堡，它与山顶小教堂形成鲜明对比。",
+      "photoTip": "从公共道路拍砖墙转角与射孔，沿原路回到山顶小教堂附近。"
+    },
+    "en": {
+      "history": "This brick fort belonged to Kraków’s nineteenth-century Austrian defences and contrasts with the small hilltop church.",
+      "photoTip": "Frame the brick corner and loopholes from the public road, then double back toward the chapel."
+    },
+    "pl": {
+      "history": "Ceglany fort należał do XIX-wiecznych austriackich umocnień Krakowa i kontrastuje z małym kościołem.",
+      "photoTip": "Ujmij narożnik i strzelnice z drogi publicznej, a potem wróć w stronę kaplicy."
+    },
+    "ru": {
+      "history": "Кирпичный форт входил в австрийскую оборонительную систему XIX века и контрастирует с небольшой церковью.",
+      "photoTip": "Снимите угол стены и бойницы с общественной дороги, затем вернитесь к часовне."
+    },
+    "de": {
+      "history": "Das Backsteinfort gehörte zur österreichischen Befestigung des 19. Jahrhunderts und setzt sich von der kleinen Kirche ab.",
+      "photoTip": "Fotografiere Mauerecke und Schießscharten vom öffentlichen Weg und geh zurück zur Kapelle."
+    }
+  },
+  "old-podgorze-cemetery": {
+    "zh": {
+      "history": "这座旧墓园记录了波德古热作为独立城市的历史，石门内的墓碑保留了当地家族的姓名。",
+      "photoTip": "在门外拍入口全景。入内走主径，避开祭扫人群取景。"
+    },
+    "en": {
+      "history": "The cemetery recalls Podgórze’s years as a separate town, with family names still legible inside the stone gate.",
+      "photoTip": "Photograph the gate from outside. Use the main path inside and give mourners privacy."
+    },
+    "pl": {
+      "history": "Nekropolia pamięta czasy samodzielnego Podgórza, a za kamienną bramą zachowały się nazwiska lokalnych rodzin.",
+      "photoTip": "Zrób zdjęcie bramy od zewnątrz. Na terenie idź główną alejką i uszanuj prywatność odwiedzających groby."
+    },
+    "ru": {
+      "history": "Некрополь хранит память о самостоятельном Подгуже: за каменными воротами сохранились имена местных семей.",
+      "photoTip": "Снимите ворота снаружи. Внутри держитесь главной аллеи и уважайте покой посетителей могил."
+    },
+    "de": {
+      "history": "Der Friedhof erinnert an das eigenständige Podgórze. Hinter dem Steintor sind Namen örtlicher Familien erhalten.",
+      "photoTip": "Fotografiere das Tor von außen. Bleib drinnen auf dem Hauptweg und respektiere die Privatsphäre Trauernder."
+    }
+  },
+  "liban-quarry": {
+    "zh": {
+      "history": "采石留下的陡壁展示了石灰岩地层。这里在二战期间曾设有劳工营。",
+      "photoTip": "在克拉库斯丘公共步道上用长焦取景，沿标示道路下山。"
+    },
+    "en": {
+      "history": "The quarry walls expose the limestone beds. A forced-labour camp operated here during the Second World War.",
+      "photoTip": "Use a longer lens from public paths on Krakus Mound and descend by marked access routes."
+    },
+    "pl": {
+      "history": "Ściany wyrobiska odsłaniają warstwy wapienia. W czasie II wojny światowej działał tu obóz pracy przymusowej.",
+      "photoTip": "Użyj dłuższego obiektywu z publicznej ścieżki na kopcu Krakusa i zejdź oznakowaną drogą."
+    },
+    "ru": {
+      "history": "Стенки карьера обнажают пласты известняка. Во время Второй мировой войны здесь действовал лагерь принудительного труда.",
+      "photoTip": "Снимайте длиннофокусным объективом с общественной тропы кургана и спускайтесь по размеченному пути."
+    },
+    "de": {
+      "history": "Die Abbauwände zeigen die Kalksteinschichten. Im Zweiten Weltkrieg befand sich hier ein Zwangsarbeitslager.",
+      "photoTip": "Nutze ein Teleobjektiv vom öffentlichen Weg am Krakus-Hügel und steige auf dem markierten Zugang ab."
+    }
+  },
+  "kl-plaszow": {
+    "zh": {
+      "history": "纪念地保留原集中营地形，户外展板把道路、点名场和墓地放回历史地图。",
+      "photoTip": "沿标识步道看纪念碑和地形，留足日照时间读展板。"
+    },
+    "en": {
+      "history": "The memorial preserves the terrain of the former camp; outdoor panels identify roads, the roll-call square and cemeteries.",
+      "photoTip": "Follow marked paths for views of the memorial and terrain. Allow enough daylight to read the panels."
+    },
+    "pl": {
+      "history": "Miejsce pamięci zachowuje układ dawnego obozu, a tablice wskazują drogi, plac apelowy i cmentarze.",
+      "photoTip": "Idź oznakowanymi ścieżkami, obejrzyj pomnik i zostaw czas na czytanie tablic przed zmrokiem."
+    },
+    "ru": {
+      "history": "Мемориал сохраняет рельеф бывшего лагеря; стенды отмечают дороги, плац и кладбища.",
+      "photoTip": "Идите по отмеченным тропам к памятнику и оставьте время на чтение стендов до темноты."
+    },
+    "de": {
+      "history": "Die Gedenkstätte bewahrt das Gelände des ehemaligen Lagers. Tafeln erklären Wege, Appellplatz und Friedhöfe.",
+      "photoTip": "Folge den markierten Wegen zur Gedenkstätte und plane Tageslicht zum Lesen der Tafeln ein."
+    }
+  },
+  "podgorze-market-square": {
+    "zh": {
+      "history": "波德古热曾独立建市。这处市场广场仍把旧街屋和山坡上的教堂连成一条轴线。",
+      "photoTip": "沿广场边缘拍街屋和教堂同框，再从行人过街处转向公园。"
+    },
+    "en": {
+      "history": "Podgórze was once a separate town. Its market square still aligns the old houses with the church on the slope.",
+      "photoTip": "Frame the townhouses with the church from the square’s edge, then use the crossings toward the park."
+    },
+    "pl": {
+      "history": "Podgórze było osobnym miastem. Rynek wciąż łączy osie dawnych kamienic z kościołem pod wzgórzem.",
+      "photoTip": "Z obrzeża rynku sfotografuj kamienice z kościołem, potem przejdź w stronę parku po przejściach."
+    },
+    "ru": {
+      "history": "Подгуже было отдельным городом. Рыночная площадь до сих пор связывает старые дома с храмом на склоне.",
+      "photoTip": "С края площади снимите дома и костёл вместе, затем идите к парку по переходам."
+    },
+    "de": {
+      "history": "Podgórze war eine eigenständige Stadt. Der Marktplatz verbindet die alten Häuser mit der Kirche am Hang.",
+      "photoTip": "Fotografiere Häuser und Kirche vom Platzrand und nutze die Übergänge Richtung Park."
+    }
+  },
+  "ghetto-heroes-square": {
+    "zh": {
+      "history": "占领时期这里是隔都的集结地，散置的空椅纪念被驱逐的居民。",
+      "photoTip": "站在铺石区边缘拍椅子的间距和街屋背景，再步行到老鹰药房。"
+    },
+    "en": {
+      "history": "The square served as a gathering point in the wartime ghetto. Empty chairs commemorate residents who were deported.",
+      "photoTip": "From the edge of the paving, photograph the spacing of the chairs against the buildings before walking to the pharmacy."
+    },
+    "pl": {
+      "history": "Plac był miejscem zbiórek w okupacyjnym getcie. Puste krzesła upamiętniają deportowanych mieszkańców.",
+      "photoTip": "Z brzegu brukowanej części uchwyć układ krzeseł na tle kamienic, potem podejdź do apteki."
+    },
+    "ru": {
+      "history": "Во время оккупации здесь собирали жителей гетто. Пустые стулья напоминают о депортированных.",
+      "photoTip": "С края мостовой снимите ряды стульев на фоне домов, затем подойдите к аптеке."
+    },
+    "de": {
+      "history": "Der Platz diente im Ghetto als Sammelstelle. Die leeren Stühle erinnern an die deportierten Bewohner.",
+      "photoTip": "Halte vom Rand der Pflasterfläche die Abstände der Stühle vor den Häusern fest und geh dann zur Apotheke."
+    }
+  },
+  "eagle-pharmacy": {
+    "zh": {
+      "history": "潘凯维奇的药房在隔都时期继续营业。展览借助柜台、药柜和档案讲述这段历史。",
+      "photoTip": "在广场上拍街角招牌，入馆后按展厅提示拍摄。"
+    },
+    "en": {
+      "history": "Pankiewicz’s pharmacy remained open in the ghetto. The exhibition tells that story through counters, cabinets and records.",
+      "photoTip": "Photograph the corner sign from the square and follow gallery rules indoors."
+    },
+    "pl": {
+      "history": "Apteka Pankiewicza działała w getcie. Ekspozycja opowiada jej historię przez lady, szafy i dokumenty.",
+      "photoTip": "Sfotografuj szyld narożny od strony placu, a wewnątrz stosuj zasady ekspozycji."
+    },
+    "ru": {
+      "history": "Аптека Панкевича работала в гетто. Её историю рассказывают прилавки, шкафы и документы экспозиции.",
+      "photoTip": "Снимите угловую вывеску с площади, а внутри следуйте правилам съёмки."
+    },
+    "de": {
+      "history": "Pankiewiczs Apotheke blieb im Ghetto geöffnet. Theken, Schränke und Dokumente erzählen diese Geschichte.",
+      "photoTip": "Fotografiere das Eckschild vom Platz aus und beachte drinnen die Ausstellungsregeln."
+    }
+  },
+  "museum-of-podgorze": {
+    "zh": {
+      "history": "博物馆设在旧旅店，常设展以维斯瓦河南岸的城市发展为线索。",
+      "photoTip": "从人行道拍入口拱门，进馆先找介绍波德古热独立建市的展区。"
+    },
+    "en": {
+      "history": "The museum occupies a former inn and traces the growth of the town south of the Vistula.",
+      "photoTip": "Photograph the entrance arch from the pavement and begin with the displays about Podgórze as a separate town."
+    },
+    "pl": {
+      "history": "Muzeum mieści się w dawnym zajeździe i pokazuje rozwój miasta na południe od Wisły.",
+      "photoTip": "Z chodnika sfotografuj łuk wejścia, a w środku zacznij od części o samodzielnym Podgórzu."
+    },
+    "ru": {
+      "history": "Музей размещён в бывшем постоялом дворе и рассказывает о развитии города южнее Вислы.",
+      "photoTip": "С тротуара снимите входную арку, а внутри начните с раздела о самостоятельном Подгуже."
+    },
+    "de": {
+      "history": "Das Museum im früheren Gasthof erzählt die Stadtentwicklung südlich der Weichsel.",
+      "photoTip": "Fotografiere den Eingangsbogen vom Gehweg und beginne drinnen beim eigenständigen Podgórze."
+    }
+  },
+  "schindler-factory": {
+    "zh": {
+      "history": "原搪瓷工厂的厂门保留工业街区尺度，常设展聚焦德军占领下的克拉科夫。",
+      "photoTip": "预约入馆时段，从利波瓦街拍厂门招牌，再步行到相邻的 MOCAK。"
+    },
+    "en": {
+      "history": "The enamelworks entrance preserves the industrial streetscape, while the permanent exhibition focuses on Kraków under German occupation.",
+      "photoTip": "Book an entry slot, photograph the factory sign from Lipowa and walk to neighbouring MOCAK."
+    },
+    "pl": {
+      "history": "Brama dawnej emalierni przypomina o przemysłowej ulicy, a stała wystawa pokazuje Kraków pod okupacją niemiecką.",
+      "photoTip": "Zarezerwuj godzinę wejścia, sfotografuj szyld od Lipowej i przejdź do sąsiedniego MOCAK-u."
+    },
+    "ru": {
+      "history": "Ворота эмалировочной фабрики сохраняют индустриальный облик улицы, а выставка посвящена Кракову под немецкой оккупацией.",
+      "photoTip": "Забронируйте время, снимите вывеску с улицы Липовой и пройдите в соседний MOCAK."
+    },
+    "de": {
+      "history": "Das Werkstor bewahrt den Industriecharakter der Straße. Die Dauerausstellung zeigt Krakau unter deutscher Besatzung.",
+      "photoTip": "Buche ein Zeitfenster, fotografiere das Werksschild von der Lipowa und geh zum benachbarten MOCAK."
+    }
+  },
+  "mocak": {
+    "zh": {
+      "history": "博物馆把旧厂区改为当代艺术空间，锯齿形屋顶延续工业建筑的轮廓。",
+      "photoTip": "从院内斜拍屋顶轮廓和玻璃入口，入馆前查看临展安排。"
+    },
+    "en": {
+      "history": "The museum reuses factory land for contemporary art; sawtooth roofs recall its industrial setting.",
+      "photoTip": "Frame the roofline and glass entrance diagonally from the forecourt, then check the temporary exhibitions."
+    },
+    "pl": {
+      "history": "Muzeum zajmuje teren fabryczny, a zębate dachy nawiązują do przemysłowej zabudowy.",
+      "photoTip": "Z dziedzińca sfotografuj ukośnie dachy i szklane wejście, po czym sprawdź wystawy czasowe."
+    },
+    "ru": {
+      "history": "Музей занял фабричную территорию, а зубчатые крыши напоминают об индустриальной архитектуре.",
+      "photoTip": "Со двора снимите крыши и стеклянный вход по диагонали, затем уточните программу временных выставок."
+    },
+    "de": {
+      "history": "Das Museum nutzt das Fabrikgelände für Gegenwartskunst. Sheddächer greifen die Industriearchitektur auf.",
+      "photoTip": "Fotografiere Dachlinie und Glaseingang schräg vom Vorplatz und prüfe die Wechselausstellungen."
+    }
+  },
+  "cricoteka": {
+    "zh": {
+      "history": "新展厅跨在旧电厂上方，馆内保存康托尔剧场的布景、道具和档案。",
+      "photoTip": "从河岸步道把旧厂房和悬挑展厅一起拍下，再从街道入口进馆。"
+    },
+    "en": {
+      "history": "New galleries bridge the former power station, housing set pieces, props and records of Kantor’s theatre.",
+      "photoTip": "From the riverside path, frame the old plant beneath the overhanging galleries, then enter from the street."
+    },
+    "pl": {
+      "history": "Nowe galerie rozpięto nad dawną elektrownią. W środku są scenografie, rekwizyty i archiwa teatru Kantora.",
+      "photoTip": "Z bulwaru ujmij elektrownię pod wspornikową bryłą, a do środka wejdź od ulicy."
+    },
+    "ru": {
+      "history": "Новые залы нависают над бывшей электростанцией. Внутри — декорации, реквизит и архив театра Кантора.",
+      "photoTip": "С набережной снимите старое здание под нависающими залами, затем войдите с улицы."
+    },
+    "de": {
+      "history": "Neue Galerien überspannen das frühere Kraftwerk. Darin liegen Bühnenbilder, Requisiten und das Archiv von Kantors Theater.",
+      "photoTip": "Fotografiere vom Ufer das Kraftwerk unter dem auskragenden Neubau und gehe dann zum Straßeneingang."
+    }
+  },
+  "bernatek-footbridge": {
+    "zh": {
+      "history": "2010 年启用的桥把两岸街区直接连起来，钢拱和悬索上方可见平衡雕塑。",
+      "photoTip": "从河岸把钢拱和人物一起收入画面，过桥时走人行侧。"
+    },
+    "en": {
+      "history": "Opened in 2010, the bridge reconnects the two districts. Balancing figures hang among its steel arch and cables.",
+      "photoTip": "Frame the arch and figures together from the riverbank and cross on the pedestrian side."
+    },
+    "pl": {
+      "history": "Otwarta w 2010 r. kładka łączy obie dzielnice. Między stalowym łukiem i linami balansują rzeźby.",
+      "photoTip": "Z brzegu ujmij łuk i figury, a przez most przejdź częścią pieszą."
+    },
+    "ru": {
+      "history": "Мост открыт в 2010 году. Между стальной аркой и тросами видны балансирующие фигуры.",
+      "photoTip": "С берега снимите арку и фигуры, а по мосту идите по пешеходной стороне."
+    },
+    "de": {
+      "history": "Der 2010 eröffnete Steg verbindet die beiden Viertel. Zwischen Stahlbogen und Seilen balancieren Figuren.",
+      "photoTip": "Fotografiere Bogen und Figuren vom Ufer und nutze beim Überqueren die Fußgängerseite."
+    }
+  },
+  "pilsudski-bridge": {
+    "zh": {
+      "history": "这座公路与电车桥延续了两岸的通勤联系，钢桁架和拱形上弦清晰可见。",
+      "photoTip": "从下层河岸步道取景，等电车驶入桁架，再上桥走人行道。"
+    },
+    "en": {
+      "history": "The road-and-tram bridge sustains everyday cross-river travel and displays its steel truss and arched top chord.",
+      "photoTip": "Frame the truss from the lower riverside path as a tram crosses, then take the pavement onto the bridge."
+    },
+    "pl": {
+      "history": "Most drogowo-tramwajowy łączy codzienne trasy obu brzegów. Widać stalową kratownicę i łukowy pas górny.",
+      "photoTip": "Z dolnego bulwaru poczekaj na tramwaj w kratownicy, potem wejdź na most chodnikiem."
+    },
+    "ru": {
+      "history": "Автомобильный и трамвайный мост связывает берега; хорошо видны стальная ферма и её арочный пояс.",
+      "photoTip": "С нижней набережной дождитесь трамвая в пролёте, затем выйдите на мост по тротуару."
+    },
+    "de": {
+      "history": "Die Straßen- und Straßenbahnbrücke verbindet den Alltag beider Ufer. Stahlfachwerk und gebogener Obergurt sind gut sichtbar.",
+      "photoTip": "Warte am unteren Uferweg auf eine Straßenbahn im Fachwerk und nimm danach den Gehweg auf der Brücke."
+    }
+  },
+  "ethnographic-museum": {
+    "zh": {
+      "history": "旧卡齐米日市政厅现为展馆，室内陈设将日常器物放回家庭生活的语境。",
+      "photoTip": "从沃尔尼察广场拍市政厅全景，进入常设展后先看复原房间。"
+    },
+    "en": {
+      "history": "The former Kazimierz town hall now houses displays that put everyday objects back into domestic settings.",
+      "photoTip": "Photograph the town hall from Wolnica Square, then begin with the reconstructed rooms in the permanent exhibition."
+    },
+    "pl": {
+      "history": "Dawny ratusz Kazimierza mieści ekspozycje pokazujące przedmioty w kontekście życia domowego.",
+      "photoTip": "Z placu Wolnica sfotografuj ratusz, a na wystawie stałej zacznij od odtworzonych wnętrz."
+    },
+    "ru": {
+      "history": "В бывшей ратуше Казимежа бытовые предметы показаны в обстановке дома.",
+      "photoTip": "С площади Вольница снимите ратушу, а в постоянной экспозиции начните с воссозданных комнат."
+    },
+    "de": {
+      "history": "Im alten Rathaus von Kazimierz zeigen eingerichtete Räume den Gebrauch von Alltagsgegenständen.",
+      "photoTip": "Fotografiere das Rathaus vom Wolnica-Platz und beginne in der Dauerausstellung mit den rekonstruierten Räumen."
+    }
+  },
+  "engineering-museum": {
+    "zh": {
+      "history": "博物馆沿用历史电车库，红砖车棚和大厅本身就是城建技术的展品。",
+      "photoTip": "从车库院内取横幅，沿展厅顺序看交通、能源和通信装置。"
+    },
+    "en": {
+      "history": "The museum reuses a historic tram depot. Its brick sheds and halls are part of the city’s engineering story.",
+      "photoTip": "Take a wide shot from the depot yard, then follow the displays through transport, power and communications."
+    },
+    "pl": {
+      "history": "Muzeum działa w dawnej zajezdni. Ceglane hale same opowiadają historię miejskiej techniki.",
+      "photoTip": "Z dziedzińca zrób szerokie zdjęcie, potem przejdź przez działy transportu, energii i komunikacji."
+    },
+    "ru": {
+      "history": "Музей занял старое трамвайное депо. Кирпичные ангары сами рассказывают об инженерии города.",
+      "photoTip": "Во дворе сделайте широкий кадр, затем пройдите разделы транспорта, энергетики и связи."
+    },
+    "de": {
+      "history": "Das Museum nutzt ein historisches Straßenbahndepot. Seine Backsteinhallen erzählen selbst Stadttechnik.",
+      "photoTip": "Nimm im Depothof eine breite Ansicht auf und folge den Bereichen Verkehr, Energie und Kommunikation."
+    }
+  },
+  "old-synagogue": {
+    "zh": {
+      "history": "这座古老会堂的砖砌外墙和高位窗保留了卡齐米日犹太聚落的建筑尺度。",
+      "photoTip": "从塞罗卡街开阔处拍全景，再入馆看仪式器物。"
+    },
+    "en": {
+      "history": "Brickwork and high windows at this historic synagogue preserve the scale of Jewish Kazimierz.",
+      "photoTip": "Take a wide view from open Szeroka Street, then look for ceremonial objects in the museum."
+    },
+    "pl": {
+      "history": "Ceglane ściany i wysoko osadzone okna historycznej synagogi zachowują skalę żydowskiego Kazimierza.",
+      "photoTip": "Z otwartej części Szerokiej zrób szeroki kadr, następnie obejrzyj przedmioty obrzędowe w muzeum."
+    },
+    "ru": {
+      "history": "Кирпичные стены и высокие окна старой синагоги сохраняют масштаб еврейского Казимежа.",
+      "photoTip": "С открытой части Шерокой снимите общий вид, затем осмотрите ритуальные предметы в музее."
+    },
+    "de": {
+      "history": "Backstein und hoch sitzende Fenster der alten Synagoge bewahren den Maßstab des jüdischen Kazimierz.",
+      "photoTip": "Fotografiere von der offenen Szeroka den Bau im Ganzen und sieh dir im Museum Ritualgegenstände an."
+    }
+  },
+  "remuh-synagogue": {
+    "zh": {
+      "history": "文艺复兴时期兴建的小会堂与旧犹太墓园共用一处入口。",
+      "photoTip": "从塞罗卡街拍门楣，进院后留意祈祷活动和现场拍摄规定。"
+    },
+    "en": {
+      "history": "The small Renaissance-era synagogue shares an entrance with the Old Jewish Cemetery.",
+      "photoTip": "Frame the lintel from Szeroka and observe worship and photography rules inside the courtyard."
+    },
+    "pl": {
+      "history": "Niewielka synagoga z epoki renesansu ma wspólne wejście ze starym cmentarzem żydowskim.",
+      "photoTip": "Sfotografuj nadproże od Szerokiej i respektuj modlitwę oraz zasady fotografii na dziedzińcu."
+    },
+    "ru": {
+      "history": "Небольшая синагога эпохи Возрождения имеет общий вход со старым еврейским кладбищем.",
+      "photoTip": "Снимите перемычку с Шерокой, а во дворе учитывайте молитвы и правила съёмки."
+    },
+    "de": {
+      "history": "Die kleine Synagoge aus der Renaissancezeit teilt ihren Eingang mit dem Alten Jüdischen Friedhof.",
+      "photoTip": "Fotografiere den Türsturz von der Szeroka und beachte im Hof Gottesdienste und Fotoregeln."
+    }
+  },
+  "isaac-synagogue": {
+    "zh": {
+      "history": "这座十七世纪会堂以高挑的祈祷厅和巴洛克灰泥装饰为特色。",
+      "photoTip": "从库帕街拍阶梯和高窗的比例，入内前看当天公告。"
+    },
+    "en": {
+      "history": "This seventeenth-century synagogue is distinguished by its tall prayer hall and Baroque stucco.",
+      "photoTip": "Photograph the proportions of the stairs and high windows from Kupa, then check the day’s notice before entering."
+    },
+    "pl": {
+      "history": "XVII-wieczną synagogę wyróżnia wysoka sala modlitw z barokowymi stiukami.",
+      "photoTip": "Z Kupy uchwyć proporcje schodów i wysokich okien, a przed wejściem sprawdź ogłoszenia."
+    },
+    "ru": {
+      "history": "Синагогу XVII века отличают высокий молитвенный зал и барочная лепнина.",
+      "photoTip": "С улицы Купа снимите лестницы и высокие окна, затем проверьте объявления у входа."
+    },
+    "de": {
+      "history": "Die Synagoge des 17. Jahrhunderts zeichnet sich durch den hohen Betsaal und barocken Stuck aus.",
+      "photoTip": "Halte von der Kupa Treppen und hohe Fenster im Bild fest und prüfe danach den Aushang."
+    }
+  },
+  "kupa-synagogue": {
+    "zh": {
+      "history": "库帕会堂靠近昔日城墙，紧凑的外部体量与祈祷厅内的彩绘形成对照。",
+      "photoTip": "从米奥多瓦街观察低墙与拱窗，沿街步行即可接坦佩尔会堂。"
+    },
+    "en": {
+      "history": "Kupa stands by the old town wall, its compact exterior contrasting with the paintings inside the prayer hall.",
+      "photoTip": "Look for the low wall and arched windows from Miodowa, then follow the street to Tempel."
+    },
+    "pl": {
+      "history": "Kupa stoi przy dawnych murach, a zwarta bryła kontrastuje z malowidłami sali modlitw.",
+      "photoTip": "Z Miodowej obejrzyj niski mur i łukowe okna, potem przejdź ulicą do Tempel."
+    },
+    "ru": {
+      "history": "Синагога Купа стоит у старой стены; компактная форма контрастирует с росписями зала.",
+      "photoTip": "С Медовой осмотрите низкую стену и арочные окна, затем идите по улице к Темпелю."
+    },
+    "de": {
+      "history": "Die Kupa steht an der alten Stadtmauer. Der kompakte Bau kontrastiert mit den Malereien im Betsaal.",
+      "photoTip": "Sieh von der Miodowa die niedrige Mauer und die Bogenfenster und geh weiter zur Tempel-Synagoge."
+    }
+  },
+  "tempel-synagogue": {
+    "zh": {
+      "history": "十九世纪的坦佩尔会堂与进步派社群有关，彩玻和丰富的室内装饰值得细看。",
+      "photoTip": "从对街拍立面轴线，室内允许拍摄时留意玻璃透光的效果。"
+    },
+    "en": {
+      "history": "This nineteenth-century synagogue is associated with the progressive congregation and noted for its coloured glass and decorated interior.",
+      "photoTip": "Frame the façade axis from across the street and look for light through the glass where indoor photography is permitted."
+    },
+    "pl": {
+      "history": "XIX-wieczna synagoga wiąże się ze środowiskiem postępowym i wyróżnia witrażami oraz wystrojem.",
+      "photoTip": "Sfotografuj oś fasady z drugiej strony ulicy, a wewnątrz zobacz światło w witrażach, jeśli wolno fotografować."
+    },
+    "ru": {
+      "history": "Синагога XIX века связана с прогрессивной общиной; обратите внимание на витражи и убранство.",
+      "photoTip": "С противоположной стороны снимите ось фасада; внутри обратите внимание на свет витражей, если съёмка разрешена."
+    },
+    "de": {
+      "history": "Die Synagoge des 19. Jahrhunderts ist mit der progressiven Gemeinde verbunden und für Glasfenster und Innenausstattung bekannt.",
+      "photoTip": "Fotografiere die Fassadenachse von gegenüber und achte innen auf das Glaslicht, sofern Fotografieren erlaubt ist."
+    }
+  },
+  "high-synagogue": {
+    "zh": {
+      "history": "上层祈祷厅的位置给会堂带来「高会堂」的名称，约瑟夫街上能看清窗户的位置。",
+      "photoTip": "在街对面用竖幅拍立面，沿约瑟夫街继续走犹太街区。"
+    },
+    "en": {
+      "history": "Its upstairs prayer hall gave the High Synagogue its name. Józefa Street shows where the tall windows sit.",
+      "photoTip": "Use a vertical frame from across Józefa and continue along the street through the Jewish quarter."
+    },
+    "pl": {
+      "history": "Nazwa Wysoka pochodzi od sali modlitw na piętrze. Jej wysokie okna widać z Józefa.",
+      "photoTip": "Z drugiej strony Józefa zrób pionowy kadr i idź dalej przez żydowską dzielnicę."
+    },
+    "ru": {
+      "history": "Название связано с молитвенным залом наверху. Высокие окна хорошо видны с улицы Юзефа.",
+      "photoTip": "Снимите фасад вертикально с другой стороны улицы и продолжайте прогулку по еврейскому кварталу."
+    },
+    "de": {
+      "history": "Der Betsaal im Obergeschoss gab der Hohen Synagoge ihren Namen. Die hohen Fenster sieht man von der Józefa.",
+      "photoTip": "Fotografiere die Fassade im Hochformat von gegenüber und folge der Józefa durch das jüdische Viertel."
+    }
+  },
+  "popper-synagogue": {
+    "zh": {
+      "history": "会堂由商人沃尔夫·波珀于 1620 年捐建，院门和扶壁仍说明原建筑格局。",
+      "photoTip": "从塞罗卡街拍院门，沿同一侧人行道继续到老会堂。"
+    },
+    "en": {
+      "history": "Merchant Wolf Popper founded the synagogue in 1620. Its courtyard gate and buttresses show the original layout.",
+      "photoTip": "Photograph the courtyard gate from Szeroka, then follow the same pavement to the Old Synagogue."
+    },
+    "pl": {
+      "history": "Kupiec Wolf Popper ufundował synagogę w 1620 r. Brama i przypory zdradzają dawny układ.",
+      "photoTip": "Z Szerokiej sfotografuj bramę i tym samym chodnikiem przejdź do Starej Synagogi."
+    },
+    "ru": {
+      "history": "Купец Вольф Поппер основал синагогу в 1620 году. Ворота и контрфорсы показывают прежний план.",
+      "photoTip": "Снимите ворота с Шерокой, затем идите по тому же тротуару к Старой синагоге."
+    },
+    "de": {
+      "history": "Der Kaufmann Wolf Popper stiftete die Synagoge 1620. Hoftor und Strebepfeiler zeigen den alten Grundriss.",
+      "photoTip": "Fotografiere das Hoftor von der Szeroka und folge dem Gehweg zur Alten Synagoge."
+    }
+  },
+  "new-jewish-cemetery": {
+    "zh": {
+      "history": "这处墓园自十九世纪起使用，石碑上的希伯来铭文和浮雕保留了家族和社群记忆。",
+      "photoTip": "从主径看墓碑排列，拍细节前留意墓园规定。"
+    },
+    "en": {
+      "history": "Used since the nineteenth century, this cemetery preserves community and family memory in Hebrew inscriptions and reliefs.",
+      "photoTip": "Read the rows of stones from the main path and check cemetery rules before photographing details."
+    },
+    "pl": {
+      "history": "Cmentarz użytkowany od XIX w. zachowuje pamięć rodzin i wspólnoty w hebrajskich inskrypcjach i reliefach.",
+      "photoTip": "Obejrzyj rzędy macew z głównej alejki i sprawdź zasady przed zdjęciami detali."
+    },
+    "ru": {
+      "history": "Кладбище используется с XIX века; надписи на иврите и рельефы хранят память о семьях и общине.",
+      "photoTip": "Осмотрите ряды надгробий с главной аллеи и проверьте правила перед съёмкой деталей."
+    },
+    "de": {
+      "history": "Der seit dem 19. Jahrhundert genutzte Friedhof bewahrt Familien- und Gemeindegeschichte in hebräischen Inschriften und Reliefs.",
+      "photoTip": "Betrachte die Grabsteinreihen vom Hauptweg und prüfe vor Detailaufnahmen die Friedhofsregeln."
+    }
+  },
+  "galicia-jewish-museum": {
+    "zh": {
+      "history": "博物馆以摄影和证言记录加利西亚的犹太生活、战争创伤和当代记忆。",
+      "photoTip": "从街边拍外墙壁画，进馆留时间读照片旁的文字。"
+    },
+    "en": {
+      "history": "Photography and testimony document Jewish life in Galicia, the impact of war and its remembrance today.",
+      "photoTip": "Photograph the mural from the street and allow time to read the captions inside."
+    },
+    "pl": {
+      "history": "Fotografie i relacje dokumentują życie żydowskie Galicji, skutki wojny i współczesną pamięć.",
+      "photoTip": "Sfotografuj mural z ulicy i zostaw czas na czytanie podpisów przy zdjęciach w środku."
+    },
+    "ru": {
+      "history": "Фотографии и свидетельства рассказывают о еврейской жизни Галиции, войне и современной памяти.",
+      "photoTip": "Снимите мурал с улицы и оставьте время на подписи к фотографиям внутри."
+    },
+    "de": {
+      "history": "Fotografien und Zeugnisse dokumentieren jüdisches Leben in Galizien, Krieg und heutiges Gedenken.",
+      "photoTip": "Fotografiere das Wandbild von der Straße und plane drinnen Zeit für die Bildtexte ein."
+    }
+  },
+  "plac-nowy": {
+    "zh": {
+      "history": "中央圆形市集建筑 Okrąglak 曾承担市场的肉类交易功能，如今街边窗口延续了市集生活。",
+      "photoTip": "绕圆厅一圈，从广场边缘拍下轮廓，把排队和出餐窗口留通。"
+    },
+    "en": {
+      "history": "The circular Okrąglak once housed the market’s meat trade. Serving hatches now keep the square’s market life visible.",
+      "photoTip": "Circle the hall and photograph its outline from the square’s edge, leaving queues and serving windows clear."
+    },
+    "pl": {
+      "history": "Okrąglak służył kiedyś handlowi mięsem. Dziś życie placu skupia się wokół okienek i straganów.",
+      "photoTip": "Obejdź halę, uchwyć jej zarys z brzegu placu i zostaw wolne dojście do okienek."
+    },
+    "ru": {
+      "history": "Круглый Окронгляк прежде служил мясной торговле. Сегодня жизнь рынка сосредоточена у окошек и прилавков.",
+      "photoTip": "Обойдите зал и снимите его круглый силуэт с края площади, не мешая очередям."
+    },
+    "de": {
+      "history": "Der runde Okrąglak diente einst dem Fleischhandel. Heute prägen Verkaufsfenster und Stände das Marktleben.",
+      "photoTip": "Gehe um die Halle, fotografiere ihren Umriss vom Platzrand und halte Schlangen und Fenster frei."
+    }
+  },
+  "wolnica-square": {
+    "zh": {
+      "history": "这里曾是卡齐米日的市场中心，旧市政厅把市镇历史留在广场边缘。",
+      "photoTip": "横穿开阔铺面前先从广场角落拍市政厅，再沿街走向圣体圣殿。"
+    },
+    "en": {
+      "history": "Once a market centre of Kazimierz, the square retains its former town hall as a record of municipal history.",
+      "photoTip": "Frame the old town hall from a corner before crossing the paving and continuing toward Corpus Christi Basilica."
+    },
+    "pl": {
+      "history": "Plac był centrum handlowym Kazimierza. O miejskiej historii przypomina dawny ratusz.",
+      "photoTip": "Z narożnika sfotografuj ratusz, potem przejdź przez plac w stronę bazyliki Bożego Ciała."
+    },
+    "ru": {
+      "history": "Площадь была торговым центром Казимежа, а бывшая ратуша напоминает о его городской истории.",
+      "photoTip": "С угла снимите ратушу, затем пересеките площадь по пути к базилике Тела Христова."
+    },
+    "de": {
+      "history": "Der Platz war ein Marktzentrum von Kazimierz. Das alte Rathaus erinnert an die Stadtgeschichte.",
+      "photoTip": "Fotografiere das Rathaus aus einer Platzecke und gehe dann über den Platz zur Fronleichnamsbasilika."
+    }
+  },
+  "corpus-christi-basilica": {
+    "zh": {
+      "history": "中世纪的圣体圣殿保留哥特式砖墙，室内的巴洛克祭坛体现了后来增添的装饰层次。",
+      "photoTip": "从邻近街角拍尖拱、窗与塔，礼拜前后给进出的人留出通道。"
+    },
+    "en": {
+      "history": "The medieval basilica retains its Gothic brickwork. The Baroque altar reveals a later layer of decoration.",
+      "photoTip": "Photograph arches, windows and tower from a nearby corner, keeping the doors clear around services."
+    },
+    "pl": {
+      "history": "Średniowieczna bazylika zachowała gotyckie mury z cegły. Barokowy ołtarz pokazuje późniejszą warstwę wystroju.",
+      "photoTip": "Z pobliskiego narożnika sfotografuj ostrołuki, okna i wieżę, zostawiając przejście przy nabożeństwach."
+    },
+    "ru": {
+      "history": "Средневековая базилика сохранила готическую кладку. Барочный алтарь относится к более позднему убранству.",
+      "photoTip": "С соседнего угла снимите арки, окна и башню, оставляя проход у дверей во время служб."
+    },
+    "de": {
+      "history": "Die mittelalterliche Basilika bewahrt gotischen Backstein. Der barocke Altar zeigt eine spätere Ausstattungsschicht.",
+      "photoTip": "Fotografiere Bögen, Fenster und Turm von der Straßenecke und halte bei Gottesdiensten die Türen frei."
+    }
+  },
+  "st-catherine-church": {
+    "zh": {
+      "history": "奥古斯丁会教堂保存了卡齐米日中世纪砖砌哥特式建筑的尺度，南门廊适合细看石工。",
+      "photoTip": "沿奥古斯丁街拍连续扶壁，再步行去河畔的斯卡乌卡圣殿。"
+    },
+    "en": {
+      "history": "The Augustinian church preserves the scale of medieval brick Gothic in Kazimierz. The south porch rewards a closer look at the stonework.",
+      "photoTip": "Frame the row of buttresses from Augustiańska, then walk toward Skałka by the river."
+    },
+    "pl": {
+      "history": "Kościół augustianów zachował skalę średniowiecznego ceglanego gotyku. W południowej kruchcie zwróć uwagę na kamieniarkę.",
+      "photoTip": "Z Augustiańskiej ujmij ciąg przypór, potem idź do Skałki nad Wisłą."
+    },
+    "ru": {
+      "history": "Августинская церковь сохраняет масштаб средневековой кирпичной готики; на южном портале стоит рассмотреть каменную резьбу.",
+      "photoTip": "С Августинской снимите ряд контрфорсов и пройдите к Скалке у реки."
+    },
+    "de": {
+      "history": "Die Augustinerkirche bewahrt den Maßstab mittelalterlicher Backsteingotik. An der Südvorhalle lohnt ein Blick auf die Steinmetzarbeit.",
+      "photoTip": "Fotografiere die Reihe der Strebepfeiler von der Augustiańska und gehe weiter zur Skałka am Fluss."
+    }
+  },
+  "skalka": {
+    "zh": {
+      "history": "维斯瓦河边的巴洛克双塔教堂与圣斯坦尼斯瓦夫的故事相连，地下墓室纪念多位波兰文化人物。",
+      "photoTip": "从台阶下端拍双塔和栏杆，离开后下到河岸，沿维斯瓦河向登布尼茨基桥走。"
+    },
+    "en": {
+      "history": "The Baroque twin-towered church is linked with St Stanislaus. Its crypt commemorates figures from Polish cultural history.",
+      "photoTip": "Frame both towers and the balustrade from the foot of the steps, then descend to the Vistula and head toward Dębnicki Bridge."
+    },
+    "pl": {
+      "history": "Barokowy kościół z dwiema wieżami wiąże się ze św. Stanisławem. Krypta upamiętnia postacie polskiej kultury.",
+      "photoTip": "Z dołu schodów ujmij obie wieże i balustradę, potem zejdź nad Wisłę i idź do mostu Dębnickiego."
+    },
+    "ru": {
+      "history": "Барочный двухбашенный храм связан со святым Станиславом. В крипте почитают деятелей польской культуры.",
+      "photoTip": "Снизу снимите обе башни с балюстрадой, затем спуститесь к Висле и идите к Дембницкому мосту."
+    },
+    "de": {
+      "history": "Die barocke Doppelturmkirche ist mit dem heiligen Stanislaus verbunden. Die Krypta erinnert an Persönlichkeiten der polnischen Kultur.",
+      "photoTip": "Fotografiere beide Türme und die Balustrade vom Treppenfuß und folge danach dem Weichselufer zur Dębnicki-Brücke."
+    }
+  },
+  "manggha": {
+    "zh": {
+      "history": "1994 年启用的馆舍由矶崎新参与设计，低伏的波浪屋顶回应维斯瓦河的曲线。",
+      "photoTip": "在河岸步道斜拍屋顶线，留出时间逛当期展览，过桥前看一眼对岸瓦维尔山。"
+    },
+    "en": {
+      "history": "Opened in 1994, the building was co-designed by Arata Isozaki. Its low, curved roof echoes the Vistula.",
+      "photoTip": "Frame the roofline from the riverside path, allow time for the current show and look across to Wawel before crossing."
+    },
+    "pl": {
+      "history": "Otwarty w 1994 r. budynek współprojektował Arata Isozaki. Falisty dach nawiązuje do Wisły.",
+      "photoTip": "Z bulwaru uchwyć linię dachu, zostaw czas na wystawę i spójrz na Wawel przed przejściem przez most."
+    },
+    "ru": {
+      "history": "Открытое в 1994 году здание спроектировано при участии Араты Исодзаки; волнистая крыша перекликается с Вислой.",
+      "photoTip": "С набережной снимите линию крыши, оставьте время на выставку и перед мостом посмотрите на Вавель."
+    },
+    "de": {
+      "history": "Das 1994 eröffnete Haus wurde von Arata Isozaki mitentworfen. Sein Wellendach greift den Verlauf der Weichsel auf.",
+      "photoTip": "Fotografiere die Dachlinie vom Uferweg, plane Zeit für die Ausstellung ein und schau vor der Brücke zum Wawel hinüber."
+    }
+  },
+  "wawel-royal-castle": {
+    "zh": {
+      "history": "王室居所经历多次改建，文艺复兴拱廊庭院的柱列和楼层比例是读懂建筑的起点。",
+      "photoTip": "从庭院一角斜拍两面拱廊，把室内展线排在预约时段内，再走到主教座堂入口。"
+    },
+    "en": {
+      "history": "The royal residence was rebuilt over centuries. The columns and storey heights of the Renaissance court offer a starting point for reading it.",
+      "photoTip": "Frame two sides of the arcades from a courtyard corner, keep to your booked indoor slot and then walk to the cathedral door."
+    },
+    "pl": {
+      "history": "Rezydencję przebudowywano przez stulecia. Ogląd zacznij od kolumn i proporcji pięter renesansowego dziedzińca.",
+      "photoTip": "Z narożnika obejmij dwa skrzydła krużganków, zwiedź wnętrza o zarezerwowanej porze i przejdź do katedry."
+    },
+    "ru": {
+      "history": "Резиденцию перестраивали веками. Начните с колонн и пропорций этажей ренессансного двора.",
+      "photoTip": "Из угла снимите две стороны аркад, посетите залы в забронированное время и пройдите к собору."
+    },
+    "de": {
+      "history": "Die Residenz wurde über Jahrhunderte umgebaut. Säulen und Geschosshöhen des Renaissancehofs eignen sich als Einstieg.",
+      "photoTip": "Fotografiere zwei Arkadenseiten aus einer Hofecke, halte das gebuchte Zeitfenster ein und geh danach zur Kathedrale."
+    }
+  },
+  "wawel-cathedral": {
+    "zh": {
+      "history": "主教座堂曾举行加冕礼，也是王室墓葬所在地。金色圆顶标出文艺复兴风格的齐格蒙特礼拜堂。",
+      "photoTip": "从庭院外侧拍圆顶与塔楼的组合，先看当日礼仪时段再安排进殿。"
+    },
+    "en": {
+      "history": "The cathedral hosted coronations and houses royal tombs. The gilded dome marks the Renaissance Sigismund Chapel.",
+      "photoTip": "Frame the dome with the towers from the outer courtyard and check the day’s service schedule before entering."
+    },
+    "pl": {
+      "history": "W katedrze odbywały się koronacje, tu też są groby królewskie. Złocona kopuła wyróżnia renesansową kaplicę Zygmuntowską.",
+      "photoTip": "Z zewnętrznego dziedzińca ujmij kopułę i wieże, przed wejściem sprawdź porządek nabożeństw."
+    },
+    "ru": {
+      "history": "В соборе короновали монархов; здесь находятся королевские гробницы. Позолоченный купол отмечает ренессансную часовню Сигизмунда.",
+      "photoTip": "С внешнего двора снимите купол с башнями и проверьте время богослужений перед входом."
+    },
+    "de": {
+      "history": "Die Kathedrale war Krönungsort und birgt Königsgräber. Die vergoldete Kuppel gehört zur Renaissancekapelle Sigismunds.",
+      "photoTip": "Fotografiere Kuppel und Türme vom äußeren Hof und prüfe vor dem Besuch die Gottesdienstzeiten."
+    }
+  },
+  "sandomierska-tower": {
+    "zh": {
+      "history": "十五世纪的砖塔加强了山丘南侧防御。塔身的窄窗和山墙附近高差能帮助辨认其军事用途。",
+      "photoTip": "在院内退后几步拍全塔。如果准备往龙洞走，先留出登塔所需的时间。"
+    },
+    "en": {
+      "history": "The fifteenth-century brick tower strengthened the south defences. Narrow openings and the drop by the wall reveal its military role.",
+      "photoTip": "Step back in the grounds for the whole tower. Allow time for the climb before heading to Dragon’s Den."
+    },
+    "pl": {
+      "history": "XV-wieczna ceglana baszta wzmacniała południowe fortyfikacje. Wąskie otwory i różnica poziomów przy murze zdradzają funkcję obronną.",
+      "photoTip": "Cofnij się na dziedzińcu, by objąć całą basztę. Zostaw czas na wejście przed Smoczą Jamą."
+    },
+    "ru": {
+      "history": "Кирпичная башня XV века усиливала южные укрепления. Узкие проёмы и перепад высот у стены выдают её назначение.",
+      "photoTip": "Отойдите во дворе для общего кадра башни. Оставьте время на подъём перед посещением пещеры."
+    },
+    "de": {
+      "history": "Der Backsteinturm des 15. Jahrhunderts verstärkte die Südseite. Schmale Öffnungen und der Höhenunterschied an der Mauer zeigen seine Wehrfunktion.",
+      "photoTip": "Geh im Hof zurück, um den ganzen Turm zu fotografieren. Plane vor der Drachenhöhle Zeit für den Aufstieg ein."
+    }
+  },
+  "dragons-den": {
+    "zh": {
+      "history": "龙洞是瓦维尔山岩体中的天然石灰岩洞，也与克拉科夫最著名的民间传说相连。",
+      "photoTip": "出洞后在河岸回拍岩壁入口。洞内有台阶和湿滑路段，入洞前先留意通行条件。"
+    },
+    "en": {
+      "history": "The den is a natural limestone cave in Wawel Hill and the setting for one of Kraków’s best-known legends.",
+      "photoTip": "Photograph the rock opening from the riverbank after exiting. Check access before committing to the steps and damp surfaces inside."
+    },
+    "pl": {
+      "history": "Smocza Jama to naturalna jaskinia wapienna we wzgórzu wawelskim i sceneria znanej krakowskiej legendy.",
+      "photoTip": "Po wyjściu sfotografuj otwór w skale od bulwaru. Przed zejściem sprawdź warunki przejścia po schodach i wilgotnym podłożu."
+    },
+    "ru": {
+      "history": "Пещера — естественная полость в известняке Вавеля и место действия известной краковской легенды.",
+      "photoTip": "После выхода снимите отверстие в скале с набережной. Уточните условия прохода по лестнице и влажному полу."
+    },
+    "de": {
+      "history": "Die Drachenhöhle ist eine natürliche Kalksteinhöhle im Wawel-Hügel und Schauplatz einer bekannten Krakauer Sage.",
+      "photoTip": "Fotografiere nach dem Ausgang die Felsöffnung vom Ufer. Erkundige dich vor dem Abstieg nach Treppen und feuchten Passagen."
+    }
+  }
+}

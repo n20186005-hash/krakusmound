@@ -1,23 +1,11 @@
 import type { MetadataRoute } from 'next';
-
-const baseUrl = 'https://krakusmound.com';
+import { alternates, places } from '@/data/nearby';
+import { routing } from '@/i18n/routing';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date('2026-10-08');
-  return (['zh', 'en', 'pl', 'ru', 'de'] as const).map((locale) => ({
-    url: `${baseUrl}/${locale}`,
-    lastModified,
-    changeFrequency: 'monthly' as const,
-    priority: locale === 'pl' ? 1 : 0.8,
-    alternates: {
-      languages: {
-        zh: `${baseUrl}/zh`,
-        en: `${baseUrl}/en`,
-        pl: `${baseUrl}/pl`,
-        ru: `${baseUrl}/ru`,
-        de: `${baseUrl}/de`,
-        'x-default': `${baseUrl}/pl`,
-      },
-    },
+  const paths = ['', '/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)];
+  return paths.flatMap(path => routing.locales.map(locale => {
+    const { canonical, languages } = alternates(path, locale);
+    return { url: canonical, alternates: { languages } };
   }));
 }
