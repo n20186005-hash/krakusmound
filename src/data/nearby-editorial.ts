@@ -50,3 +50,26 @@ export const localVisitorInfo: Record<string, string> = {
   'high-synagogue': 'https://www.krakow.pl/aktualnosci/224779%2C33%2Ckomunikat%2Cwybieramy_najlepsze_ksiegarnie.html',
   'podgorze-market-square': 'https://www.dzielnica13.krakow.pl/dzielnica/piekno-podgorza?start=12',
 };
+
+export const stewardshipNotes: Partial<Record<string, { source: string; text: Record<Locale, string> }>> = {
+  'podgorze-market-square': {
+    source: 'https://bip.krakow.pl/zarzadzenie/2025/3080/w_sprawie_wykazu_imprez_stalych_.html',
+    text: {
+      zh: '克拉科夫市将波德古热集市广场列入常设活动场地名录。活动场地手续由市行政事务局或市道路管理局按职责办理。',
+      en: 'The City of Kraków lists Podgórze Market Square as a venue for recurring events. The city’s Administrative Affairs Department or Roads Authority handles event permissions, depending on the case.',
+      pl: 'Miasto Kraków ujęło Rynek Podgórski w wykazie miejsc imprez stałych. Sprawy udostępnienia terenu na wydarzenia prowadzi odpowiednio Wydział Spraw Administracyjnych lub Zarząd Dróg Miasta Krakowa.',
+      ru: 'Город Краков включил Подгурский рынок в перечень площадок для регулярных мероприятий. Разрешения оформляет городской отдел административных дел или управление городских дорог в зависимости от случая.',
+      de: 'Die Stadt Krakau führt den Podgórzer Marktplatz als Ort für wiederkehrende Veranstaltungen. Je nach Fall bearbeitet die städtische Verwaltungsabteilung oder die Straßenverwaltung die Genehmigung.',
+    },
+  },
+  'high-synagogue': {
+    source: 'https://gwzkrakow.pl/synagogi/',
+    text: {
+      zh: '克拉科夫犹太宗教社群于 2008 年收回高会堂建筑的一部分。波兰犹太社会文化协会克拉科夫分会在社群收回的部分设有办公室。',
+      en: 'The Jewish Religious Community of Kraków regained part of the High Synagogue building in 2008. The Kraków branch of the Social and Cultural Association of Jews in Poland has an office in that part.',
+      pl: 'Gmina Wyznaniowa Żydowska w Krakowie odzyskała w 2008 r. część budynku Synagogi Wysokiej. W tej części działa biuro krakowskiego oddziału Towarzystwa Społeczno-Kulturalnego Żydów w Polsce.',
+      ru: 'В 2008 году Еврейская религиозная община Кракова вернула часть здания Высокой синагоги. В этой части находится офис краковского отделения Общественно-культурного общества евреев в Польше.',
+      de: 'Die Jüdische Religionsgemeinde Krakau erhielt 2008 einen Teil des Gebäudes der Hohen Synagoge zurück. In diesem Teil hat die Krakauer Zweigstelle der Sozial-kulturellen Gesellschaft der Juden in Polen ein Büro.',
+    },
+  },
+};

@@ -26,6 +26,39 @@ export const reviewsByPlace: Partial<Record<string, Review>> = {
   'wawel-cathedral': { url: 'https://www.tripadvisor.com/Attraction_Review-g274772-d276749-Reviews-Wawel_Cathedral-Krakow_Lesser_Poland_Province_Southern_Poland.html', score: 4.5, count: 6001 },
 };
 
+type MapListing = { placeId?: string; url?: string; score?: number; count?: number };
+
+const mapListings: Partial<Record<string, MapListing>> = {
+  'st-benedict-church': { placeId: 'ChIJn8P-9E9bFkcRWkTft__g-RU', score: 4.7, count: 373 },
+  'st-benedict-fort': { placeId: 'ChIJUZTSeeBbFkcRJcBqiatUG6A' },
+  'old-podgorze-cemetery': { placeId: 'ChIJmekGlllbFkcRxL2VOE49Gak', score: 4.7, count: 47 },
+  'museum-of-podgorze': { placeId: 'ChIJkTsLh09bFkcRGSLoWy5U_WE' },
+  'ethnographic-museum': { placeId: 'ChIJfSHv6GlbFkcR-JYUCj7vEos' },
+  'engineering-museum': { placeId: 'ChIJE6cB8UFbFkcRdUbFyONvAq8' },
+  'isaac-synagogue': { placeId: 'ChIJyVZWdmpbFkcR2-tw78DfHcs', score: 4.5, count: 343 },
+  'tempel-synagogue': { placeId: 'ChIJldiq-2pbFkcRT5gXe67mMLY', score: 4.2, count: 1919 },
+  'popper-synagogue': { placeId: 'ChIJ_3X_L0BbFkcRZ6I-lQO9uiY' },
+  'plac-nowy': { url: 'https://www.google.com/maps?cid=8198083026094069086' },
+  'wolnica-square': { url: 'https://www.google.com/maps?cid=7675384407285242000' },
+  'corpus-christi-basilica': { url: 'https://www.google.com/maps?cid=1095266165835926138', score: 4.8, count: 4189 },
+  'st-catherine-church': { url: 'https://www.google.com/maps?cid=1127305863588054178', score: 4.7, count: 960 },
+  skalka: { placeId: 'ChIJXyavIGlbFkcRGGC9P9aiYTs', score: 4.7, count: 3646 },
+  manggha: { placeId: 'ChIJF4FqFm5bFkcRh71dBn7SdpA' },
+  'sandomierska-tower': { placeId: 'ChIJU6tdtm1bFkcRAa3IbTJ-WQc' },
+  'dragons-den': { placeId: 'ChIJ96dOkG1bFkcRGqZOv1nYNFk' },
+};
+
+export function getMapListing(slug: string, query: string) {
+  const listing = mapListings[slug];
+  if (!listing) return undefined;
+
+  const url = listing.url ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}&query_place_id=${listing.placeId}`;
+  const review = listing.score !== undefined && listing.count !== undefined
+    ? { url, score: listing.score, count: listing.count }
+    : undefined;
+  return { url, review };
+}
+
 export function formatReview(review: Review, locale: Locale) {
   const formatter = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   return `${formatter.format(review.score)}/5 (${new Intl.NumberFormat(locale).format(review.count)})`;
