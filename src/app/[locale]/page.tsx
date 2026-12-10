@@ -2,6 +2,7 @@ import { HomeSchema, homeMetadata } from '@/components/HomeSchema';
 import { setRequestLocale } from 'next-intl/server';
 import { labels, places } from '@/data/nearby';
 import { editorialLabels } from '@/data/nearby-editorial';
+import { zwierzyniecPath, zwierzyniecTitle } from '@/data/zwierzyniec-route';
 import type { Locale } from '@/i18n/routing';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -34,7 +35,7 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const lang = locale as Locale;
-  const featured = ['bednarski-park', 'eagle-pharmacy', 'bernatek-footbridge', 'old-synagogue', 'manggha', 'wawel-royal-castle'];
+  const featured = ['bednarski-park', 'eagle-pharmacy', 'bernatek-footbridge', 'old-synagogue', 'manggha', 'wawel-royal-castle', 'salwator-church', 'kosciuszko-mound'];
 
   return (
     <>
@@ -68,7 +69,10 @@ export default async function HomePage({
               </li>
             ))}
           </ul>
-          <a href={`/${locale}/nearby`} className="font-semibold underline">{labels[lang][10]}</a>
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <a href={`/${locale}${zwierzyniecPath}`} className="font-semibold underline">{zwierzyniecTitle[lang]}</a>
+            <a href={`/${locale}/nearby`} className="font-semibold underline">{labels[lang][10]}</a>
+          </div>
         </section>
         <SourcesSection />
       </main>

@@ -5,6 +5,7 @@ import { editorialLabels, getPlaceEditorial, localVisitorInfo, management, stewa
 import { practicalInfo, travelLabels, visitFaq } from '@/data/nearby-practical';
 import { formatReview, formatReviewDate, getMapListing, reviewsByPlace } from '@/data/nearby-reviews';
 import { accessNotes, moundHours, zwierzyniecPath, zwierzyniecStops, zwierzyniecTitle } from '@/data/zwierzyniec-route';
+import { zwierzyniecGuides, zwierzyniecMedia } from '@/data/zwierzyniec-guides';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -47,6 +48,8 @@ export default async function PlacePage({ params }: Props) {
   const score = rating && formatReview(rating, locale);
   const editorial = getPlaceEditorial(slug, locale);
   const content = editorialLabels[locale];
+  const guide = zwierzyniecGuides[slug]?.[locale];
+  const media = zwierzyniecMedia[slug];
   const map = mapListing?.url ?? placeMap(place);
   const transitUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(placeQuery(place))}&travelmode=transit`;
   const stopUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.stop}, Kraków, Poland`)}`;
@@ -77,10 +80,30 @@ export default async function PlacePage({ params }: Props) {
       alternateName: place.names.pl,
       description: place.copy[locale],
       hasMap: map,
-      image: baseUrl + place.image,
+      image: media ? [baseUrl + place.image, baseUrl + media.image] : baseUrl + place.image,
       address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Kraków', addressCountry: 'PL' },
     }],
   };
+
+  const about = (
+    <section className="rounded-xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }} id="about">
+      <h2 className="mb-3 font-display text-2xl font-semibold">{content.about} · {name}</h2>
+      {manager && (
+        <p className="mb-3">
+          <strong>{operator}</strong> · {manager.url
+            ? <a className="underline" href={manager.url}>{manager.name}</a>
+            : manager.name}
+        </p>
+      )}
+      {guide && <p>{guide.about}{media && <> <a className="underline" href={media.historySource}>{travelLabels.reference[locale]}</a></>}</p>}
+      {stewardship && (
+        <p>{stewardship.text[locale]} <a className="underline" href={stewardship.source}>{travelLabels.reference[locale]}</a></p>
+      )}
+      {!manager && (
+        <a className="mt-3 inline-block underline" href={localVisitorInfo[slug] ?? "https://krakow.travel/"}>{content.city}</a>
+      )}
+    </section>
+  );
 
   return (
     <article className="mx-auto max-w-4xl space-y-8">
@@ -96,6 +119,7 @@ export default async function PlacePage({ params }: Props) {
           <a className="underline" href={map}>{travelLabels.reviews[locale]}</a>
         </div>
       </div>
+      {guide && about}
       <figure>
         <img className="max-h-[32rem] w-full rounded-xl object-contain" src={place.image} alt={name} />
         <figcaption className="mt-2 text-sm"><a className="underline" href={place.photoPage}>{photo}</a></figcaption>
@@ -104,22 +128,7 @@ export default async function PlacePage({ params }: Props) {
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.introduction[locale]}</h2>
         <p>{place.copy[locale]}</p>
       </section>
-      <section className="rounded-xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }} id="about">
-        <h2 className="mb-3 font-display text-2xl font-semibold">{content.about} · {name}</h2>
-        {manager && (
-          <p className="mb-3">
-            <strong>{operator}</strong> · {manager.url
-              ? <a className="underline" href={manager.url}>{manager.name}</a>
-              : manager.name}
-          </p>
-        )}
-        {stewardship && (
-          <p>{stewardship.text[locale]} <a className="underline" href={stewardship.source}>{travelLabels.reference[locale]}</a></p>
-        )}
-        {!manager && (
-          <a className="mt-3 inline-block underline" href={localVisitorInfo[slug] ?? "https://krakow.travel/"}>{content.city}</a>
-        )}
-      </section>
+      {!guide && about}
       <section aria-labelledby="essential-info">
         <h2 id="essential-info" className="mb-3 font-display text-2xl font-semibold">{travelLabels.basics[locale]}</h2>
         <table className="w-full border text-left" style={{ borderColor: 'var(--border-color)' }}>
@@ -152,6 +161,7 @@ export default async function PlacePage({ params }: Props) {
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.transport[locale]}</h2>
+        {guide && <p className="mb-3">{guide.transport}</p>}
         {slug === 'liban-quarry'
           ? <p>{practical.notice}</p>
           : <div className="flex flex-wrap gap-x-5 gap-y-2">
@@ -162,22 +172,26 @@ export default async function PlacePage({ params }: Props) {
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold" id="highlights">{travelLabels.highlights[locale]}</h2>
         <p>{editorial.history}</p>
+        {guide && <p className="mt-3">{guide.architecture}</p>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{route}</h2>
         <ol className="ml-5 list-decimal space-y-2">
-          <li>{slug === 'liban-quarry'
-            ? <a className="underline" href="#visit">{content.visit} · {name}</a>
-            : <a className="underline" href={transitUrl}>{place.stop} · {place.address}, Kraków</a>}
-          </li>
-          <li><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></li>
-          {next && (
-            <li>
-              <a className="underline" href={nextHref}>{next.names[locale]}</a>
-              {walkingUrl && <> · <a className="underline" href={walkingUrl}>{walk}</a></>}
+          {guide ? guide.steps.map(step => <li key={step}>{step}</li>) : (<>
+            <li>{slug === 'liban-quarry'
+              ? <a className="underline" href="#visit">{content.visit} · {name}</a>
+              : <a className="underline" href={transitUrl}>{place.stop} · {place.address}, Kraków</a>}
             </li>
-          )}
+            <li><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></li>
+            {next && (
+              <li>
+                <a className="underline" href={nextHref}>{next.names[locale]}</a>
+                {walkingUrl && <> · <a className="underline" href={walkingUrl}>{walk}</a></>}
+              </li>
+            )}
+          </>)}
         </ol>
+        {guide && next && walkingUrl && <a className="mt-3 inline-block underline" href={walkingUrl}>{walk} · {next.names[locale]}</a>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.notice[locale]}</h2>
@@ -186,6 +200,13 @@ export default async function PlacePage({ params }: Props) {
       <section id="photos">
         <h2 className="mb-2 font-display text-2xl font-semibold">{content.photography}</h2>
         <p>{editorial.photoTip}</p>
+        {guide && <p className="mt-3">{guide.photos}</p>}
+        {media && (
+          <figure className="mt-4">
+            <img className="max-h-[28rem] w-full rounded-xl object-contain" src={media.image} alt={media.caption[locale]} loading="lazy" />
+            <figcaption className="mt-2 text-sm"><a className="underline" href={media.photoSource}>{media.caption[locale]}</a></figcaption>
+          </figure>
+        )}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.stay[locale]}</h2>
@@ -207,6 +228,7 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{mapQuestion}</dt><dd>{place.names.pl}, {place.address}, Kraków</dd></div>
           <div><dt className="font-semibold">{transportQuestion}</dt><dd>{slug === 'liban-quarry' ? place.stop : <a className="underline" href={transitUrl}>{transit} · {place.stop}</a>}</dd></div>
           {next && <div><dt className="font-semibold">{nextQuestion}</dt><dd><a className="underline" href={nextHref}>{next.names[locale]}</a></dd></div>}
+          {guide?.faq.map(([question, answer]) => <div key={question}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>)}
           {specificQuestion && <div><dt className="font-semibold">{specificQuestion.question[locale]}</dt><dd>{specificQuestion.answer[locale]}</dd></div>}
           <div><dt className="font-semibold">{travelLabels.bookingQuestion[locale]}</dt><dd>{practical.schedule} {practical.admission}</dd></div>
           <div><dt className="font-semibold">{travelLabels.noticeQuestion[locale]}</dt><dd>{practical.notice}</dd></div>
