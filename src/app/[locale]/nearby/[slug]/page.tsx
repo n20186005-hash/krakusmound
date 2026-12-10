@@ -6,6 +6,7 @@ import { practicalInfo, travelLabels, visitFaq } from '@/data/nearby-practical';
 import { formatReview, formatReviewDate, getMapListing, reviewsByPlace } from '@/data/nearby-reviews';
 import { accessNotes, moundHours, zwierzyniecPath, zwierzyniecStops, zwierzyniecTitle } from '@/data/zwierzyniec-route';
 import { zwierzyniecGuides, zwierzyniecMedia } from '@/data/zwierzyniec-guides';
+import { guideHeadings, zwierzyniecVisits } from '@/data/zwierzyniec-visit';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -50,7 +51,12 @@ export default async function PlacePage({ params }: Props) {
   const content = editorialLabels[locale];
   const guide = zwierzyniecGuides[slug]?.[locale];
   const media = zwierzyniecMedia[slug];
+  const visit = zwierzyniecVisits[slug];
+  const displayHours = visit?.hours[locale] ?? practical.schedule;
   const map = mapListing?.url ?? placeMap(place);
+  const mapScore = !rating && mapListing?.score !== undefined
+    ? new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(mapListing.score)
+    : undefined;
   const transitUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(placeQuery(place))}&travelmode=transit`;
   const stopUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.stop}, Kraków, Poland`)}`;
   const walkingUrl = next && slug !== 'liban-quarry'
@@ -105,6 +111,13 @@ export default async function PlacePage({ params }: Props) {
     </section>
   );
 
+  const introduction = (
+    <section>
+      <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.introduction[locale]}</h2>
+      <p>{place.copy[locale]}</p>
+    </section>
+  );
+
   return (
     <article className="mx-auto max-w-4xl space-y-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
@@ -112,30 +125,39 @@ export default async function PlacePage({ params }: Props) {
         <a className="underline" href={`/${locale}/nearby`}>{nearby}</a>
         <h1 className="mt-4 font-display text-4xl font-bold sm:text-5xl">{name}</h1>
         <p className="mt-4 text-lg">{practical.kind} · {travelLabels.location[locale]}</p>
-        <p className="mt-2">{practical.schedule}</p>
+        {visit && <p className="mt-2">{visit.tagline[locale]}</p>}
+        <p className="mt-2">{displayHours}</p>
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline" href={map}>{content.map} · {name}</a>
           {rating && <a className="underline" href={rating.url}>{ratingPlatform} · {score}</a>}
+          {mapScore && <a className="underline" href={map}>Google Maps · {mapScore}/5</a>}
           <a className="underline" href={map}>{travelLabels.reviews[locale]}</a>
         </div>
       </div>
-      {guide && about}
+      {visit && <>
+        {introduction}
+        <section>
+          <h2 className="mb-2 font-display text-2xl font-semibold">{content.visit}</h2>
+          <p>{visit.tip[locale]}</p>
+        </section>
+        <section>
+          <h2 className="mb-2 font-display text-2xl font-semibold">{guideHeadings.features[locale]}</h2>
+          <p>{visit.features[locale]}</p>
+        </section>
+        {about}
+      </>}
       <figure>
         <img className="max-h-[32rem] w-full rounded-xl object-contain" src={place.image} alt={name} />
         <figcaption className="mt-2 text-sm"><a className="underline" href={place.photoPage}>{photo}</a></figcaption>
       </figure>
-      <section>
-        <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.introduction[locale]}</h2>
-        <p>{place.copy[locale]}</p>
-      </section>
-      {!guide && about}
+      {!visit && <>{introduction}{about}</>}
       <section aria-labelledby="essential-info">
         <h2 id="essential-info" className="mb-3 font-display text-2xl font-semibold">{travelLabels.basics[locale]}</h2>
         <table className="w-full border text-left" style={{ borderColor: 'var(--border-color)' }}>
           <tbody className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
             <tr><th scope="row" className="p-3">{travelLabels.type[locale]}</th><td className="p-3">{practical.kind}</td></tr>
             <tr><th scope="row" className="p-3">{address}</th><td className="p-3">{place.address}, Kraków</td></tr>
-            <tr><th scope="row" className="p-3">{hoursHeading}</th><td className="p-3">{practical.schedule}</td></tr>
+            <tr><th scope="row" className="p-3">{hoursHeading}</th><td className="p-3">{displayHours}</td></tr>
             <tr><th scope="row" className="p-3">{travelLabels.tickets[locale]}</th><td className="p-3">{practical.admission}</td></tr>
             <tr><th scope="row" className="p-3">{travelLabels.transport[locale]}</th><td className="p-3"><a className="underline" href={stopUrl}>{place.stop}</a></td></tr>
             {manager && <tr><th scope="row" className="p-3">{operator}</th><td className="p-3">{manager.name}</td></tr>}
@@ -144,11 +166,18 @@ export default async function PlacePage({ params }: Props) {
         </table>
       </section>
       <section id="visit">
-        <h2 className="mb-2 font-display text-2xl font-semibold">{content.visit}</h2>
-        <dl className="mt-3 space-y-3">
-          <div><dt className="font-semibold">{hoursHeading}</dt><dd>{practical.schedule}</dd></div>
-          <div><dt className="font-semibold">{travelLabels.tickets[locale]}</dt><dd>{practical.admission}</dd></div>
-        </dl>
+        {visit ? <>
+          <h2 className="mb-2 font-display text-2xl font-semibold">{hoursHeading}</h2>
+          <p>{displayHours}</p>
+          <h2 className="mb-2 mt-6 font-display text-2xl font-semibold">{travelLabels.tickets[locale]}</h2>
+          <p>{practical.admission}</p>
+        </> : <>
+          <h2 className="mb-2 font-display text-2xl font-semibold">{content.visit}</h2>
+          <dl className="mt-3 space-y-3">
+            <div><dt className="font-semibold">{hoursHeading}</dt><dd>{displayHours}</dd></div>
+            <div><dt className="font-semibold">{travelLabels.tickets[locale]}</dt><dd>{practical.admission}</dd></div>
+          </dl>
+        </>}
         {accessNote && (
           <p className="mt-3">{accessNote.text[locale]}{' '}
             <a className="underline" href={accessNote.source}>{travelLabels.reference[locale]}</a>
@@ -170,9 +199,17 @@ export default async function PlacePage({ params }: Props) {
           </div>}
       </section>
       <section>
-        <h2 className="mb-2 font-display text-2xl font-semibold" id="highlights">{travelLabels.highlights[locale]}</h2>
+        <h2 className="mb-2 font-display text-2xl font-semibold" id="highlights">{visit ? guideHeadings.discovery[locale] : travelLabels.highlights[locale]}</h2>
+        {visit && <h3 className="mt-3 font-semibold">{guideHeadings.history[locale]}</h3>}
         <p>{editorial.history}</p>
-        {guide && <p className="mt-3">{guide.architecture}</p>}
+        {guide && <div className="mt-3">
+          {visit && <h3 className="font-semibold">{guideHeadings.architecture[locale]}</h3>}
+          <p>{guide.architecture}</p>
+        </div>}
+        {visit && <div className="mt-3">
+          <h3 className="font-semibold">{guideHeadings.culture[locale]}</h3>
+          <p>{visit.culture[locale]}</p>
+        </div>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{route}</h2>
@@ -196,6 +233,7 @@ export default async function PlacePage({ params }: Props) {
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.notice[locale]}</h2>
         <p>{practical.notice}</p>
+        {visit && <p className="mt-2">{visit.notice[locale]}</p>}
       </section>
       <section id="photos">
         <h2 className="mb-2 font-display text-2xl font-semibold">{content.photography}</h2>
@@ -211,10 +249,12 @@ export default async function PlacePage({ params }: Props) {
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.stay[locale]}</h2>
         <p>{practical.stay}</p>
+        {visit && <p className="mt-2">{visit.stay[locale]}</p>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{reviews}</h2>
         {rating && <p className="mb-2"><a className="underline" href={rating.url}>{ratingPlatform} · {score}</a> · {formatReviewDate(locale)}</p>}
+        {mapScore && <p className="mb-2"><a className="underline" href={map}>Google Maps · {mapScore}/5</a> · {formatReviewDate(locale)}</p>}
         <a className="underline" href={map}>{travelLabels.reviews[locale]} · {name}</a>
       </section>
       <section id="directions">
@@ -229,8 +269,9 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{transportQuestion}</dt><dd>{slug === 'liban-quarry' ? place.stop : <a className="underline" href={transitUrl}>{transit} · {place.stop}</a>}</dd></div>
           {next && <div><dt className="font-semibold">{nextQuestion}</dt><dd><a className="underline" href={nextHref}>{next.names[locale]}</a></dd></div>}
           {guide?.faq.map(([question, answer]) => <div key={question}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>)}
+          {visit?.extraFaq.map(({ question, answer }) => <div key={question[locale]}><dt className="font-semibold">{question[locale]}</dt><dd>{answer[locale]}</dd></div>)}
           {specificQuestion && <div><dt className="font-semibold">{specificQuestion.question[locale]}</dt><dd>{specificQuestion.answer[locale]}</dd></div>}
-          <div><dt className="font-semibold">{travelLabels.bookingQuestion[locale]}</dt><dd>{practical.schedule} {practical.admission}</dd></div>
+          <div><dt className="font-semibold">{travelLabels.bookingQuestion[locale]}</dt><dd>{displayHours} {practical.admission}</dd></div>
           <div><dt className="font-semibold">{travelLabels.noticeQuestion[locale]}</dt><dd>{practical.notice}</dd></div>
           <div><dt className="font-semibold">{content.photoQuestion}</dt><dd>{editorial.photoTip}</dd></div>
           <div><dt className="font-semibold">{content.historyQuestion}</dt><dd><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></dd></div>

@@ -38,7 +38,7 @@ const mapListings: Partial<Record<string, MapListing>> = {
   'old-synagogue': { placeId: 'ChIJselQM0BbFkcRRNtlrwTACk4' },
   'wawel-royal-castle': { placeId: 'ChIJ9Rk2BW1bFkcRmKV_1sTfuaw' },
   'salwator-church': { placeId: 'ChIJ_9C5rZ1bFkcREbkd0RUzSMs', score: 4.7, count: 195 },
-  'kosciuszko-mound': { placeId: 'ChIJnYyClpFbFkcRM1wE20RBCGc' },
+  'kosciuszko-mound': { placeId: 'ChIJnYyClpFbFkcRM1wE20RBCGc', score: 4.7 },
   'st-benedict-church': { placeId: 'ChIJn8P-9E9bFkcRWkTft__g-RU', score: 4.7, count: 373 },
   'st-benedict-fort': { placeId: 'ChIJUZTSeeBbFkcRJcBqiatUG6A' },
   'old-podgorze-cemetery': { placeId: 'ChIJmekGlllbFkcRxL2VOE49Gak', score: 4.7, count: 47 },
@@ -66,7 +66,7 @@ export function getMapListing(slug: string, query: string) {
   const review = listing.score !== undefined && listing.count !== undefined
     ? { url, score: listing.score, count: listing.count }
     : undefined;
-  return { url, review };
+  return { url, review, score: listing.score };
 }
 
 export function formatReview(review: Review, locale: Locale) {
