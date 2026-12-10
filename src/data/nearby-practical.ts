@@ -41,12 +41,13 @@ function period(days: Translation, time: string): Translation {
   return t(withTime('zh'), withTime('en'), withTime('pl'), withTime('ru'), withTime('de'));
 }
 
-type Kind = 'park' | 'square' | 'bridge' | 'church' | 'synagogue' | 'museum' | 'memorial' | 'cemetery' | 'quarry' | 'fort' | 'castle' | 'tower' | 'market' | 'theatre' | 'landmark' | 'garden' | 'meadow';
+type Kind = 'park' | 'square' | 'bridge' | 'church' | 'synagogue' | 'museum' | 'memorial' | 'cemetery' | 'quarry' | 'fort' | 'castle' | 'tower' | 'market' | 'theatre' | 'landmark' | 'garden' | 'meadow' | 'mound';
 const exteriorDuringClosure = t('当前可从街上参观外观。馆内重新开放时间请查看场馆公告。', 'View the exterior from the street while rooms are closed. See the museum for reopening updates.', 'W trakcie zamknięcia obejrzyj budynek z ulicy. Termin ponownego otwarcia poda muzeum.', 'Пока залы закрыты, осмотрите здание с улицы. Дату открытия объявит музей.', 'Während der Schließung ist der Außenbau von der Straße zu sehen. Das Museum informiert über die Wiedereröffnung.');
 const outsideOrTicket = t('公共区域免费参观，收费展区另行购票。', 'Public areas are free. Buy a separate ticket for paid exhibition areas.', 'Strefy publiczne są bezpłatne. Na płatną ekspozycję kup osobny bilet.', 'Вход в общедоступные зоны свободный. На платную выставку нужен отдельный билет.', 'Öffentliche Bereiche sind frei zugänglich. Für kostenpflichtige Ausstellungen ist ein eigenes Ticket nötig.');
 const performance = t('演出场次与票价见剧院节目表。', 'See the theatre programme for performance times and prices.', 'Godziny spektakli i ceny podaje repertuar teatru.', 'Время спектаклей и цены смотрите в афише театра.', 'Spielzeiten und Preise stehen im Theaterprogramm.');
 
 const kinds: Record<Kind, Translation> = {
+  mound: t('纪念土丘', 'Memorial mound', 'Kopiec pamiątkowy', 'Мемориальный курган', 'Gedenkhügel'),
   tower: t('历史塔楼', 'Historic tower', 'Zabytkowa wieża', 'Историческая башня', 'Historischer Turm'),
   market: t('历史市场建筑', 'Historic market hall', 'Zabytkowa hala targowa', 'Исторические торговые ряды', 'Historische Markthalle'),
   theatre: t('历史剧院', 'Historic theatre', 'Zabytkowy teatr', 'Исторический театр', 'Historisches Theater'),
@@ -72,6 +73,7 @@ const street = t('拍照或看地图时先退到边缘，给行人留出通道�
 const gallery = t('进馆先看检票入口、末次入场和拍摄标识。', 'On arrival, locate the ticket entrance and look for last-entry and photography signs.', 'Po przyjściu znajdź wejście biletowane i sprawdź godzinę ostatniego wejścia oraz zasady fotografowania.', 'На месте найдите вход по билетам и проверьте время последнего входа и правила съёмки.', 'Suche vor Ort den Ticketeingang und prüfe Hinweise zum letzten Einlass und zum Fotografieren.');
 const fenced = t('从克拉库斯丘公共步道远望，沿标识步道行走。', 'View the quarry from public paths on Krakus Mound and follow marked access routes.', 'Oglądaj kamieniołom z publicznych ścieżek kopca Krakusa i korzystaj z oznaczonych dojść.', 'Осматривайте карьер с общественных троп кургана Крака и следуйте указателям.', 'Betrachte den Steinbruch von öffentlichen Wegen am Krakus-Hügel und folge den markierten Zugängen.');
 const defaults: Record<Kind, [Translation, Translation, Translation]> = {
+  mound: [timed, ticketed, gallery],
   tower: [timed, ticketed, gallery], market: [timed, outsideOrTicket, street],
   theatre: [performance, performance, gallery], landmark: [publicSpace, free, street],
   garden: [timed, ticketed, gallery], meadow: [publicSpace, free, street],
@@ -116,9 +118,11 @@ export const siteDetails: Record<string, Site> = {
   'st-andrew-church': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/St._Andrew%27s_Church%2C_Krak%C3%B3w" },
   'szczepanski-square': { kind: 'square', area: 'old-town', source: "https://pl.wikipedia.org/wiki/Plac_Szczepa%C5%84ski_w_Krakowie" },
   'palace-of-art': { kind: 'museum', area: 'old-town', source: "https://palac-sztuki.krakow.pl/" },
-  'national-museum': { kind: 'museum', area: 'city', source: "https://mnk.pl/en/practical-information/opening-hours/" },
-  'jordana-park': { kind: 'park', area: 'city', source: "https://bip.zzm.krakow.pl/pl/zielen/parki" },
-  'blonia': { kind: 'meadow', area: 'city', source: "https://en.wikipedia.org/wiki/B%C5%82onia_Park" },
+  'national-museum': { kind: 'museum', area: 'city', schedule: [period(tueSun, '10:00–18:00')], admission: t('常设展普通票 45 PLN、优惠票 35 PLN，周二常设展免费。临展票价按展览查询。', 'Permanent exhibitions cost 45 PLN standard or 35 PLN reduced and are free on Tuesdays. Check the price for individual temporary exhibitions.', 'Wystawy stałe kosztują 45 PLN normalnie i 35 PLN ulgowo. We wtorki wstęp na nie jest bezpłatny. Ceny wystaw czasowych sprawdzaj osobno.', 'Постоянные выставки: 45 PLN полный билет, 35 PLN льготный. По вторникам вход на них бесплатный. Цены временных выставок смотрите отдельно.', 'Dauerausstellungen kosten 45 PLN regulär und 35 PLN ermäßigt. Dienstags ist der Eintritt dazu frei. Preise für Sonderausstellungen separat prüfen.'), source: 'https://mnk.pl/informacje-praktyczne/cenniki-i-bilety/' },
+  'jordana-park': { kind: 'park', area: 'city', schedule: [t('4 月至 10 月 06:00–22:00，11 月至 3 月 06:00–20:00。', 'Apr–Oct 06:00–22:00, Nov–Mar 06:00–20:00.', 'Kwiecień–październik 06:00–22:00, listopad–marzec 06:00–20:00.', 'Апрель–октябрь 06:00–22:00, ноябрь–март 06:00–20:00.', 'April–Oktober 06:00–22:00, November–März 06:00–20:00.')], source: 'https://zzm.krakow.pl/pl/lista-parkow/209-park-im-henryka-jordana' },
+  'blonia': { kind: 'meadow', area: 'city', source: 'https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=131760#page=3' },
+  'salwator-church': { kind: 'church', area: 'city', admission: t('沿街看外观无需门票。室内安排请向教区查询。', 'No ticket is needed to view the exterior from the street. Ask the parish about interior access.', 'Oglądanie kościoła od ulicy nie wymaga biletu. O dostęp do wnętrza zapytaj parafię.', 'Билет для осмотра с улицы не нужен. О посещении интерьера спросите в приходе.', 'Die Außenansicht von der Straße ist ohne Eintrittskarte möglich. Erkundige dich bei der Pfarrei nach dem Innenbesuch.'), source: 'https://diecezja.pl/parafie/kosciol-najswietszego-salwatora/' },
+  'kosciuszko-mound': { kind: 'mound', area: 'city', schedule: [t('09:00 开门，闭馆时间随季节调整，出发前查当日安排。', 'Opens at 09:00. Closing time varies by season. Check the day’s hours before setting off.', 'Otwarcie o 09:00. Godzina zamknięcia zależy od sezonu. Przed wyjściem sprawdź godziny na dany dzień.', 'Открытие в 09:00. Время закрытия зависит от сезона. Перед выходом проверьте часы на выбранный день.', 'Öffnung um 09:00. Die Schließzeit richtet sich nach der Saison. Prüfe vor dem Aufbruch die Tageszeiten.')], price: [34, 26], source: 'https://kopieckosciuszki.pl/cennik-2/' },
   'botanical-garden': { kind: 'garden', area: 'city', source: "https://ogrod.uj.edu.pl/" },
   'rakowicki-cemetery': { kind: 'cemetery', area: 'city', source: "https://www.zck-krakow.pl/" },
   'bednarski-park': { kind: 'park', area: 'south', source: 'https://bip.zzm.krakow.pl/pl/lista-parkow/243-park-im-wojciecha-bednarskiego?format=html' },

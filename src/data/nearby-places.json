@@ -1630,5 +1630,53 @@
     "official": "https://www.zck-krakow.pl/",
     "next": "grunwald-monument",
     "stop": "Cmentarz Rakowicki"
+  },
+  {
+    "slug": "salwator-church",
+    "names": {
+      "zh": "至圣救主教堂",
+      "en": "Church of the Holy Saviour",
+      "pl": "Kościół Najświętszego Salwatora",
+      "ru": "Костёл Святейшего Спасителя",
+      "de": "Salvatorkirche"
+    },
+    "image": "/nearby/salwator-church.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Krakow_Salwator_20071229_1053.jpg",
+    "address": "ul. św. Bronisławy 9",
+    "copy": {
+      "zh": "从萨尔瓦托尔电车站走上圣布罗尼斯瓦娃街，在 9 号教堂门前停留。",
+      "en": "Walk uphill from the Salwator tram stop to the church gate at św. Bronisławy 9.",
+      "pl": "Podejdź od przystanku Salwator ulicą św. Bronisławy do bramy kościoła pod numerem 9.",
+      "ru": "Поднимитесь от остановки «Сальватор» к воротам храма на улице Святой Брониславы, 9.",
+      "de": "Geh von der Haltestelle Salwator die św. Bronisławy zum Kirchentor an Hausnummer 9 hinauf."
+    },
+    "operator": "Parafia Najświętszego Salwatora w Krakowie",
+    "official": "https://diecezja.pl/parafie/kosciol-najswietszego-salwatora/",
+    "next": "kosciuszko-mound",
+    "stop": "Salwator"
+  },
+  {
+    "slug": "kosciuszko-mound",
+    "names": {
+      "zh": "科希丘什科丘",
+      "en": "Kościuszko Mound",
+      "pl": "Kopiec Kościuszki",
+      "ru": "Курган Костюшко",
+      "de": "Kościuszko-Hügel"
+    },
+    "image": "/nearby/kosciuszko-mound.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Krakow_2006_195.jpg",
+    "address": "al. Jerzego Waszyngtona 1",
+    "copy": {
+      "zh": "沿瓦申格顿大道上坡，抵达停车场入口后，从右侧主入口购票进场。",
+      "en": "Climb Waszyngtona Avenue and use the main entrance and ticket desk on the right by the car park entrance.",
+      "pl": "Podejdź aleją Waszyngtona do wjazdu na parking, a po prawej skorzystaj z głównego wejścia i kasy.",
+      "ru": "Поднимитесь по аллее Вашингтона до въезда на парковку. Главный вход и касса расположены справа.",
+      "de": "Geh die Waszyngtona-Allee bis zur Parkplatzeinfahrt hinauf. Haupteingang und Kasse liegen rechts."
+    },
+    "operator": "Komitet Kopca Kościuszki w Krakowie",
+    "official": "https://kopieckosciuszki.pl/regulamin-zwiedzania/",
+    "next": "salwator-church",
+    "stop": "Kopiec Kościuszki"
   }
 ]

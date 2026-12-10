@@ -29,6 +29,16 @@ export const reviewsByPlace: Partial<Record<string, Review>> = {
 type MapListing = { placeId?: string; url?: string; score?: number; count?: number };
 
 const mapListings: Partial<Record<string, MapListing>> = {
+  'jordana-park': { placeId: 'ChIJD8vud6FbFkcRXS1zCjimoa4' },
+  blonia: { placeId: 'ChIJ9QITtJhbFkcRx-jRTeHpdLo' },
+  'national-museum': { placeId: 'ChIJXagf6ApbFkcRWuithnXAZTk' },
+  'bednarski-park': { placeId: 'ChIJ12hvZVtbFkcRfpDYbW520Ww' },
+  'eagle-pharmacy': { placeId: 'ChIJ34YvSURbFkcRRrFRmfKUu-s' },
+  'bernatek-footbridge': { placeId: 'ChIJj0RvqkNbFkcRg58zQlwK0ss' },
+  'old-synagogue': { placeId: 'ChIJselQM0BbFkcRRNtlrwTACk4' },
+  'wawel-royal-castle': { placeId: 'ChIJ9Rk2BW1bFkcRmKV_1sTfuaw' },
+  'salwator-church': { placeId: 'ChIJ_9C5rZ1bFkcREbkd0RUzSMs', score: 4.7, count: 195 },
+  'kosciuszko-mound': { placeId: 'ChIJnYyClpFbFkcRM1wE20RBCGc' },
   'st-benedict-church': { placeId: 'ChIJn8P-9E9bFkcRWkTft__g-RU', score: 4.7, count: 373 },
   'st-benedict-fort': { placeId: 'ChIJUZTSeeBbFkcRJcBqiatUG6A' },
   'old-podgorze-cemetery': { placeId: 'ChIJmekGlllbFkcRxL2VOE49Gak', score: 4.7, count: 47 },

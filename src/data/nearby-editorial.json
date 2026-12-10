@@ -1494,5 +1494,49 @@
       "history": "Denkmäler und Grabskulpturen stammen aus mehreren Epochen und lassen sich von den Hauptwegen betrachten.",
       "photoTip": "Fotografiere Bäume und Steinmetzarbeiten und lass Trauernde außerhalb des Bildes."
     }
+  },
+  "salwator-church": {
+    "zh": {
+      "history": "小教堂位于从河岸走向瓦申格顿大道的坡线上。留意白色塔楼、红瓦屋顶和低矮围墙的比例。",
+      "photoTip": "从门前街侧斜拍塔楼和屋顶，给出入教堂的人留出通道。"
+    },
+    "en": {
+      "history": "This small church sits on the climb from the riverbank toward Waszyngtona Avenue. Look for the white tower, red roof and low boundary wall.",
+      "photoTip": "Frame the tower and roof from the street by the gate, keeping the entrance clear."
+    },
+    "pl": {
+      "history": "Niewielki kościół stoi na podejściu od rzeki w stronę alei Waszyngtona. Zwróć uwagę na białą wieżę, czerwony dach i niski mur.",
+      "photoTip": "Ujmij wieżę i dach z ulicy przy bramie, pozostawiając wolne przejście."
+    },
+    "ru": {
+      "history": "Небольшой храм стоит на подъёме от реки к аллее Вашингтона. Обратите внимание на белую башню, красную крышу и низкую ограду.",
+      "photoTip": "Снимите башню и крышу с улицы у ворот, оставив проход свободным."
+    },
+    "de": {
+      "history": "Die kleine Kirche liegt am Anstieg vom Fluss zur Waszyngtona-Allee. Achte auf den weißen Turm, das rote Dach und die niedrige Mauer.",
+      "photoTip": "Fotografiere Turm und Dach von der Straße am Tor und halte den Eingang frei."
+    }
+  },
+  "kosciuszko-mound": {
+    "zh": {
+      "history": "这座纪念塔德乌什·科希丘什科的土丘被砖砌堡垒环绕。沿标示步道上行，半途留意城墙与城市天际线的高低变化。",
+      "photoTip": "从步道较宽处拍城墙和远景。雨天踩稳石面，沿原标示线路下山。"
+    },
+    "en": {
+      "history": "The mound commemorating Tadeusz Kościuszko rises above brick fortifications. Follow the marked ascent and watch the skyline rise above the walls.",
+      "photoTip": "Photograph the walls and skyline from a wider part of the path. Descend on the marked path and watch for wet stone."
+    },
+    "pl": {
+      "history": "Kopiec upamiętnia Tadeusza Kościuszkę i wznosi się ponad ceglanymi fortyfikacjami. Na oznakowanym podejściu obserwuj, jak nad murem odsłania się panorama miasta.",
+      "photoTip": "Z szerszego odcinka ścieżki sfotografuj mury i panoramę. Zejdź wyznaczoną trasą, uważając na mokrą kostkę."
+    },
+    "ru": {
+      "history": "Курган в память о Тадеуше Костюшко возвышается над кирпичными укреплениями. Поднимаясь по размеченной дорожке, посмотрите, как над стенами открывается панорама.",
+      "photoTip": "Снимите стены и город с широкого участка дорожки. Спускайтесь по разметке и учитывайте скользкую брусчатку."
+    },
+    "de": {
+      "history": "Der Tadeusz Kościuszko gewidmete Hügel erhebt sich über Backsteinbefestigungen. Beim Aufstieg auf dem markierten Weg öffnet sich der Blick über die Mauern.",
+      "photoTip": "Fotografiere Mauern und Stadt von einem breiteren Wegstück. Bleib beim Abstieg auf dem markierten Weg und achte auf feuchtes Pflaster."
+    }
   }
 }

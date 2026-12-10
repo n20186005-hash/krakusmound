@@ -4,6 +4,7 @@ import { alternates, baseUrl, labels, openingHours, placeMap, placeQuery, places
 import { editorialLabels, getPlaceEditorial, localVisitorInfo, management, stewardshipNotes } from '@/data/nearby-editorial';
 import { practicalInfo, travelLabels, visitFaq } from '@/data/nearby-practical';
 import { formatReview, formatReviewDate, getMapListing, reviewsByPlace } from '@/data/nearby-reviews';
+import { accessNotes, moundHours, zwierzyniecPath, zwierzyniecStops, zwierzyniecTitle } from '@/data/zwierzyniec-route';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -54,6 +55,7 @@ export default async function PlacePage({ params }: Props) {
     : null;
   const manager = management[slug] ?? (place.operator ? { name: place.operator, url: place.official } : null);
   const stewardship = stewardshipNotes[slug];
+  const accessNote = accessNotes[slug];
   const visitorSource = practical.source ?? place.official ?? manager?.url ?? localVisitorInfo[slug];
   const url = alternates(`/nearby/${slug}`, locale).canonical;
   const nearbyUrl = alternates('/nearby', locale).canonical;
@@ -138,6 +140,14 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{hoursHeading}</dt><dd>{practical.schedule}</dd></div>
           <div><dt className="font-semibold">{travelLabels.tickets[locale]}</dt><dd>{practical.admission}</dd></div>
         </dl>
+        {accessNote && (
+          <p className="mt-3">{accessNote.text[locale]}{' '}
+            <a className="underline" href={accessNote.source}>{travelLabels.reference[locale]}</a>
+          </p>
+        )}
+        {slug === 'kosciuszko-mound' && (
+          <p className="mt-3"><a className="underline" href={moundHours}>{hoursHeading}</a></p>
+        )}
         {visitorSource && <a className="mt-3 inline-block underline" href={visitorSource}>{visitorSource.includes('.wikipedia.org/') ? travelLabels.reference[locale] : travelLabels.source[locale]}</a>}
       </section>
       <section>
@@ -204,6 +214,9 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{content.historyQuestion}</dt><dd><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></dd></div>
         </dl>
       </section>
+      {zwierzyniecStops.some(stop => stop.slug === slug) && (
+        <a className="block underline" href={`/${locale}${zwierzyniecPath}`}>{zwierzyniecTitle[locale]}</a>
+      )}
       {related && <a className="block underline" href={`/${locale}/nearby/${related.slug}`}>{related.names[locale]}</a>}
       <a className="inline-block underline" href={`/${locale}/nearby`}>{more}</a>
     </article>
