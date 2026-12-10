@@ -34,6 +34,7 @@ export const management: Record<string, { name: string; url: string }> = {
   'kupa-synagogue': { name: jewishCommunity, url: 'https://gwzkrakow.pl/en/synagogues/' },
   'tempel-synagogue': { name: jewishCommunity, url: 'https://gwzkrakow.pl/en/basic-information/' },
   'new-jewish-cemetery': { name: jewishCommunity, url: 'https://gwzkrakow.pl/en/cemeteries/' },
+  'popper-synagogue': { name: 'Księgarnia Wydawnictwa Austeria', url: 'https://austeria.pl/w-synagodze-poppera-przy-ul-szerokiej-16/' },
   'plac-nowy': { name: 'Przedsiębiorstwo Handlowo-Usługowe „Kazimierz” Sp. z o.o.', url: 'https://www.bip.krakow.pl/?bip_id=1&mmi=10163' },
 };
 

@@ -812,5 +812,687 @@
       "history": "Die Drachenhöhle ist eine natürliche Kalksteinhöhle im Wawel-Hügel und Schauplatz einer bekannten Krakauer Sage.",
       "photoTip": "Fotografiere nach dem Ausgang die Felsöffnung vom Ufer. Erkundige dich vor dem Abstieg nach Treppen und feuchten Passagen."
     }
+  },
+  "planty": {
+    "zh": {
+      "history": "从前的城防和壕沟让位给环城绿带，步行时仍能读出旧城轮廓。",
+      "photoTip": "在 Podzamcze 一侧借树干框住城堡山坡。"
+    },
+    "en": {
+      "history": "The green belt replaced walls and a moat, preserving the outline of the old city in its paths.",
+      "photoTip": "Frame the castle slope between tree trunks at the Podzamcze end."
+    },
+    "pl": {
+      "history": "Zieleń zastąpiła mury i fosę, a alejki biegną po obrysie dawnego miasta.",
+      "photoTip": "Od Podzamcza obejmij zbocze Wawelu kadrem między pniami."
+    },
+    "ru": {
+      "history": "Зелёное кольцо сменило стены и ров, сохранив очертания старого города.",
+      "photoTip": "Со стороны Подзамче снимите склон Вавеля между стволами."
+    },
+    "de": {
+      "history": "Der Grünring ersetzte Mauern und Graben. Seine Wege zeichnen die alte Stadtgrenze nach.",
+      "photoTip": "Rahme am Podzamcze-Ende den Burghang zwischen Baumstämmen."
+    }
+  },
+  "main-market": {
+    "zh": {
+      "history": "中世纪规划的大广场至今把商贸空间和教堂入口汇在一起。",
+      "photoTip": "在广场西南角斜拍市政厅塔与会馆。"
+    },
+    "en": {
+      "history": "The medieval layout still brings trade and church entrances together across one vast square.",
+      "photoTip": "Shoot diagonally from the southwest corner to align the tower and hall."
+    },
+    "pl": {
+      "history": "Średniowieczny układ nadal łączy handel i wejścia do kościołów na jednej rozległej przestrzeni.",
+      "photoTip": "Z południowo-zachodniego narożnika sfotografuj wieżę i Sukiennice."
+    },
+    "ru": {
+      "history": "Средневековая планировка объединяет торговые ряды и входы в храмы на одной большой площади.",
+      "photoTip": "Снимите башню и Суконные ряды по диагонали с юго-запада."
+    },
+    "de": {
+      "history": "Die mittelalterliche Anlage vereint Handel und Kircheneingänge auf einem großen Platz.",
+      "photoTip": "Fotografiere Turm und Hallen diagonal aus der Südwestecke."
+    }
+  },
+  "st-marys-basilica": {
+    "zh": {
+      "history": "两座高低不同的塔楼标记着老城天际线，室内看点是维特·斯托斯雕刻的祭坛。",
+      "photoTip": "退到布料会馆外侧，把两座塔完整纳入竖幅。"
+    },
+    "en": {
+      "history": "The unequal towers mark the skyline. Inside, look for the altarpiece carved by Veit Stoss.",
+      "photoTip": "Step back by the Cloth Hall to fit both towers in a vertical frame."
+    },
+    "pl": {
+      "history": "Nierówne wieże wyznaczają panoramę miasta, a we wnętrzu warto zobaczyć ołtarz Wita Stwosza.",
+      "photoTip": "Cofnij się pod Sukiennice, by zmieścić obie wieże w pionowym kadrze."
+    },
+    "ru": {
+      "history": "Башни разной высоты выделяются на горизонте. Внутри обратите внимание на алтарь Вита Ствоша.",
+      "photoTip": "Отойдите к Суконным рядам, чтобы снять обе башни вертикально."
+    },
+    "de": {
+      "history": "Die ungleichen Türme prägen das Stadtbild. Im Inneren steht der Altar von Veit Stoß.",
+      "photoTip": "Geh zu den Tuchhallen zurück, um beide Türme hochkant aufzunehmen."
+    }
+  },
+  "cloth-hall": {
+    "zh": {
+      "history": "这座长条形会馆延续了广场的贸易功能，上层另设十九世纪波兰艺术展厅。",
+      "photoTip": "从塔楼旁沿长立面取景，等行人走过底层拱门。"
+    },
+    "en": {
+      "history": "The long hall carries on the square’s trading tradition. The upper floor houses a separate gallery of nineteenth-century Polish art.",
+      "photoTip": "From beside the tower, frame the long façade and wait for people to pass under the arches."
+    },
+    "pl": {
+      "history": "Podłużna hala kontynuuje tradycję handlową Rynku. Na piętrze działa osobna galeria sztuki polskiej XIX wieku.",
+      "photoTip": "Spod wieży obejmij długą elewację i zaczekaj na przechodniów pod arkadami."
+    },
+    "ru": {
+      "history": "Длинное здание продолжает рыночную традицию. На верхнем этаже работает отдельная галерея польского искусства XIX века.",
+      "photoTip": "От башни снимите длинный фасад с прохожими под арками."
+    },
+    "de": {
+      "history": "Die lange Halle führt die Markttradition fort. Oben liegt eine eigene Galerie für polnische Kunst des 19. Jahrhunderts.",
+      "photoTip": "Fasse neben dem Turm die lange Fassade und Menschen unter den Bögen ins Bild."
+    }
+  },
+  "town-hall-tower": {
+    "zh": {
+      "history": "塔楼留下了原市政厅建筑群的轮廓线索，低处入口和石砌底座值得细看。",
+      "photoTip": "在会馆南端回拍塔身，用檐口作比例参照。"
+    },
+    "en": {
+      "history": "The tower is a surviving part of the former town hall. Look closely at the entrance and stone base.",
+      "photoTip": "Shoot back from the south end of the hall, using its roofline for scale."
+    },
+    "pl": {
+      "history": "Wieża jest zachowaną częścią dawnego ratusza. Obejrzyj portal i kamienną podstawę.",
+      "photoTip": "Spod południowego końca Sukiennic sfotografuj wieżę ponad gzymsem."
+    },
+    "ru": {
+      "history": "Башня сохранилась от старой ратуши. Рассмотрите вход и каменное основание.",
+      "photoTip": "От южного конца Суконных рядов снимите башню над карнизом."
+    },
+    "de": {
+      "history": "Der Turm ist ein erhaltener Teil des früheren Rathauses. Schau dir Eingang und Steinsockel an.",
+      "photoTip": "Fotografiere vom Südende der Hallen den Turm über der Dachkante."
+    }
+  },
+  "rynek-underground": {
+    "zh": {
+      "history": "展线把发掘出来的旧路面和交易遗迹放回中世纪市场的语境。",
+      "photoTip": "在入口上方先拍今日广场，入馆后按展厅标识拍摄。"
+    },
+    "en": {
+      "history": "The exhibition puts excavated paving and traces of trade in the context of the medieval market.",
+      "photoTip": "Photograph the present square outside the entrance and follow signs for photography inside."
+    },
+    "pl": {
+      "history": "Ekspozycja pokazuje odkopany bruk i ślady handlu w kontekście średniowiecznego targu.",
+      "photoTip": "Przed wejściem sfotografuj dzisiejszy Rynek, a w środku przestrzegaj oznaczeń."
+    },
+    "ru": {
+      "history": "Экспозиция объясняет, о чём говорят раскопанные мостовые и следы торговли.",
+      "photoTip": "У входа снимите современную площадь, а в залах следуйте указаниям о съёмке."
+    },
+    "de": {
+      "history": "Die Ausstellung ordnet ausgegrabenes Pflaster und Handelsspuren in den mittelalterlichen Markt ein.",
+      "photoTip": "Fotografiere am Eingang zuerst den heutigen Platz und beachte drinnen die Fotozeichen."
+    }
+  },
+  "st-adalbert": {
+    "zh": {
+      "history": "建筑原有罗马式部分，后来加上巴洛克式圆顶。低处的石砌部分最能看出尺度。",
+      "photoTip": "从格罗兹卡街口拍圆顶，让广场铺面留在画面下缘。"
+    },
+    "en": {
+      "history": "The church has Romanesque fabric and a later Baroque dome. Its low masonry gives a sense of the original scale.",
+      "photoTip": "Photograph the dome from the mouth of Grodzka, leaving the paving at the bottom of the frame."
+    },
+    "pl": {
+      "history": "Do romańskich partii dobudowano barokową kopułę. Nisko położone mury pokazują skalę budowli.",
+      "photoTip": "Z wylotu Grodzkiej sfotografuj kopułę z brukiem w dolnej części kadru."
+    },
+    "ru": {
+      "history": "В храме сохранилась романская кладка, а купол появился в эпоху барокко. Нижние ряды камня помогают оценить масштаб.",
+      "photoTip": "Снимите купол от начала Гродской, оставив мостовую внизу кадра."
+    },
+    "de": {
+      "history": "Die Kirche hat romanische Bausubstanz und eine spätere Barockkuppel. Das niedrige Mauerwerk zeigt ihren Maßstab.",
+      "photoTip": "Fotografiere die Kuppel von der Grodzka-Mündung mit Pflaster im Vordergrund."
+    }
+  },
+  "maly-rynek": {
+    "zh": {
+      "history": "这里是老城历史市场的一部分，狭长空间和主广场的尺度差别明显。",
+      "photoTip": "从南端朝北取景，用两排街屋框出广场纵深。"
+    },
+    "en": {
+      "history": "This smaller trading square has a long, narrow plan that feels very different from the Main Square.",
+      "photoTip": "Shoot north from the south end and use the townhouses to frame the depth of the square."
+    },
+    "pl": {
+      "history": "Dawny plac targowy ma wydłużony, wąski kształt, odmienny od Rynku Głównego.",
+      "photoTip": "Fotografuj z południowego końca w stronę północy, ujmując kamienice po bokach."
+    },
+    "ru": {
+      "history": "У этого бывшего рынка вытянутая и узкая форма, заметно отличающаяся от Главной площади.",
+      "photoTip": "Снимите площадь с юга на север, обрамив перспективу домами."
+    },
+    "de": {
+      "history": "Der frühere Handelsplatz ist lang und schmal, ganz anders als der Hauptmarkt.",
+      "photoTip": "Fotografiere vom Südende nach Norden, mit den Bürgerhäusern als Rahmen."
+    }
+  },
+  "st-barbara": {
+    "zh": {
+      "history": "教堂见证了原来围绕圣殿的墓地格局。",
+      "photoTip": "从石铺小广场拍入口门廊。"
+    },
+    "en": {
+      "history": "It recalls the former churchyard around St Mary’s.",
+      "photoTip": "Frame the entrance porch from the paved square."
+    },
+    "pl": {
+      "history": "Kościół przypomina o dawnym cmentarzu przy bazylice.",
+      "photoTip": "Sfotografuj kruchtę z brukowanego placu."
+    },
+    "ru": {
+      "history": "Храм напоминает о бывшем кладбище при базилике.",
+      "photoTip": "Снимите входную пристройку с мощёной площади."
+    },
+    "de": {
+      "history": "Sie erinnert an den einstigen Kirchhof der Basilika.",
+      "photoTip": "Fotografiere die Vorhalle vom gepflasterten Platz."
+    }
+  },
+  "barbican": {
+    "zh": {
+      "history": "瓮城保护通向弗洛里安门的北侧进城路线，砖墙上密集的射孔清晰可见。",
+      "photoTip": "从环城绿带拍圆墙和突出的塔尖。"
+    },
+    "en": {
+      "history": "The Barbican guarded the northern approach to Florian’s Gate. Look for firing slits in the brickwork.",
+      "photoTip": "Frame the rounded wall and its turrets from the park path."
+    },
+    "pl": {
+      "history": "Barbakan strzegł północnego dojścia do Bramy Floriańskiej. W murze widać otwory strzelnicze.",
+      "photoTip": "Z alejki ujmij półkolisty mur i wieżyczki."
+    },
+    "ru": {
+      "history": "Барбакан прикрывал северный подход к Флорианским воротам. В кирпиче видны бойницы.",
+      "photoTip": "Снимите круглую стену и башенки с парковой дорожки."
+    },
+    "de": {
+      "history": "Die Barbakane sicherte den Nordzugang zum Florianstor. Im Backstein sind Schießscharten zu sehen.",
+      "photoTip": "Nimm Rundmauer und Türmchen vom Parkweg aus auf."
+    }
+  },
+  "florian-gate": {
+    "zh": {
+      "history": "保存下来的城门是从北面进入中世纪克拉科夫的地标。",
+      "photoTip": "从街内一侧沿街轴拍门塔。"
+    },
+    "en": {
+      "history": "The surviving gate marks the northern entrance to medieval Kraków.",
+      "photoTip": "Line up the gate tower from the Floriańska side."
+    },
+    "pl": {
+      "history": "Zachowana brama wyznacza północny wjazd do średniowiecznego Krakowa.",
+      "photoTip": "Od strony Floriańskiej sfotografuj wieżę w osi ulicy."
+    },
+    "ru": {
+      "history": "Ворота отмечают северный въезд в средневековый Краков.",
+      "photoTip": "Со стороны улицы снимите башню по её оси."
+    },
+    "de": {
+      "history": "Das erhaltene Tor markiert den Nordeingang der mittelalterlichen Stadt.",
+      "photoTip": "Richte die Kamera von der Floriańska in der Straßenachse auf den Torturm."
+    }
+  },
+  "grunwald-monument": {
+    "zh": {
+      "history": "骑马像纪念格伦瓦尔德战役，现今的纪念碑重建了战前作品。",
+      "photoTip": "从广场边缘斜拍骑马像，给基座留出位置。"
+    },
+    "en": {
+      "history": "The equestrian monument commemorates the Battle of Grunwald. The present version reconstructs the prewar work.",
+      "photoTip": "Shoot the rider diagonally from the edge of the square, leaving room for the pedestal."
+    },
+    "pl": {
+      "history": "Pomnik konny upamiętnia bitwę pod Grunwaldem. Dzisiejsza wersja odtwarza przedwojenne dzieło.",
+      "photoTip": "Z boku placu ujmij jeźdźca ukośnie razem z cokołem."
+    },
+    "ru": {
+      "history": "Конный памятник посвящён Грюнвальдской битве. Нынешний вариант воссоздаёт довоенную работу.",
+      "photoTip": "Снимите всадника наискось с края площади, оставив место для постамента."
+    },
+    "de": {
+      "history": "Das Reiterdenkmal erinnert an die Schlacht bei Grunwald. Die heutige Fassung rekonstruiert das Vorkriegswerk.",
+      "photoTip": "Fotografiere Reiter und Sockel schräg vom Platzrand."
+    }
+  },
+  "st-florian-church": {
+    "zh": {
+      "history": "这座圣殿是从克莱帕日进入老城的历史路线上的一站。",
+      "photoTip": "从广场北侧拍双塔与中间山墙。"
+    },
+    "en": {
+      "history": "The church stands on the historic approach to the Old Town from Kleparz.",
+      "photoTip": "Frame the twin towers and central gable from the square."
+    },
+    "pl": {
+      "history": "Świątynia stoi przy historycznej drodze z Kleparza do Starego Miasta.",
+      "photoTip": "Z placu sfotografuj dwie wieże i środkowy szczyt."
+    },
+    "ru": {
+      "history": "Храм стоит на историческом пути из Клепажа в Старый город.",
+      "photoTip": "С площади снимите две башни и центральный фронтон."
+    },
+    "de": {
+      "history": "Die Kirche steht am historischen Zugang von Kleparz zur Altstadt.",
+      "photoTip": "Fotografiere die Türme und den Mittelgiebel vom Platz."
+    }
+  },
+  "czartoryski-museum": {
+    "zh": {
+      "history": "收藏从恰尔托雷斯基家族发展而来，横跨绘画、工艺与历史文物。",
+      "photoTip": "从皮亚尔斯卡街斜拍入口和相邻建筑。"
+    },
+    "en": {
+      "history": "The collection grew from the Czartoryski family holdings and spans painting, decorative arts and historical objects.",
+      "photoTip": "Frame the entrance and adjoining buildings diagonally from Pijarska."
+    },
+    "pl": {
+      "history": "Kolekcja wyrosła ze zbiorów Czartoryskich i obejmuje malarstwo, rzemiosło oraz pamiątki historyczne.",
+      "photoTip": "Z Pijarskiej ujmij ukośnie wejście i sąsiednie budynki."
+    },
+    "ru": {
+      "history": "Собрание семьи Чарторыйских включает живопись, прикладное искусство и исторические предметы.",
+      "photoTip": "Снимите вход и соседние здания наискось с Пиярской."
+    },
+    "de": {
+      "history": "Aus der Familiensammlung gingen Gemälde, Kunsthandwerk und historische Objekte hervor.",
+      "photoTip": "Fotografiere Eingang und Nachbarbauten schräg von der Pijarska."
+    }
+  },
+  "slowacki-theatre": {
+    "zh": {
+      "history": "十九世纪剧院的屋顶、山墙和雕塑集中在面向广场的立面上。",
+      "photoTip": "在广场远端把台阶与屋顶轮廓纳入画面。"
+    },
+    "en": {
+      "history": "The nineteenth-century theatre concentrates its elaborate roofline, gables and sculpture on the square façade.",
+      "photoTip": "From the far side of the square, keep both the steps and the roofline in frame."
+    },
+    "pl": {
+      "history": "Dziewiętnastowieczny teatr skupia ozdobny dach, szczyty i rzeźby w fasadzie od placu.",
+      "photoTip": "Z dalszej części placu ujmij schody i linię dachu."
+    },
+    "ru": {
+      "history": "Фасад театра XIX века обращён к площади и выделяется фронтонами, скульптурами и крышей.",
+      "photoTip": "С дальнего края снимите ступени вместе с крышей."
+    },
+    "de": {
+      "history": "Das Theater des 19. Jahrhunderts bündelt Dachformen, Giebel und Skulpturen zum Platz hin.",
+      "photoTip": "Nimm vom gegenüberliegenden Platzrand Treppe und Dachlinie auf."
+    }
+  },
+  "holy-cross-church": {
+    "zh": {
+      "history": "教堂的哥特式拱顶由一根中央立柱承托。",
+      "photoTip": "从广场侧拍红砖外墙和尖拱窗。"
+    },
+    "en": {
+      "history": "A single central pillar supports the church’s Gothic vault.",
+      "photoTip": "Photograph the brick wall and pointed windows from the square."
+    },
+    "pl": {
+      "history": "Gotyckie sklepienie wspiera pojedynczy środkowy filar.",
+      "photoTip": "Z placu sfotografuj ceglaną ścianę i ostrołukowe okna."
+    },
+    "ru": {
+      "history": "Готический свод опирается на одну центральную колонну.",
+      "photoTip": "С площади снимите кирпичную стену и стрельчатые окна."
+    },
+    "de": {
+      "history": "Eine einzelne Mittelsäule trägt das gotische Gewölbe.",
+      "photoTip": "Fotografiere Backsteinwand und Spitzbogenfenster vom Platz."
+    }
+  },
+  "collegium-maius": {
+    "zh": {
+      "history": "大学的历史建筑保存了中庭、学术仪器和旧教学空间。",
+      "photoTip": "用一侧拱廊框住庭院对面的楼梯。"
+    },
+    "en": {
+      "history": "The university building preserves an old courtyard, academic instruments and teaching rooms.",
+      "photoTip": "Use a near arch to frame the stairs across the courtyard."
+    },
+    "pl": {
+      "history": "Gmach uniwersytetu zachował dziedziniec, dawne sale i instrumenty naukowe.",
+      "photoTip": "Obejmij schody po drugiej stronie dziedzińca łukiem krużganka."
+    },
+    "ru": {
+      "history": "Исторический корпус сохраняет двор, учебные помещения и научные инструменты.",
+      "photoTip": "Снимите лестницу через арку на противоположной стороне двора."
+    },
+    "de": {
+      "history": "Der Universitätsbau bewahrt Hof, Lehrräume und wissenschaftliche Instrumente.",
+      "photoTip": "Nutze einen nahen Arkadenbogen als Rahmen für die Treppe gegenüber."
+    }
+  },
+  "st-anne-church": {
+    "zh": {
+      "history": "巴洛克式室内把灰泥雕塑和壁画连成连贯的装饰。",
+      "photoTip": "站在街对面，从街面向上取双塔。"
+    },
+    "en": {
+      "history": "Baroque sculpture in stucco and painted surfaces form a continuous interior composition.",
+      "photoTip": "From across the street, tilt up to fit both towers."
+    },
+    "pl": {
+      "history": "Barokowe sztukaterie i malowidła tworzą spójną dekorację wnętrza.",
+      "photoTip": "Z drugiej strony ulicy skieruj aparat ku obu wieżom."
+    },
+    "ru": {
+      "history": "Лепнина и росписи образуют единую барочную композицию.",
+      "photoTip": "С противоположной стороны улицы снимите обе башни снизу вверх."
+    },
+    "de": {
+      "history": "Barocker Stuck und Malerei bilden einen zusammenhängenden Innenraum.",
+      "photoTip": "Richte die Kamera von der anderen Straßenseite auf beide Türme."
+    }
+  },
+  "collegium-novum": {
+    "zh": {
+      "history": "十九世纪的新哥特式校舍以尖拱和阶梯形山墙呼应老城砖建筑。",
+      "photoTip": "从绿带留出距离，拍完整的正面。"
+    },
+    "en": {
+      "history": "The nineteenth-century Gothic Revival building echoes older Kraków brickwork in its pointed arches and stepped gables.",
+      "photoTip": "Step back toward the green belt for the whole front."
+    },
+    "pl": {
+      "history": "Dziewiętnastowieczny neogotyk przywołuje dawne budowle ostrołukami i schodkowymi szczytami.",
+      "photoTip": "Cofnij się w stronę Plant, by zmieścić całą fasadę."
+    },
+    "ru": {
+      "history": "Неоготический корпус XIX века напоминает старые здания стрельчатыми арками и ступенчатыми фронтонами.",
+      "photoTip": "Отойдите к Плантам, чтобы снять весь фасад."
+    },
+    "de": {
+      "history": "Spitzbögen und Treppengiebel des neugotischen Baus greifen ältere Krakauer Formen auf.",
+      "photoTip": "Geh zum Grünring zurück, um die volle Front aufzunehmen."
+    }
+  },
+  "franciscan-basilica": {
+    "zh": {
+      "history": "中世纪教堂与青年波兰时期的彩色玻璃在同一座建筑中相遇。",
+      "photoTip": "外景从街对侧拍，室内留意摄影标识。"
+    },
+    "en": {
+      "history": "The medieval church meets the Young Poland era in its stained-glass designs.",
+      "photoTip": "Take exterior photos across the street and follow photography signs inside."
+    },
+    "pl": {
+      "history": "Średniowieczna świątynia spotyka się tu ze sztuką Młodej Polski.",
+      "photoTip": "Elewację sfotografuj z drugiej strony ulicy, a we wnętrzu przestrzegaj oznaczeń."
+    },
+    "ru": {
+      "history": "Средневековый храм соединяется с искусством Молодой Польши в витражах.",
+      "photoTip": "Снимите фасад с другой стороны улицы и соблюдайте правила внутри."
+    },
+    "de": {
+      "history": "Der mittelalterliche Kirchenraum trifft in den Fenstern auf die Kunst des Jungen Polen.",
+      "photoTip": "Fotografiere außen von gegenüber und beachte drinnen die Fotozeichen."
+    }
+  },
+  "dominican-basilica": {
+    "zh": {
+      "history": "这座多明我会教堂保留了砖砌哥特式建筑的空间尺度。",
+      "photoTip": "在街侧拍入口尖拱与砖墙交接处。"
+    },
+    "en": {
+      "history": "The Dominican church retains the proportions of a Gothic brick building.",
+      "photoTip": "Frame the pointed entrance arch and brickwork from the street."
+    },
+    "pl": {
+      "history": "Kościół dominikanów zachował proporcje gotyckiej budowli z cegły.",
+      "photoTip": "Z ulicy sfotografuj ostrołuk wejścia i przyległy mur."
+    },
+    "ru": {
+      "history": "Доминиканский храм сохранил пропорции кирпичной готики.",
+      "photoTip": "С улицы снимите стрельчатый вход и прилегающую кладку."
+    },
+    "de": {
+      "history": "Die Dominikanerkirche bewahrt die Proportionen eines gotischen Backsteinbaus.",
+      "photoTip": "Fotografiere Spitzbogen und Ziegelmauer von der Straße."
+    }
+  },
+  "bishops-palace": {
+    "zh": {
+      "history": "宫殿仍是教会办公地点，沿街窗口与教宗到访克拉科夫的历史有关。",
+      "photoTip": "在人行道加宽处拍窗口和正门，给电车和行人留出通道。"
+    },
+    "en": {
+      "history": "The palace remains an ecclesiastical workplace. Its street-facing window is associated with the pope’s Kraków visits.",
+      "photoTip": "Use a wider stretch of pavement to frame the window and gate without obstructing traffic."
+    },
+    "pl": {
+      "history": "Pałac nadal służy administracji kościelnej, a okno przypomina o krakowskich wizytach papieża.",
+      "photoTip": "Z szerszego odcinka chodnika ujmij okno i bramę, nie blokując przejścia."
+    },
+    "ru": {
+      "history": "Во дворце по-прежнему работает церковная администрация. Окно связано с визитами папы в Краков.",
+      "photoTip": "Снимите окно и ворота с широкого участка тротуара, не мешая движению."
+    },
+    "de": {
+      "history": "Der Palast dient weiterhin der Kirchenverwaltung. Das Fenster erinnert an die Krakau-Besuche des Papstes.",
+      "photoTip": "Nutze einen breiten Gehwegabschnitt für Fenster und Tor und halte den Weg frei."
+    }
+  },
+  "st-peter-paul": {
+    "zh": {
+      "history": "早期巴洛克立面和街边的使徒像构成两层取景面。",
+      "photoTip": "从街对面拍雕像与立面，让入口对齐中轴。"
+    },
+    "en": {
+      "history": "The early Baroque façade and the statues facing the street offer two layers in the same view.",
+      "photoTip": "From opposite, line up the entrance behind the statues."
+    },
+    "pl": {
+      "history": "Wczesnobarokowa fasada i figury od ulicy tworzą dwa plany widoku.",
+      "photoTip": "Z drugiej strony ulicy ustaw wejście za figurami na osi zdjęcia."
+    },
+    "ru": {
+      "history": "Раннебарочный фасад и статуи у улицы образуют два плана.",
+      "photoTip": "С противоположной стороны совместите вход и статуи по оси кадра."
+    },
+    "de": {
+      "history": "Frühbarocke Fassade und Straßenfiguren geben dem Blick zwei Ebenen.",
+      "photoTip": "Richte von gegenüber den Eingang hinter den Figuren mittig aus."
+    }
+  },
+  "st-andrew-church": {
+    "zh": {
+      "history": "这座罗马式教堂的厚石墙和窄窗保留了中世纪防御建筑的外观。",
+      "photoTip": "在格罗兹卡街对面斜拍两塔和高处小窗。"
+    },
+    "en": {
+      "history": "Thick walls and narrow windows preserve the appearance of a fortified Romanesque church.",
+      "photoTip": "Capture the towers and high windows diagonally from across Grodzka."
+    },
+    "pl": {
+      "history": "Grube mury i wąskie okna zachowały wygląd obronnej świątyni romańskiej.",
+      "photoTip": "Z drugiej strony Grodzkiej ujmij ukośnie wieże i wysokie okna."
+    },
+    "ru": {
+      "history": "Толстые стены и узкие окна сохраняют облик укреплённого романского храма.",
+      "photoTip": "Снимите башни и высокие окна наискось через Гродскую."
+    },
+    "de": {
+      "history": "Dicke Mauern und schmale Fenster bewahren das Aussehen einer romanischen Wehrkirche.",
+      "photoTip": "Fotografiere Türme und hohe Fenster schräg von der anderen Grodzka-Seite."
+    }
+  },
+  "szczepanski-square": {
+    "zh": {
+      "history": "广场由昔日教堂所在地演变而来，周边建筑把它连到城市文化生活。",
+      "photoTip": "从靠绿带一端拍广场全景与两侧建筑。"
+    },
+    "en": {
+      "history": "The square developed on the site of a former church and is framed by the city’s cultural buildings.",
+      "photoTip": "Take a wide shot from the Planty end."
+    },
+    "pl": {
+      "history": "Plac powstał na miejscu dawnego kościoła, a jego pierzeje tworzą budynki związane z kulturą.",
+      "photoTip": "Zrób szerokie zdjęcie od strony Plant."
+    },
+    "ru": {
+      "history": "Площадь возникла на месте бывшего храма, а её облик определяют учреждения культуры.",
+      "photoTip": "Снимите широкий план со стороны Плант."
+    },
+    "de": {
+      "history": "Der Platz entstand an der Stelle einer früheren Kirche. Kulturbauten fassen ihn ein.",
+      "photoTip": "Nimm vom Planty-Ende eine breite Ansicht auf."
+    }
+  },
+  "palace-of-art": {
+    "zh": {
+      "history": "建筑为美术之友协会而建，装饰带是立面的一部分，展览随档期更换。",
+      "photoTip": "从广场退后拍完整立面，再靠近拍浮雕。"
+    },
+    "en": {
+      "history": "Built for the Fine Arts Society, the palace combines an ornamental façade with changing exhibitions.",
+      "photoTip": "Step back for the full front, then move in for the frieze."
+    },
+    "pl": {
+      "history": "Pałac zbudowano dla Towarzystwa Przyjaciół Sztuk Pięknych. Ozdobną fasadę uzupełniają zmienne wystawy.",
+      "photoTip": "Cofnij się na plac po całą fasadę, potem podejdź po detal fryzu."
+    },
+    "ru": {
+      "history": "Дворец построили для Общества друзей изящных искусств. За декоративным фасадом проходят сменные выставки.",
+      "photoTip": "Снимите фасад издали, затем подойдите ближе к фризу."
+    },
+    "de": {
+      "history": "Das Haus entstand für den Kunstverein. Hinter der Schmuckfassade wechseln die Ausstellungen.",
+      "photoTip": "Geh für die ganze Front zurück und dann für den Fries näher heran."
+    }
+  },
+  "national-museum": {
+    "zh": {
+      "history": "主馆的石质体量与老城分馆不同，适合围绕一场展览单独留出时间。",
+      "photoTip": "从博物馆前广场拍水平立面和上方窗带。"
+    },
+    "en": {
+      "history": "The monumental main building differs from the Old Town branches and rewards a visit focused on one exhibition.",
+      "photoTip": "Frame the horizontal frontage and its window bands from the forecourt."
+    },
+    "pl": {
+      "history": "Monumentalny gmach różni się od oddziałów na Starym Mieście. Warto zaplanować osobny czas na wybraną wystawę.",
+      "photoTip": "Z przedpola ujmij poziomą fasadę i pasma okien."
+    },
+    "ru": {
+      "history": "Монументальное здание отличается от филиалов в Старом городе. Выделите время на одну выставку.",
+      "photoTip": "С площадки перед входом снимите горизонтальный фасад с рядами окон."
+    },
+    "de": {
+      "history": "Der monumentale Hauptbau unterscheidet sich von den Altstadtfilialen. Plane Zeit für eine Ausstellung ein.",
+      "photoTip": "Fotografiere die waagerechte Front und Fensterbänder vom Vorplatz."
+    }
+  },
+  "jordana-park": {
+    "zh": {
+      "history": "公园源于亨里克·约尔丹推动的户外运动与儿童教育活动。",
+      "photoTip": "用树荫下的小径引导视线，把活动中的游客留在画面外。"
+    },
+    "en": {
+      "history": "The park grew from Henryk Jordan’s work in outdoor exercise and children’s education.",
+      "photoTip": "Use a shaded path as a leading line and keep visitors at play out of the frame."
+    },
+    "pl": {
+      "history": "Park wyrósł z działalności Henryka Jordana na rzecz ćwiczeń i edukacji dzieci.",
+      "photoTip": "Wykorzystaj linię zacienionej alejki i pozostaw bawiących się poza kadrem."
+    },
+    "ru": {
+      "history": "Парк вырос из работы Генрика Йордана по физическому воспитанию детей.",
+      "photoTip": "Используйте тенистую аллею для перспективы и оставьте играющих людей за кадром."
+    },
+    "de": {
+      "history": "Der Park entstand aus Henryk Jordans Einsatz für Bewegung und Kinderbildung.",
+      "photoTip": "Nutze einen schattigen Weg als Blickführung und lass spielende Gäste außerhalb des Bildes."
+    }
+  },
+  "blonia": {
+    "zh": {
+      "history": "开敞的草地和周围城市街区形成鲜明对照，适合安排不赶时间的散步。",
+      "photoTip": "从东侧边缘朝西取景，让草地在画面下半部展开。"
+    },
+    "en": {
+      "history": "The broad meadow opens a long view in the middle of the city and suits an unhurried walk.",
+      "photoTip": "Shoot west from the eastern edge with the meadow filling the lower half."
+    },
+    "pl": {
+      "history": "Rozległa łąka otwiera długi widok pośród miasta i zachęca do spokojnego spaceru.",
+      "photoTip": "Fotografuj ze wschodniego skraju na zachód, z łąką w dolnej połowie kadru."
+    },
+    "ru": {
+      "history": "Широкий луг открывает дальнюю перспективу посреди города и подходит для неспешной прогулки.",
+      "photoTip": "С восточного края снимайте на запад, оставив луг в нижней половине кадра."
+    },
+    "de": {
+      "history": "Die weite Wiese öffnet mitten in der Stadt den Blick und eignet sich für einen ruhigen Spaziergang.",
+      "photoTip": "Fotografiere vom Ostrand nach Westen, mit der Wiese in der unteren Bildhälfte."
+    }
+  },
+  "botanical-garden": {
+    "zh": {
+      "history": "这座大学植物园兼顾科研与公众参观，植物标签有助于理解不同园区。",
+      "photoTip": "从标识步道拍温室与外围植物，脚架使用先看园规。"
+    },
+    "en": {
+      "history": "The university garden serves both research and visitors. Plant labels explain how the collections are organised.",
+      "photoTip": "Frame a glasshouse and its planting from a marked path, checking the garden rules before using a tripod."
+    },
+    "pl": {
+      "history": "Ogród służy badaniom i zwiedzaniu. Etykiety wyjaśniają układ kolekcji.",
+      "photoTip": "Z oznaczonej alejki sfotografuj szklarnię i rośliny, a przed użyciem statywu sprawdź regulamin."
+    },
+    "ru": {
+      "history": "Сад служит науке и открыт для посетителей. Таблички объясняют состав коллекций.",
+      "photoTip": "Снимите оранжерею с дорожки и проверьте правила перед использованием штатива."
+    },
+    "de": {
+      "history": "Der Garten dient Forschung und Publikum. Pflanzenschilder erklären den Aufbau der Sammlungen.",
+      "photoTip": "Fotografiere Gewächshaus und Beete vom markierten Weg und prüfe vor dem Stativgebrauch die Gartenordnung."
+    }
+  },
+  "rakowicki-cemetery": {
+    "zh": {
+      "history": "墓园的纪念碑和墓碑雕刻跨越多个时期，适合沿主径慢慢看。",
+      "photoTip": "从主道取景拍树列与石碑，避开前来祭扫的人。"
+    },
+    "en": {
+      "history": "Monuments and grave carvings span several periods, rewarding a slow walk along the main paths.",
+      "photoTip": "Frame the avenue’s trees and stonework without photographing mourners."
+    },
+    "pl": {
+      "history": "Nagrobki i rzeźby pochodzą z różnych okresów. Oglądaj je spokojnie z głównych alei.",
+      "photoTip": "Ujmij drzewa i kamienne detale, zostawiając odwiedzających groby poza kadrem."
+    },
+    "ru": {
+      "history": "Памятники и резьба относятся к разным эпохам. Осматривайте их с основных дорожек.",
+      "photoTip": "Снимите деревья и камень, не фотографируя посетителей могил."
+    },
+    "de": {
+      "history": "Denkmäler und Grabskulpturen stammen aus mehreren Epochen und lassen sich von den Hauptwegen betrachten.",
+      "photoTip": "Fotografiere Bäume und Steinmetzarbeiten und lass Trauernde außerhalb des Bildes."
+    }
   }
 }

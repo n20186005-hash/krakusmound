@@ -6,11 +6,11 @@ export type Place = (typeof places)[number];
 export const baseUrl = 'https://krakusmound.com';
 
 export const labels = {
-  zh: ['周边景点', '从克拉库斯丘走进波德古热、扎布沃切与卡齐米日。', '景点地址', '交通与地图', '游客评分与评价', '查看营业时间及票价', '管理主体', '实景照片', '游览路线', '查看公交和电车路线', '更多周边景点'],
-  en: ['Nearby attractions', 'Explore Podgórze, Zabłocie and Kazimierz from Krakus Mound.', 'Address', 'Directions and map', 'Visitor ratings and reviews', 'Check hours and admission', 'Operator', 'Photo of the site', 'Visit route', 'Find a bus or tram route', 'More nearby attractions'],
-  pl: ['Atrakcje w okolicy', 'Odkryj Podgórze, Zabłocie i Kazimierz, zaczynając od kopca Krakusa.', 'Adres', 'Dojazd i mapa', 'Oceny i opinie odwiedzających', 'Sprawdź godziny i ceny biletów', 'Zarządca', 'Zdjęcie miejsca', 'Trasa zwiedzania', 'Znajdź autobus lub tramwaj', 'Więcej atrakcji w okolicy'],
-  ru: ['Достопримечательности рядом', 'От кургана Крака отправляйтесь в Подгуже, Заблоче и Казимеж.', 'Адрес', 'Проезд и карта', 'Оценки и отзывы посетителей', 'Часы работы и билеты', 'Управляющая организация', 'Фотография места', 'Маршрут осмотра', 'Найти автобус или трамвай', 'Другие места поблизости'],
-  de: ['Sehenswürdigkeiten in der Nähe', 'Entdecke vom Krakus-Hügel aus Podgórze, Zabłocie und Kazimierz.', 'Adresse', 'Anfahrt und Karte', 'Bewertungen und Erfahrungen', 'Öffnungszeiten und Eintritt prüfen', 'Betreiber', 'Foto des Ortes', 'Besuchsroute', 'Bus- oder Straßenbahnverbindung suchen', 'Weitere Ziele in der Nähe'],
+  zh: ['周边景点', '从克拉库斯丘走进波德古热、扎布沃切、卡齐米日与克拉科夫老城。', '景点地址', '交通与地图', '游客评分与评价', '查看营业时间及票价', '管理主体', '实景照片', '游览路线', '查看公交和电车路线', '更多周边景点'],
+  en: ['Nearby attractions', 'Explore Podgórze, Zabłocie, Kazimierz and the Old Town from Krakus Mound.', 'Address', 'Directions and map', 'Visitor ratings and reviews', 'Check hours and admission', 'Operator', 'Photo of the site', 'Visit route', 'Find a bus or tram route', 'More nearby attractions'],
+  pl: ['Atrakcje w okolicy', 'Odkryj Podgórze, Zabłocie, Kazimierz i Stare Miasto, zaczynając od kopca Krakusa.', 'Adres', 'Dojazd i mapa', 'Oceny i opinie odwiedzających', 'Sprawdź godziny i ceny biletów', 'Zarządca', 'Zdjęcie miejsca', 'Trasa zwiedzania', 'Znajdź autobus lub tramwaj', 'Więcej atrakcji w okolicy'],
+  ru: ['Достопримечательности рядом', 'От кургана Крака отправляйтесь в Подгуже, Заблоче, Казимеж и Старый город.', 'Адрес', 'Проезд и карта', 'Оценки и отзывы посетителей', 'Часы работы и билеты', 'Управляющая организация', 'Фотография места', 'Маршрут осмотра', 'Найти автобус или трамвай', 'Другие места поблизости'],
+  de: ['Sehenswürdigkeiten in der Nähe', 'Entdecke vom Krakus-Hügel aus Podgórze, Zabłocie, Kazimierz und die Altstadt.', 'Adresse', 'Anfahrt und Karte', 'Bewertungen und Erfahrungen', 'Öffnungszeiten und Eintritt prüfen', 'Betreiber', 'Foto des Ortes', 'Besuchsroute', 'Bus- oder Straßenbahnverbindung suchen', 'Weitere Ziele in der Nähe'],
 } satisfies Record<Locale, string[]>;
 
 export function alternates(path: string, locale: Locale) {

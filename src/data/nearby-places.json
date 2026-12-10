@@ -886,5 +886,749 @@
     "official": "https://wawel.krakow.pl/en/route/looking-for-the-dragon",
     "next": "manggha",
     "stop": "Wawel"
+  },
+  {
+    "slug": "planty",
+    "names": {
+      "zh": "普兰蒂环城公园",
+      "en": "Planty Park",
+      "pl": "Planty",
+      "ru": "Парк Планты",
+      "de": "Planty-Park"
+    },
+    "image": "/nearby/planty.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Planty_Park%2C_autumn%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "ul. Podzamcze",
+    "copy": {
+      "zh": "从瓦维尔山脚进入树荫步道，沿老城西缘走到大学区。",
+      "en": "Start under the trees at the foot of Wawel and follow the old city’s western edge to the university quarter.",
+      "pl": "Zacznij pod drzewami u stóp Wawelu i idź zachodnią krawędzią Starego Miasta do kwartału uniwersyteckiego.",
+      "ru": "Начните под деревьями у подножия Вавеля и идите вдоль западной границы Старого города к университету.",
+      "de": "Beginne unter den Bäumen am Wawel und folge dem westlichen Altstadtrand zum Universitätsviertel."
+    },
+    "operator": "Zarząd Zieleni Miejskiej w Krakowie",
+    "official": "https://bip.zzm.krakow.pl/pl/zielen/parki",
+    "next": "collegium-maius",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "main-market",
+    "names": {
+      "zh": "克拉科夫中央集市广场",
+      "en": "Main Market Square",
+      "pl": "Rynek Główny",
+      "ru": "Главная рыночная площадь",
+      "de": "Hauptmarkt"
+    },
+    "image": "/nearby/main-market.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+    "address": "Rynek Główny",
+    "copy": {
+      "zh": "从西侧进入广场，先辨认布料会馆、市政厅塔和圣玛利亚圣殿。",
+      "en": "Enter from the west and pick out the Cloth Hall, Town Hall Tower and St Mary’s Basilica.",
+      "pl": "Wejdź od zachodu i odszukaj Sukiennice, wieżę ratuszową i bazylikę Mariacką.",
+      "ru": "Войдите с запада и найдите Суконные ряды, Ратушную башню и Мариацкий костёл.",
+      "de": "Betritt den Platz von Westen und suche Tuchhallen, Rathausturm und Marienkirche."
+    },
+    "operator": null,
+    "official": null,
+    "next": "cloth-hall",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "st-marys-basilica",
+    "names": {
+      "zh": "圣玛利亚圣殿",
+      "en": "St Mary’s Basilica",
+      "pl": "Bazylika Mariacka",
+      "ru": "Мариацкий костёл",
+      "de": "Marienkirche"
+    },
+    "image": "/nearby/st-marys-basilica.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven%2C_5_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Mariacki 5",
+    "copy": {
+      "zh": "先在主广场听塔楼号角，再绕到玛利亚广场一侧找参观入口。",
+      "en": "Listen for the tower’s trumpet call from the Main Square, then find visitor access on the Mariacki side.",
+      "pl": "Posłuchaj hejnału na Rynku, a do wejścia dla zwiedzających podejdź od placu Mariackiego.",
+      "ru": "Послушайте трубача на Рыночной площади, затем подойдите к входу для посетителей со стороны Мариацкой площади.",
+      "de": "Hör auf dem Hauptmarkt dem Trompetensignal zu und geh dann zum Besuchereingang am Marienplatz."
+    },
+    "operator": "Parafia Wniebowzięcia Najświętszej Maryi Panny",
+    "official": "https://mariacki.com/en/",
+    "next": "maly-rynek",
+    "stop": "Poczta Główna"
+  },
+  {
+    "slug": "cloth-hall",
+    "names": {
+      "zh": "布料会馆",
+      "en": "Cloth Hall",
+      "pl": "Sukiennice",
+      "ru": "Суконные ряды",
+      "de": "Tuchhallen"
+    },
+    "image": "/nearby/cloth-hall.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Cloth_Hall_%28Sukiennice%29_interior%2C_3_Main_Market_Square%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "Rynek Główny 1–3",
+    "copy": {
+      "zh": "从一端穿过拱廊，逛完底层摊位再决定是否上楼看画。",
+      "en": "Walk the arcade from one end and browse the stalls before deciding whether to visit the gallery upstairs.",
+      "pl": "Przejdź arkadami od jednego końca i obejrzyj stoiska przed decyzją o wizycie w galerii na piętrze.",
+      "ru": "Пройдите аркаду от одного конца и загляните к торговым рядам, прежде чем решить, идти ли в галерею наверху.",
+      "de": "Geh von einem Ende durch die Arkaden und sieh dich an den Ständen um, bevor du über einen Galeriebesuch entscheidest."
+    },
+    "operator": null,
+    "official": "https://mnk.pl/en/practical-information/opening-hours/",
+    "next": "town-hall-tower",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "town-hall-tower",
+    "names": {
+      "zh": "市政厅塔",
+      "en": "Town Hall Tower",
+      "pl": "Wieża Ratuszowa",
+      "ru": "Ратушная башня",
+      "de": "Rathausturm"
+    },
+    "image": "/nearby/town-hall-tower.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:20200516_Wie%C5%BCa_Ratuszowa_i_Sukiennice_w_Krakowie_0943_9990.jpg",
+    "address": "Rynek Główny 1",
+    "copy": {
+      "zh": "从布料会馆西侧找独立砖塔，打算登塔时先看博物馆的当日安排。",
+      "en": "Find the freestanding brick tower west of the Cloth Hall and check the museum timetable before planning the climb.",
+      "pl": "Znajdź wolno stojącą ceglaną wieżę na zachód od Sukiennic i sprawdź rozkład muzeum przed wejściem.",
+      "ru": "Найдите отдельно стоящую кирпичную башню западнее Суконных рядов и сверяйтесь с расписанием музея перед подъёмом.",
+      "de": "Suche den freistehenden Backsteinturm westlich der Tuchhallen und prüfe vor dem Aufstieg den Museumsplan."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/branches/town-hall-tower",
+    "next": "rynek-underground",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "rynek-underground",
+    "names": {
+      "zh": "中央广场地下博物馆",
+      "en": "Rynek Underground Museum",
+      "pl": "Rynek Podziemny",
+      "ru": "Подземелья Рынка",
+      "de": "Museum Rynek Underground"
+    },
+    "image": "/nearby/rynek-underground.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Kramy_Bogate_w_podziemiach_Rynku_w_Krakowie.JPG",
+    "address": "Rynek Główny 1",
+    "copy": {
+      "zh": "进馆前预约时段，从布料会馆一侧的博物馆入口下到广场下方。",
+      "en": "Reserve a time before descending from the museum entrance beside the Cloth Hall.",
+      "pl": "Zarezerwuj godzinę i zejdź pod Rynek wejściem muzeum przy Sukiennicach.",
+      "ru": "Выберите время заранее и спуститесь под площадь через вход музея у Суконных рядов.",
+      "de": "Buche eine Uhrzeit und steig am Museumseingang bei den Tuchhallen unter den Markt hinab."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/branches/rynek-underground",
+    "next": "st-adalbert",
+    "stop": "Poczta Główna"
+  },
+  {
+    "slug": "st-adalbert",
+    "names": {
+      "zh": "圣阿达尔伯特教堂",
+      "en": "St Adalbert’s Church",
+      "pl": "Kościół św. Wojciecha",
+      "ru": "Костёл Святого Войцеха",
+      "de": "Adalbertkirche"
+    },
+    "image": "/nearby/st-adalbert.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_St._Adalbert_%28Wojciech%29%2C_2_Main_Market_square%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "Rynek Główny 2",
+    "copy": {
+      "zh": "在通往格罗兹卡街的广场一角找带圆顶的小教堂。",
+      "en": "Find the small domed church at the corner of the square leading into Grodzka Street.",
+      "pl": "Odszukaj niewielki kościół z kopułą u wylotu Grodzkiej.",
+      "ru": "Найдите маленький храм с куполом на углу площади у улицы Гродской.",
+      "de": "Suche die kleine Kuppelkirche am Übergang vom Hauptmarkt zur Grodzka-Straße."
+    },
+    "operator": null,
+    "official": null,
+    "next": "dominican-basilica",
+    "stop": "Poczta Główna"
+  },
+  {
+    "slug": "maly-rynek",
+    "names": {
+      "zh": "小集市广场",
+      "en": "Small Market Square",
+      "pl": "Mały Rynek",
+      "ru": "Малая рыночная площадь",
+      "de": "Kleiner Markt"
+    },
+    "image": "/nearby/maly-rynek.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Little_Market_square_%28S%29%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "Mały Rynek",
+    "copy": {
+      "zh": "从圣玛利亚圣殿后方进小广场，沿两侧看连续的老城屋面。",
+      "en": "Enter behind St Mary’s Basilica and look along the old rooflines on either side.",
+      "pl": "Wejdź od tyłu bazyliki Mariackiej i popatrz na dachy kamienic po obu stronach.",
+      "ru": "Войдите со стороны за Мариацким костёлом и оглядите линии крыш по обе стороны площади.",
+      "de": "Komm hinter der Marienkirche auf den Kleinen Markt und schau die Dachlinien beider Seiten entlang."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-barbara",
+    "stop": "Poczta Główna"
+  },
+  {
+    "slug": "st-barbara",
+    "names": {
+      "zh": "圣芭芭拉教堂",
+      "en": "St Barbara’s Church",
+      "pl": "Kościół św. Barbary",
+      "ru": "Костёл Святой Варвары",
+      "de": "Barbarakirche"
+    },
+    "image": "/nearby/st-barbara.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_St._Barbara%2C_9_Little_Market_square_%28Ma%C5%82y_Rynek%29%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Mariacki 9",
+    "copy": {
+      "zh": "从小集市绕到玛利亚广场看红砖小教堂。",
+      "en": "Round the Small Market to Mariacki Square to see the little brick church.",
+      "pl": "Obejdź Mały Rynek, by zobaczyć ceglaną świątynię od placu Mariackiego.",
+      "ru": "Обойдите Малую площадь к кирпичному храму на Мариацкой площади.",
+      "de": "Geh um den Kleinen Markt zur Backsteinkirche am Marienplatz."
+    },
+    "operator": "Jezuici",
+    "official": "https://swbarbara.jezuici.pl/",
+    "next": "st-marys-basilica",
+    "stop": "Poczta Główna"
+  },
+  {
+    "slug": "barbican",
+    "names": {
+      "zh": "克拉科夫瓮城",
+      "en": "Kraków Barbican",
+      "pl": "Barbakan",
+      "ru": "Краковский барбакан",
+      "de": "Krakauer Barbakane"
+    },
+    "image": "/nearby/barbican.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Barbican%2C_Planty_Park%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "ul. Basztowa 1",
+    "copy": {
+      "zh": "从巴什托瓦街进入普兰蒂步道，沿圆形城防建筑的外侧步行。",
+      "en": "Enter Planty from Basztowa and follow the outside of the circular fortification.",
+      "pl": "Wejdź na Planty od Basztowej i obejdź okrągłą fortyfikację od zewnątrz.",
+      "ru": "Войдите в Планты с Баштовой и обойдите круглое укрепление снаружи.",
+      "de": "Betritt die Planty von der Basztowa und geh außen um den runden Wehrbau."
+    },
+    "operator": "Muzeum Krakowa",
+    "official": "https://muzeumkrakowa.pl/en/branches/barbican",
+    "next": "florian-gate",
+    "stop": "Stary Kleparz"
+  },
+  {
+    "slug": "florian-gate",
+    "names": {
+      "zh": "弗洛里安门",
+      "en": "St Florian’s Gate",
+      "pl": "Brama Floriańska",
+      "ru": "Флорианские ворота",
+      "de": "Florianstor"
+    },
+    "image": "/nearby/florian-gate.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:St._Florian%27s_Gate%2C_Pijarska_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "ul. Floriańska / ul. Pijarska",
+    "copy": {
+      "zh": "从瓮城横过绿带走到城门洞，望向弗洛里安街。",
+      "en": "Cross the green belt from the Barbican to the gateway and look along Floriańska.",
+      "pl": "Przejdź od Barbakanu przez Planty do bramy i spójrz wzdłuż Floriańskiej.",
+      "ru": "Пройдите от барбакана через Планты к воротам и взгляните вдоль Флорианской улицы.",
+      "de": "Geh von der Barbakane durch die Planty zum Tor und blick in die Floriańska."
+    },
+    "operator": null,
+    "official": "https://muzeumkrakowa.pl/en/branches/city-defence-walls",
+    "next": "czartoryski-museum",
+    "stop": "Stary Kleparz"
+  },
+  {
+    "slug": "grunwald-monument",
+    "names": {
+      "zh": "格伦瓦尔德纪念碑",
+      "en": "Grunwald Monument",
+      "pl": "Pomnik Grunwaldzki",
+      "ru": "Грюнвальдский памятник",
+      "de": "Grunwald-Denkmal"
+    },
+    "image": "/nearby/grunwald-monument.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Grunwald_Monument%2C_Matejko_Square%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Jana Matejki",
+    "copy": {
+      "zh": "从马泰伊科广场南端走近纪念碑，绕一圈看基座雕塑。",
+      "en": "Approach from the south end of Matejko Square and circle the pedestal figures.",
+      "pl": "Podejdź od południa placu Matejki i obejdź figury cokołu.",
+      "ru": "Подойдите с юга площади Матейко и обойдите фигуры у постамента.",
+      "de": "Komm vom Südende des Matejko-Platzes und geh um die Sockelfiguren."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-florian-church",
+    "stop": "Stary Kleparz"
+  },
+  {
+    "slug": "st-florian-church",
+    "names": {
+      "zh": "圣弗洛里安圣殿",
+      "en": "St Florian’s Basilica",
+      "pl": "Bazylika św. Floriana",
+      "ru": "Базилика Святого Флориана",
+      "de": "Florianusbasilika"
+    },
+    "image": "/nearby/st-florian-church.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_St._Florian%2C_2_Kurniki_street%2C_Krakow%2C_Poland.jpg",
+    "address": "ul. Warszawska 1",
+    "copy": {
+      "zh": "沿马泰伊科广场向北，抵达克莱帕日的圣弗洛里安圣殿。",
+      "en": "Walk north up Matejko Square to the basilica in Kleparz.",
+      "pl": "Idź na północ placem Matejki do bazyliki na Kleparzu.",
+      "ru": "Идите на север по площади Матейко к базилике в Клепаже.",
+      "de": "Geh über den Matejko-Platz nach Norden zur Basilika in Kleparz."
+    },
+    "operator": null,
+    "official": null,
+    "next": "grunwald-monument",
+    "stop": "Stary Kleparz"
+  },
+  {
+    "slug": "czartoryski-museum",
+    "names": {
+      "zh": "恰尔托雷斯基博物馆",
+      "en": "Princes Czartoryski Museum",
+      "pl": "Muzeum Książąt Czartoryskich",
+      "ru": "Музей князей Чарторыйских",
+      "de": "Fürsten-Czartoryski-Museum"
+    },
+    "image": "/nearby/czartoryski-museum.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "ul. Pijarska 15",
+    "copy": {
+      "zh": "从皮亚尔斯卡街入馆，给达·芬奇画作和其他收藏都留出时间。",
+      "en": "Enter from Pijarska and leave time for the collections around the Leonardo painting.",
+      "pl": "Wejdź od Pijarskiej i zarezerwuj czas na zbiory wokół obrazu Leonarda.",
+      "ru": "Войдите с Пиярской и оставьте время на другие залы помимо картины Леонардо.",
+      "de": "Geh von der Pijarska hinein und nimm dir neben Leonardos Gemälde Zeit für die übrigen Sammlungen."
+    },
+    "operator": "Muzeum Narodowe w Krakowie",
+    "official": "https://mnk.pl/en/practical-information/opening-hours/",
+    "next": "slowacki-theatre",
+    "stop": "Stary Kleparz"
+  },
+  {
+    "slug": "slowacki-theatre",
+    "names": {
+      "zh": "尤利乌什·斯沃瓦茨基剧院",
+      "en": "Juliusz Słowacki Theatre",
+      "pl": "Teatr im. Juliusza Słowackiego",
+      "ru": "Театр имени Юлиуша Словацкого",
+      "de": "Juliusz-Słowacki-Theater"
+    },
+    "image": "/nearby/slowacki-theatre.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Juliusz_S%C5%82owacki_Theatre%2C_view_in_winter%2C_1_%C5%9Awi%C4%99tego_Ducha_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Świętego Ducha 1",
+    "copy": {
+      "zh": "从圣灵广场正面看剧院，晚间观演从剧院节目表选场。",
+      "en": "See the theatre front from Holy Spirit Square and pick an evening performance from the programme.",
+      "pl": "Obejrzyj teatr od placu Świętego Ducha, a spektakl wybierz z repertuaru.",
+      "ru": "Осмотрите театр с площади Святого Духа и выберите вечерний спектакль по афише.",
+      "de": "Schau dir das Theater vom Heilig-Geist-Platz an und wähle einen Abendtermin aus dem Spielplan."
+    },
+    "operator": "Teatr im. Juliusza Słowackiego w Krakowie",
+    "official": "https://teatrwkrakowie.pl/",
+    "next": "holy-cross-church",
+    "stop": "Teatr Słowackiego"
+  },
+  {
+    "slug": "holy-cross-church",
+    "names": {
+      "zh": "圣十字教堂",
+      "en": "Holy Cross Church",
+      "pl": "Kościół Świętego Krzyża",
+      "ru": "Костёл Святого Креста",
+      "de": "Heilig-Kreuz-Kirche"
+    },
+    "image": "/nearby/holy-cross-church.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Cross%2C_2_%C5%9Bw._Ducha_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Świętego Ducha 2",
+    "copy": {
+      "zh": "从剧院旁几步走到红砖教堂，避开礼拜时间看室内。",
+      "en": "Walk a few steps from the theatre to the brick church and plan any interior visit outside services.",
+      "pl": "Podejdź kilka kroków od teatru do ceglanego kościoła, a wnętrze zwiedzaj poza nabożeństwami.",
+      "ru": "Пройдите от театра к кирпичному храму и осматривайте интерьер вне богослужений.",
+      "de": "Geh vom Theater zur Backsteinkirche und plane den Innenbesuch außerhalb der Gottesdienste."
+    },
+    "operator": null,
+    "official": null,
+    "next": "slowacki-theatre",
+    "stop": "Teatr Słowackiego"
+  },
+  {
+    "slug": "collegium-maius",
+    "names": {
+      "zh": "雅盖隆大学老学院",
+      "en": "Collegium Maius",
+      "pl": "Collegium Maius Uniwersytetu Jagiellońskiego",
+      "ru": "Коллегиум Майус",
+      "de": "Collegium Maius"
+    },
+    "image": "/nearby/collegium-maius.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Jagiellonian_University_Collegium_Maius%2C_courtyard%2C_15_Jagiello%C5%84ska_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "ul. Jagiellońska 15",
+    "copy": {
+      "zh": "从雅盖隆街进拱廊庭院，参观展室时留出单独时段。",
+      "en": "Enter the arcaded courtyard from Jagiellońska and set aside a separate slot for the museum rooms.",
+      "pl": "Wejdź od Jagiellońskiej na dziedziniec z krużgankami i zarezerwuj osobny czas na sale muzealne.",
+      "ru": "Войдите с Ягеллонской во двор с аркадами и выделите отдельное время на музейные залы.",
+      "de": "Betritt von der Jagiellońska den Arkadenhof und plane einen eigenen Termin für die Museumsräume."
+    },
+    "operator": "Muzeum Uniwersytetu Jagiellońskiego",
+    "official": "https://maius.uj.edu.pl/en/godziny-otwarcia",
+    "next": "st-anne-church",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "st-anne-church",
+    "names": {
+      "zh": "圣安妮教堂",
+      "en": "St Anne’s Church",
+      "pl": "Kolegiata św. Anny",
+      "ru": "Костёл Святой Анны",
+      "de": "St.-Anna-Kirche"
+    },
+    "image": "/nearby/st-anne-church.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_St._Anne%2C_13_%C5%9Bw._Anny_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "ul. św. Anny 13",
+    "copy": {
+      "zh": "从大学街区沿圣安妮街走到双塔教堂，进门后先看中殿上方。",
+      "en": "Follow St Anne Street from the university to the twin-towered church and look up in the nave.",
+      "pl": "Idź od uniwersytetu ulicą św. Anny do kościoła z dwiema wieżami i spójrz w górę nawy.",
+      "ru": "Идите от университета по улице Святой Анны к храму с двумя башнями и поднимите взгляд в нефе.",
+      "de": "Folge der St.-Anna-Straße von der Universität zur Doppelturmfassade und blick im Kirchenschiff nach oben."
+    },
+    "operator": null,
+    "official": null,
+    "next": "collegium-novum",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "collegium-novum",
+    "names": {
+      "zh": "雅盖隆大学新学院",
+      "en": "Collegium Novum",
+      "pl": "Collegium Novum Uniwersytetu Jagiellońskiego",
+      "ru": "Коллегиум Новум",
+      "de": "Collegium Novum"
+    },
+    "image": "/nearby/collegium-novum.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Jagiellonian_University_Collegium_Novum%2C_1882_designed_by_Feliks_Ksi%C4%99%C5%BCarski%2C_24_Go%C5%82%C4%99bia_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "ul. Gołębia 24",
+    "copy": {
+      "zh": "从普兰蒂走近大学主楼，在公共街道上看红砖立面。",
+      "en": "Approach the main university building from Planty and view its brick front from the public street.",
+      "pl": "Podejdź od Plant do głównego gmachu uczelni i obejrzyj ceglaną fasadę z ulicy.",
+      "ru": "Подойдите от Плант к главному корпусу и осмотрите кирпичный фасад с улицы.",
+      "de": "Geh von den Planty zum Hauptgebäude der Universität und betrachte die Ziegelfront von der Straße."
+    },
+    "operator": "Uniwersytet Jagielloński",
+    "official": "https://www.uj.edu.pl/",
+    "next": "franciscan-basilica",
+    "stop": "Uniwersytet Jagielloński"
+  },
+  {
+    "slug": "franciscan-basilica",
+    "names": {
+      "zh": "圣方济各圣殿",
+      "en": "Franciscan Basilica",
+      "pl": "Bazylika św. Franciszka z Asyżu",
+      "ru": "Францисканская базилика",
+      "de": "Franziskanerbasilika"
+    },
+    "image": "/nearby/franciscan-basilica.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:St._Francis_of_Assisi_Church%2C_2_Franciszka%C5%84ska_street%2C_bird%27s_eye_view_2025%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Wszystkich Świętych 5",
+    "copy": {
+      "zh": "从诸圣广场过来，在礼拜之外的时段看维斯皮安斯基彩窗。",
+      "en": "Come from All Saints Square and see Wyspiański’s stained glass outside services.",
+      "pl": "Przyjdź od placu Wszystkich Świętych i obejrzyj witraże Wyspiańskiego poza nabożeństwami.",
+      "ru": "Подойдите с площади Всех Святых и осмотрите витражи Выспяньского вне службы.",
+      "de": "Komm vom Allerheiligenplatz und sieh dir Wyspiańskis Glasfenster außerhalb der Gottesdienste an."
+    },
+    "operator": "Franciszkanie",
+    "official": "https://franciszkanska.pl/",
+    "next": "bishops-palace",
+    "stop": "Plac Wszystkich Świętych"
+  },
+  {
+    "slug": "dominican-basilica",
+    "names": {
+      "zh": "圣三一圣殿",
+      "en": "Dominican Basilica of the Holy Trinity",
+      "pl": "Bazylika Świętej Trójcy",
+      "ru": "Доминиканская базилика Святой Троицы",
+      "de": "Dominikanerbasilika zur Heiligen Dreifaltigkeit"
+    },
+    "image": "/nearby/dominican-basilica.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_Holy_Trinity%2C_12_Stolarska_street%2C_Old_Town%2CKrakow%2C_Poland.jpg",
+    "address": "ul. Stolarska 12",
+    "copy": {
+      "zh": "从斯托拉尔斯卡街接近教堂，先看入口，再沿中殿观察侧礼拜堂。",
+      "en": "Approach from Stolarska, look at the entrance and follow the nave past the side chapels.",
+      "pl": "Podejdź od Stolarskiej, obejrzyj wejście i zwróć uwagę na kaplice przy nawie.",
+      "ru": "Подойдите со Столярской, осмотрите вход и обратите внимание на боковые капеллы.",
+      "de": "Komm von der Stolarska, schau zum Eingang und folge dem Schiff an den Seitenkapellen vorbei."
+    },
+    "operator": "Dominikanie",
+    "official": "https://krakow.dominikanie.pl/",
+    "next": "st-peter-paul",
+    "stop": "Plac Wszystkich Świętych"
+  },
+  {
+    "slug": "bishops-palace",
+    "names": {
+      "zh": "克拉科夫主教宫",
+      "en": "Bishop’s Palace",
+      "pl": "Pałac Biskupi",
+      "ru": "Епископский дворец",
+      "de": "Bischofspalast"
+    },
+    "image": "/nearby/bishops-palace.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Krakow_BishopsPalace_D10.jpg",
+    "address": "ul. Franciszkańska 3",
+    "copy": {
+      "zh": "在方济各街的人行道上寻找约翰·保罗二世之窗。",
+      "en": "Look for John Paul II’s window from the pavement on Franciszkańska.",
+      "pl": "Znajdź okno Jana Pawła II z chodnika przy Franciszkańskiej.",
+      "ru": "Найдите окно Иоанна Павла II с тротуара на Францисканской.",
+      "de": "Suche das Fenster Johannes Pauls II. vom Gehweg an der Franciszkańska."
+    },
+    "operator": "Kuria Metropolitalna w Krakowie",
+    "official": "https://diecezja.pl/",
+    "next": "franciscan-basilica",
+    "stop": "Plac Wszystkich Świętych"
+  },
+  {
+    "slug": "st-peter-paul",
+    "names": {
+      "zh": "圣伯多禄与圣保禄教堂",
+      "en": "Saints Peter and Paul Church",
+      "pl": "Kościół Świętych Apostołów Piotra i Pawła",
+      "ru": "Костёл Святых Петра и Павла",
+      "de": "Peter-und-Paul-Kirche"
+    },
+    "image": "/nearby/st-peter-paul.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Apostles_Peter_and_Paul%2C_52a_Grodzka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "ul. Grodzka 52a",
+    "copy": {
+      "zh": "沿格罗兹卡街走到有使徒雕像的栏杆，正对教堂看立面分层。",
+      "en": "Follow Grodzka to the railings lined with apostles and look at the tiers of the church front.",
+      "pl": "Idź Grodzką do ogrodzenia z figurami apostołów i obejrzyj poziomy fasady.",
+      "ru": "Идите по Гродской до ограды со статуями апостолов и рассмотрите ярусы фасада.",
+      "de": "Folge der Grodzka bis zum Zaun mit den Aposteln und sieh dir die Geschosse der Fassade an."
+    },
+    "operator": null,
+    "official": null,
+    "next": "st-andrew-church",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "st-andrew-church",
+    "names": {
+      "zh": "圣安德肋教堂",
+      "en": "St Andrew’s Church",
+      "pl": "Kościół św. Andrzeja",
+      "ru": "Костёл Святого Андрея",
+      "de": "Andreaskirche"
+    },
+    "image": "/nearby/st-andrew-church.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_St._Andrew%2C_54_Grodzka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "ul. Grodzka 54",
+    "copy": {
+      "zh": "从使徒雕像旁向瓦维尔方向走几步，看石砌双塔。",
+      "en": "Walk a few steps toward Wawel from the apostles’ statues to the twin stone towers.",
+      "pl": "Odejdź kilka kroków od figur apostołów w stronę Wawelu, pod kamienne wieże.",
+      "ru": "Пройдите от статуй апостолов к Вавелю до двух каменных башен.",
+      "de": "Geh von den Apostelfiguren einige Schritte Richtung Wawel zu den Steintürmen."
+    },
+    "operator": null,
+    "official": null,
+    "next": "wawel-royal-castle",
+    "stop": "Wawel"
+  },
+  {
+    "slug": "szczepanski-square",
+    "names": {
+      "zh": "什切潘斯基广场",
+      "en": "Szczepański Square",
+      "pl": "Plac Szczepański",
+      "ru": "Щепаньская площадь",
+      "de": "Szczepański-Platz"
+    },
+    "image": "/nearby/szczepanski-square.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Szczepanski_square%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "address": "plac Szczepański",
+    "copy": {
+      "zh": "从环城绿带进入广场，用中央开阔处辨认艺术宫和老剧院。",
+      "en": "Enter from Planty and use the open centre to spot the Palace of Art and the Old Theatre.",
+      "pl": "Wejdź od Plant i z otwartej części placu odszukaj Pałac Sztuki oraz Stary Teatr.",
+      "ru": "Войдите со стороны Плант и найдите Дворец искусств и Старый театр из центра площади.",
+      "de": "Betritt den Platz von den Planty und suche vom offenen Zentrum Kunstpalast und Altes Theater."
+    },
+    "operator": null,
+    "official": null,
+    "next": "palace-of-art",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "palace-of-art",
+    "names": {
+      "zh": "克拉科夫艺术宫",
+      "en": "Palace of Art",
+      "pl": "Pałac Sztuki",
+      "ru": "Дворец искусств",
+      "de": "Kunstpalast"
+    },
+    "image": "/nearby/palace-of-art.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Palace_of_Art%2C_1898_design._Franciszek_M%C4%85czy%C5%84ski%2C_4_Szczepa%C5%84ski_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "plac Szczepański 4",
+    "copy": {
+      "zh": "从什切潘斯基广场走到展馆正面，先看檐口下的浮雕。",
+      "en": "Approach from Szczepański Square and look for the frieze below the cornice.",
+      "pl": "Podejdź od placu Szczepańskiego i odszukaj fryz pod gzymsem.",
+      "ru": "Подойдите со Щепаньской площади и найдите фриз под карнизом.",
+      "de": "Komm vom Szczepański-Platz und suche den Fries unter dem Gesims."
+    },
+    "operator": "Towarzystwo Przyjaciół Sztuk Pięknych w Krakowie",
+    "official": "https://palac-sztuki.krakow.pl/",
+    "next": "szczepanski-square",
+    "stop": "Teatr Bagatela"
+  },
+  {
+    "slug": "national-museum",
+    "names": {
+      "zh": "克拉科夫国家博物馆主馆",
+      "en": "National Museum Main Building",
+      "pl": "Gmach Główny Muzeum Narodowego w Krakowie",
+      "ru": "Главное здание Национального музея",
+      "de": "Hauptgebäude des Nationalmuseums"
+    },
+    "image": "/nearby/national-museum.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:GmachG%C5%82%C3%B3wnyMuzeumNarodowego-Aleja3Maja1-Krowodrza-POL%2C_Krak%C3%B3w.jpg",
+    "address": "al. 3 Maja 1",
+    "copy": {
+      "zh": "从三五月大道走主入口，先选主馆展览，再安排旁边的公园散步。",
+      "en": "Use the main entrance on 3 Maja Avenue, choose an exhibition and then leave time for the nearby park.",
+      "pl": "Wejdź głównym wejściem od alei 3 Maja, wybierz wystawę i zostaw czas na pobliski park.",
+      "ru": "Войдите с аллеи 3 Мая, выберите выставку и оставьте время на соседний парк.",
+      "de": "Nutze den Haupteingang an der Allee 3 Maja, wähle eine Ausstellung und lass Zeit für den Park."
+    },
+    "operator": "Muzeum Narodowe w Krakowie",
+    "official": "https://mnk.pl/en/practical-information/opening-hours/",
+    "next": "jordana-park",
+    "stop": "Muzeum Narodowe"
+  },
+  {
+    "slug": "jordana-park",
+    "names": {
+      "zh": "亨里克·约尔丹公园",
+      "en": "Henryk Jordan Park",
+      "pl": "Park im. Henryka Jordana",
+      "ru": "Парк Генрика Йордана",
+      "de": "Henryk-Jordan-Park"
+    },
+    "image": "/nearby/jordana-park.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Jordan%27sGarden%28small%29.jpg",
+    "address": "al. 3 Maja 11",
+    "copy": {
+      "zh": "从三五月大道进园，沿林荫路找草地、活动空间与纪念胸像。",
+      "en": "Enter from 3 Maja Avenue and follow the shaded paths to lawns, play areas and memorial busts.",
+      "pl": "Wejdź od alei 3 Maja i idź cienistymi drogami do trawników, stref zabawy i popiersi.",
+      "ru": "Войдите с аллеи 3 Мая и идите тенистыми дорожками к лужайкам, площадкам и бюстам.",
+      "de": "Komm von der Allee 3 Maja zu Wiesen, Spielflächen und Büsten unter Bäumen."
+    },
+    "operator": "Zarząd Zieleni Miejskiej w Krakowie",
+    "official": "https://bip.zzm.krakow.pl/pl/zielen/parki",
+    "next": "blonia",
+    "stop": "Park Jordana"
+  },
+  {
+    "slug": "blonia",
+    "names": {
+      "zh": "布沃尼亚大草地",
+      "en": "Kraków Błonia Meadow",
+      "pl": "Błonia Krakowskie",
+      "ru": "Краковский луг Блоня",
+      "de": "Krakauer Błonia-Wiese"
+    },
+    "image": "/nearby/blonia.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:B%C5%82onia_Park_%28view_to_E%29%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "address": "al. 3 Maja / al. Focha",
+    "copy": {
+      "zh": "沿福哈大道一侧走草地外围，可在东端接回国家博物馆。",
+      "en": "Walk the meadow perimeter along Focha Avenue and return toward the National Museum at the east end.",
+      "pl": "Idź obwodem Błoń wzdłuż alei Focha i wróć przy wschodnim końcu do muzeum.",
+      "ru": "Пройдите по краю луга вдоль аллеи Фоша и вернитесь к музею с востока.",
+      "de": "Geh am Wiesenrand entlang der Focha-Allee und kehre am Ostende zum Museum zurück."
+    },
+    "operator": null,
+    "official": null,
+    "next": "jordana-park",
+    "stop": "Cracovia Błonia"
+  },
+  {
+    "slug": "botanical-garden",
+    "names": {
+      "zh": "雅盖隆大学植物园",
+      "en": "Jagiellonian University Botanical Garden",
+      "pl": "Ogród Botaniczny Uniwersytetu Jagiellońskiego",
+      "ru": "Ботанический сад Ягеллонского университета",
+      "de": "Botanischer Garten der Jagiellonen-Universität"
+    },
+    "image": "/nearby/botanical-garden.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Ogr%C3%B3d_Botaniczny_w_Krakowie.JPG",
+    "address": "ul. Kopernika 27",
+    "copy": {
+      "zh": "从哥白尼街入园，按当季开放路线走室外种植区和温室。",
+      "en": "Enter from Kopernika and follow the seasonal visitor route through outdoor collections and glasshouses.",
+      "pl": "Wejdź od Kopernika i idź trasą sezonową przez kolekcje pod gołym niebem oraz szklarnie.",
+      "ru": "Войдите с улицы Коперника и следуйте сезонному маршруту через открытые коллекции и оранжереи.",
+      "de": "Betritt den Garten von der Kopernika und folge der Saisonroute durch Freiland und Gewächshäuser."
+    },
+    "operator": "Uniwersytet Jagielloński",
+    "official": "https://ogrod.uj.edu.pl/",
+    "next": "slowacki-theatre",
+    "stop": "Lubicz"
+  },
+  {
+    "slug": "rakowicki-cemetery",
+    "names": {
+      "zh": "拉科维茨基墓园",
+      "en": "Rakowicki Cemetery",
+      "pl": "Cmentarz Rakowicki",
+      "ru": "Раковицкое кладбище",
+      "de": "Rakowicki-Friedhof"
+    },
+    "image": "/nearby/rakowicki-cemetery.webp",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Rakowicki_Cemetery%2C_main_alley%2CKrakow%2CPoland.jpg",
+    "address": "ul. Rakowicka 26",
+    "copy": {
+      "zh": "从拉科维茨卡街正门进入，沿主道辨认墓园分区。",
+      "en": "Enter from Rakowicka and use the main avenue to orient yourself among the sections.",
+      "pl": "Wejdź od Rakowickiej i z głównej alei zorientuj się w układzie kwater.",
+      "ru": "Войдите с Раковицкой и определите расположение участков с главной аллеи.",
+      "de": "Betritt den Friedhof von der Rakowicka und orientiere dich auf der Hauptallee."
+    },
+    "operator": "Zarząd Cmentarzy Komunalnych w Krakowie",
+    "official": "https://www.zck-krakow.pl/",
+    "next": "grunwald-monument",
+    "stop": "Cmentarz Rakowicki"
   }
 ]

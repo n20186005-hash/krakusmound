@@ -3,6 +3,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { alternates, baseUrl, labels, openingHours, placeMap, placeQuery, places, visitLabels } from '@/data/nearby';
 import { editorialLabels, getPlaceEditorial, localVisitorInfo, management } from '@/data/nearby-editorial';
 import { practicalInfo, travelLabels, visitFaq } from '@/data/nearby-practical';
+import { formatReview, formatReviewDate, reviewsByPlace } from '@/data/nearby-reviews';
 import type { Locale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -39,26 +40,41 @@ export default async function PlacePage({ params }: Props) {
   const practical = practicalInfo(slug, locale, openingHours(place, locale));
   const specificQuestion = visitFaq[slug];
   const name = place.names[locale];
+  const rating = reviewsByPlace[slug];
+  const score = rating && formatReview(rating, locale);
   const editorial = getPlaceEditorial(slug, locale);
   const content = editorialLabels[locale];
   const map = placeMap(place);
   const transitUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(placeQuery(place))}&travelmode=transit`;
+  const stopUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.stop}, Kraków, Poland`)}`;
   const walkingUrl = next && slug !== 'liban-quarry'
     ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(placeQuery(place))}&destination=${encodeURIComponent(placeQuery(next))}&travelmode=walking`
     : null;
   const manager = management[slug] ?? (place.operator ? { name: place.operator, url: place.official } : null);
   const visitorSource = practical.source ?? place.official ?? manager?.url ?? localVisitorInfo[slug];
   const url = alternates(`/nearby/${slug}`, locale).canonical;
+  const nearbyUrl = alternates('/nearby', locale).canonical;
+  const related = slug === 'wawel-royal-castle' ? places.find(item => item.slug === 'planty') : undefined;
+  const crumbs = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Krakus Mound', item: `${baseUrl}/${locale}` },
+      { '@type': 'ListItem', position: 2, name: nearby, item: nearbyUrl },
+      { '@type': 'ListItem', position: 3, name, item: url },
+    ],
+  };
   const schema = {
     '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    name,
-    url,
-    alternateName: place.names.pl,
-    description: place.copy[locale],
-    hasMap: map,
-    image: baseUrl + place.image,
-    address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Kraków', addressCountry: 'PL' },
+    '@graph': [crumbs, {
+      '@type': 'TouristAttraction',
+      name,
+      url,
+      alternateName: place.names.pl,
+      description: place.copy[locale],
+      hasMap: map,
+      image: baseUrl + place.image,
+      address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Kraków', addressCountry: 'PL' },
+    }],
   };
 
   return (
@@ -71,6 +87,7 @@ export default async function PlacePage({ params }: Props) {
         <p className="mt-2">{practical.schedule}</p>
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline" href={map}>{content.map} · {name}</a>
+          {rating && <a className="underline" href={rating.url}>Tripadvisor · {score}</a>}
           <a className="underline" href={map}>{travelLabels.reviews[locale]}</a>
         </div>
       </div>
@@ -103,8 +120,9 @@ export default async function PlacePage({ params }: Props) {
             <tr><th scope="row" className="p-3">{address}</th><td className="p-3">{place.address}, Kraków</td></tr>
             <tr><th scope="row" className="p-3">{hoursHeading}</th><td className="p-3">{practical.schedule}</td></tr>
             <tr><th scope="row" className="p-3">{travelLabels.tickets[locale]}</th><td className="p-3">{practical.admission}</td></tr>
-            <tr><th scope="row" className="p-3">{travelLabels.transport[locale]}</th><td className="p-3">{place.stop}</td></tr>
+            <tr><th scope="row" className="p-3">{travelLabels.transport[locale]}</th><td className="p-3"><a className="underline" href={stopUrl}>{place.stop}</a></td></tr>
             {manager && <tr><th scope="row" className="p-3">{operator}</th><td className="p-3">{manager.name}</td></tr>}
+            {rating && <tr><th scope="row" className="p-3">{reviews}</th><td className="p-3"><a className="underline" href={rating.url}>Tripadvisor · {score}</a></td></tr>}
           </tbody>
         </table>
       </section>
@@ -114,13 +132,16 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{hoursHeading}</dt><dd>{practical.schedule}</dd></div>
           <div><dt className="font-semibold">{travelLabels.tickets[locale]}</dt><dd>{practical.admission}</dd></div>
         </dl>
-        {visitorSource && <a className="mt-3 inline-block underline" href={visitorSource}>{travelLabels.source[locale]}</a>}
+        {visitorSource && <a className="mt-3 inline-block underline" href={visitorSource}>{visitorSource.includes('.wikipedia.org/') ? travelLabels.reference[locale] : travelLabels.source[locale]}</a>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{travelLabels.transport[locale]}</h2>
         {slug === 'liban-quarry'
           ? <p>{practical.notice}</p>
-          : <a className="underline" href={transitUrl}>{transit} · {place.stop}</a>}
+          : <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline" href={stopUrl}>{place.stop}</a>
+            <a className="underline" href={transitUrl}>{transit} · {name}</a>
+          </div>}
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold" id="highlights">{travelLabels.highlights[locale]}</h2>
@@ -156,6 +177,7 @@ export default async function PlacePage({ params }: Props) {
       </section>
       <section>
         <h2 className="mb-2 font-display text-2xl font-semibold">{reviews}</h2>
+        {rating && <p className="mb-2"><a className="underline" href={rating.url}>Tripadvisor · {score}</a> · {formatReviewDate(locale)}</p>}
         <a className="underline" href={map}>{travelLabels.reviews[locale]} · {name}</a>
       </section>
       <section id="directions">
@@ -176,6 +198,7 @@ export default async function PlacePage({ params }: Props) {
           <div><dt className="font-semibold">{content.historyQuestion}</dt><dd><a className="underline" href="#highlights">{travelLabels.highlights[locale]} · {name}</a></dd></div>
         </dl>
       </section>
+      {related && <a className="block underline" href={`/${locale}/nearby/${related.slug}`}>{related.names[locale]}</a>}
       <a className="inline-block underline" href={`/${locale}/nearby`}>{more}</a>
     </article>
   );

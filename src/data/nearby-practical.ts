@@ -18,6 +18,7 @@ export const travelLabels = {
   reviews: t('查看 Google 地图评分与游客评价', 'See Google Maps ratings and visitor reviews', 'Sprawdź oceny i opinie w Mapach Google', 'Оценки и отзывы в Google Картах', 'Bewertungen auf Google Maps ansehen'),
   adult: t('普通票', 'Standard', 'Bilet normalny', 'Полный билет', 'Regulär'),
   reduced: t('优惠票', 'Reduced', 'Bilet ulgowy', 'Льготный билет', 'Ermäßigt'),
+  reference: t('查看景点资料', 'Read about this site', 'Przeczytaj o tym miejscu', 'Подробнее о месте', 'Informationen zum Ort'),
   source: t('查看当日安排', 'Check the day’s schedule', 'Sprawdź informacje na dany dzień', 'Проверить расписание на день посещения', 'Tagesaktuelle Angaben prüfen'),
   bookingQuestion: t('怎样安排入场和买票？', 'How should I plan entry and tickets?', 'Jak zaplanować wejście i zakup biletu?', 'Как спланировать вход и покупку билета?', 'Wie plane ich Einlass und Ticketkauf?'),
   noticeQuestion: t('到现场有什么需要注意？', 'What should I keep in mind on site?', 'Na co uważać na miejscu?', 'Что учесть на месте?', 'Was sollte ich vor Ort beachten?'),
@@ -40,8 +41,18 @@ function period(days: Translation, time: string): Translation {
   return t(withTime('zh'), withTime('en'), withTime('pl'), withTime('ru'), withTime('de'));
 }
 
-type Kind = 'park' | 'square' | 'bridge' | 'church' | 'synagogue' | 'museum' | 'memorial' | 'cemetery' | 'quarry' | 'fort' | 'castle';
+type Kind = 'park' | 'square' | 'bridge' | 'church' | 'synagogue' | 'museum' | 'memorial' | 'cemetery' | 'quarry' | 'fort' | 'castle' | 'tower' | 'market' | 'theatre' | 'landmark' | 'garden' | 'meadow';
+const exteriorDuringClosure = t('当前可从街上参观外观。馆内重新开放时间请查看场馆公告。', 'View the exterior from the street while rooms are closed. See the museum for reopening updates.', 'W trakcie zamknięcia obejrzyj budynek z ulicy. Termin ponownego otwarcia poda muzeum.', 'Пока залы закрыты, осмотрите здание с улицы. Дату открытия объявит музей.', 'Während der Schließung ist der Außenbau von der Straße zu sehen. Das Museum informiert über die Wiedereröffnung.');
+const outsideOrTicket = t('公共区域免费参观，收费展区另行购票。', 'Public areas are free. Buy a separate ticket for paid exhibition areas.', 'Strefy publiczne są bezpłatne. Na płatną ekspozycję kup osobny bilet.', 'Вход в общедоступные зоны свободный. На платную выставку нужен отдельный билет.', 'Öffentliche Bereiche sind frei zugänglich. Für kostenpflichtige Ausstellungen ist ein eigenes Ticket nötig.');
+const performance = t('演出场次与票价见剧院节目表。', 'See the theatre programme for performance times and prices.', 'Godziny spektakli i ceny podaje repertuar teatru.', 'Время спектаклей и цены смотрите в афише театра.', 'Spielzeiten und Preise stehen im Theaterprogramm.');
+
 const kinds: Record<Kind, Translation> = {
+  tower: t('历史塔楼', 'Historic tower', 'Zabytkowa wieża', 'Историческая башня', 'Historischer Turm'),
+  market: t('历史市场建筑', 'Historic market hall', 'Zabytkowa hala targowa', 'Исторические торговые ряды', 'Historische Markthalle'),
+  theatre: t('历史剧院', 'Historic theatre', 'Zabytkowy teatr', 'Исторический театр', 'Historisches Theater'),
+  landmark: t('历史建筑', 'Historic building', 'Zabytkowy budynek', 'Историческое здание', 'Historisches Gebäude'),
+  garden: t('植物园', 'Botanical garden', 'Ogród botaniczny', 'Ботанический сад', 'Botanischer Garten'),
+  meadow: t('城市草地', 'Urban meadow', 'Łąka miejska', 'Городской луг', 'Stadtwiese'),
   park: t('历史公园', 'Historic park', 'Park historyczny', 'Исторический парк', 'Historischer Park'),
   square: t('城市广场', 'City square', 'Plac miejski', 'Городская площадь', 'Stadtplatz'),
   bridge: t('维斯瓦河桥梁', 'Vistula bridge', 'Most nad Wisłą', 'Мост через Вислу', 'Weichselbrücke'),
@@ -61,13 +72,16 @@ const street = t('拍照或看地图时先退到边缘，给行人留出通道�
 const gallery = t('进馆先看检票入口、末次入场和拍摄标识。', 'On arrival, locate the ticket entrance and look for last-entry and photography signs.', 'Po przyjściu znajdź wejście biletowane i sprawdź godzinę ostatniego wejścia oraz zasady fotografowania.', 'На месте найдите вход по билетам и проверьте время последнего входа и правила съёмки.', 'Suche vor Ort den Ticketeingang und prüfe Hinweise zum letzten Einlass und zum Fotografieren.');
 const fenced = t('从克拉库斯丘公共步道远望，沿标识步道行走。', 'View the quarry from public paths on Krakus Mound and follow marked access routes.', 'Oglądaj kamieniołom z publicznych ścieżek kopca Krakusa i korzystaj z oznaczonych dojść.', 'Осматривайте карьер с общественных троп кургана Крака и следуйте указателям.', 'Betrachte den Steinbruch von öffentlichen Wegen am Krakus-Hügel und folge den markierten Zugängen.');
 const defaults: Record<Kind, [Translation, Translation, Translation]> = {
+  tower: [timed, ticketed, gallery], market: [timed, outsideOrTicket, street],
+  theatre: [performance, performance, gallery], landmark: [publicSpace, free, street],
+  garden: [timed, ticketed, gallery], meadow: [publicSpace, free, street],
   park: [timed, free, street], square: [publicSpace, free, street], bridge: [publicSpace, free, street],
   church: [separate, separate, worship], synagogue: [separate, separate, worship], museum: [timed, ticketed, gallery],
   memorial: [publicSpace, free, grave], cemetery: [timed, separate, grave], quarry: [fenced, free, fenced],
   fort: [separate, separate, street], castle: [seasonal, ticketed, gallery],
 };
 
-type Site = { kind: Kind; area: 'south' | 'river' | 'hill'; schedule?: Translation[]; price?: [number, number]; source?: string; notice?: Translation; admission?: Translation };
+type Site = { kind: Kind; area: 'south' | 'river' | 'hill' | 'old-town' | 'city'; schedule?: Translation[]; price?: [number, number]; source?: string; notice?: Translation; admission?: Translation };
 
 const museumHours = 'https://muzeumkrakowa.pl/en/opening-hours-and-ticket-prices';
 const communityHours = 'https://gwzkrakow.pl/en/basic-information/';
@@ -76,6 +90,37 @@ const communitySchedule = t('周日至周五，夏季 10:00–18:00，冬季 10:
 const communityNotice = t('按社群公布的开放表进入，会堂在安息日、节庆和祈祷时段另有安排。', 'Use the community’s published timetable for Sabbath, holidays and prayer times.', 'Sprawdź rozkład gminy na szabat, święta i godziny modlitw.', 'Проверьте расписание общины на шаббат, праздники и время молитв.', 'Prüfe den Gemeindeplan für Schabbat, Feiertage und Gebetszeiten.');
 
 export const siteDetails: Record<string, Site> = {
+  'planty': { kind: 'park', area: 'old-town', schedule: [publicSpace], source: "https://bip.zzm.krakow.pl/pl/zielen/parki" },
+  'main-market': { kind: 'square', area: 'old-town', source: "https://en.wikipedia.org/wiki/Main_Square%2C_Krak%C3%B3w" },
+  'st-marys-basilica': { kind: 'church', area: 'old-town', source: "https://mariacki.com/en/" },
+  'cloth-hall': { kind: 'market', area: 'old-town', schedule: [publicSpace], admission: outsideOrTicket, source: "https://mnk.pl/en/practical-information/opening-hours/" },
+  'town-hall-tower': { kind: 'tower', area: 'old-town', schedule: [exteriorDuringClosure], source: "https://muzeumkrakowa.pl/en/branches/town-hall-tower" },
+  'rynek-underground': { kind: 'museum', area: 'old-town', schedule: [t('周一、周三和周四 10:00–19:00，周二 10:00–15:00，周五至周日 10:00–20:00。每月第二个周一闭馆，末次入场在闭馆前 75 分钟。', 'Mon, Wed and Thu 10:00–19:00, Tue 10:00–15:00, Fri–Sun 10:00–20:00. Closed on the second Monday of the month. Last entry 75 minutes before closing.', 'Pon., śr. i czw. 10:00–19:00, wt. 10:00–15:00, pt.–niedz. 10:00–20:00. Drugi poniedziałek miesiąca nieczynne. Ostatnie wejście 75 minut przed zamknięciem.', 'Пн., ср. и чт. 10:00–19:00, вт. 10:00–15:00, пт.–вс. 10:00–20:00. Второй понедельник месяца закрыто. Последний вход за 75 минут до закрытия.', 'Mo., Mi. und Do. 10:00–19:00, Di. 10:00–15:00, Fr.–So. 10:00–20:00. Am zweiten Montag im Monat geschlossen. Letzter Einlass 75 Minuten vor Schluss.')], price: [45, 35], source: "https://muzeumkrakowa.pl/en/opening-hours-and-ticket-prices" },
+  'st-adalbert': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/Church_of_St._Adalbert%2C_Krak%C3%B3w" },
+  'maly-rynek': { kind: 'square', area: 'old-town', source: "https://pl.wikipedia.org/wiki/Ma%C5%82y_Rynek_w_Krakowie" },
+  'st-barbara': { kind: 'church', area: 'old-town', source: "https://swbarbara.jezuici.pl/" },
+  'barbican': { kind: 'fort', area: 'old-town', schedule: [exteriorDuringClosure], admission: outsideOrTicket, source: "https://muzeumkrakowa.pl/en/branches/barbican" },
+  'florian-gate': { kind: 'fort', area: 'old-town', schedule: [publicSpace], admission: outsideOrTicket, source: "https://muzeumkrakowa.pl/en/branches/city-defence-walls" },
+  'grunwald-monument': { kind: 'memorial', area: 'old-town', source: "https://en.wikipedia.org/wiki/Grunwald_Monument" },
+  'st-florian-church': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/St._Florian%27s_Church" },
+  'czartoryski-museum': { kind: 'museum', area: 'old-town', source: "https://mnk.pl/en/practical-information/opening-hours/" },
+  'slowacki-theatre': { kind: 'theatre', area: 'old-town', source: "https://teatrwkrakowie.pl/" },
+  'holy-cross-church': { kind: 'church', area: 'old-town', source: "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tego_Krzy%C5%BCa_w_Krakowie" },
+  'collegium-maius': { kind: 'museum', area: 'old-town', admission: t('自由参观普通票 17 PLN、优惠票 10 PLN。导览普通票 26 PLN、优惠票 14 PLN。', 'Self-guided 17 PLN standard and 10 PLN reduced. Guided 26 PLN standard and 14 PLN reduced.', 'Samodzielnie 17 PLN normalny i 10 PLN ulgowy. Z przewodnikiem 26 PLN normalny i 14 PLN ulgowy.', 'Самостоятельно 17 PLN полный и 10 PLN льготный. С гидом 26 PLN полный и 14 PLN льготный.', 'Ohne Führung 17 PLN regulär und 10 PLN ermäßigt. Mit Führung 26 PLN regulär und 14 PLN ermäßigt.'), source: "https://maius.uj.edu.pl/en/godziny-otwarcia" },
+  'st-anne-church': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/Church_of_St._Anne%2C_Krak%C3%B3w" },
+  'collegium-novum': { kind: 'landmark', area: 'old-town', source: "https://www.uj.edu.pl/" },
+  'franciscan-basilica': { kind: 'church', area: 'old-town', source: "https://franciszkanska.pl/" },
+  'dominican-basilica': { kind: 'church', area: 'old-town', source: "https://krakow.dominikanie.pl/" },
+  'bishops-palace': { kind: 'landmark', area: 'old-town', source: "https://diecezja.pl/" },
+  'st-peter-paul': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Church%2C_Krak%C3%B3w" },
+  'st-andrew-church': { kind: 'church', area: 'old-town', source: "https://en.wikipedia.org/wiki/St._Andrew%27s_Church%2C_Krak%C3%B3w" },
+  'szczepanski-square': { kind: 'square', area: 'old-town', source: "https://pl.wikipedia.org/wiki/Plac_Szczepa%C5%84ski_w_Krakowie" },
+  'palace-of-art': { kind: 'museum', area: 'old-town', source: "https://palac-sztuki.krakow.pl/" },
+  'national-museum': { kind: 'museum', area: 'city', source: "https://mnk.pl/en/practical-information/opening-hours/" },
+  'jordana-park': { kind: 'park', area: 'city', source: "https://bip.zzm.krakow.pl/pl/zielen/parki" },
+  'blonia': { kind: 'meadow', area: 'city', source: "https://en.wikipedia.org/wiki/B%C5%82onia_Park" },
+  'botanical-garden': { kind: 'garden', area: 'city', source: "https://ogrod.uj.edu.pl/" },
+  'rakowicki-cemetery': { kind: 'cemetery', area: 'city', source: "https://www.zck-krakow.pl/" },
   'bednarski-park': { kind: 'park', area: 'south', source: 'https://bip.zzm.krakow.pl/pl/lista-parkow/243-park-im-wojciecha-bednarskiego?format=html' },
   'st-joseph-church': { kind: 'church', area: 'south', source: 'https://jozef.diecezja.pl/ogloszenia-parafialne/' },
   'st-benedict-church': { kind: 'church', area: 'south' },
@@ -89,10 +134,10 @@ export const siteDetails: Record<string, Site> = {
   'museum-of-podgorze': { kind: 'museum', area: 'south', schedule: [t('周三 11:00–19:00，周四至周日 10:00–17:00', 'Wed 11:00–19:00, Thu–Sun 10:00–17:00', 'Śr. 11:00–19:00, czw.–niedz. 10:00–17:00', 'Ср. 11:00–19:00, чт.–вс. 10:00–17:00', 'Mi. 11:00–19:00, Do.–So. 10:00–17:00')], price: [22, 16], source: museumHours },
   'schindler-factory': { kind: 'museum', area: 'south', schedule: [period(mon, '10:00–15:00'), period(tueSun, '09:00–20:00'), t('每月首个周二闭馆，末次入场为闭馆前 90 分钟。', 'Closed on the first Tuesday of each month. Last entry is 90 minutes before closing.', 'Pierwszy wtorek miesiąca nieczynne. Ostatnie wejście 90 minut przed zamknięciem.', 'Закрыто в первый вторник месяца. Последний вход за 90 минут до закрытия.', 'Am ersten Dienstag im Monat geschlossen. Letzter Einlass 90 Minuten vor Schließung.')], price: [60, 45], source: 'https://www.muzeumkrakowa.pl/en/branches/oskar-schindlers-enamel-factory' },
   mocak: { kind: 'museum', area: 'south', price: [30, 20], source: 'https://en.mocak.pl/tickets' },
-  cricoteka: { kind: 'museum', area: 'south', source: 'https://cricoteka.pl/en_us/for-visitors/', admission: t('常设展免费，临展普通票 20 PLN、优惠票 15 PLN。', 'Permanent exhibition free. Temporary exhibitions 20 PLN standard, 15 PLN reduced.', 'Wystawa stała bezpłatna. Wystawy czasowe 20 PLN, ulgowe 15 PLN.', 'Постоянная выставка бесплатна. Временные выставки 20 PLN, льготный билет 15 PLN.', 'Dauerausstellung frei. Wechselausstellungen 20 PLN, ermäßigt 15 PLN.') },
+  cricoteka: { kind: 'museum', area: 'south', schedule: [period(tueSun, '11:00–19:00'), t('最晚 18:45 入场。', 'Last admission 18:45.', 'Ostatnie wejście 18:45.', 'Последний вход в 18:45.', 'Letzter Einlass um 18:45.')], source: 'https://cricoteka.pl/en_us/for-visitors/practical-information/', admission: t('常设展免费，临展普通票 20 PLN、优惠票 15 PLN。', 'Permanent exhibition free. Temporary exhibitions 20 PLN standard, 15 PLN reduced.', 'Wystawa stała bezpłatna. Wystawy czasowe 20 PLN, ulgowe 15 PLN.', 'Постоянная выставка бесплатна. Временные выставки 20 PLN, льготный билет 15 PLN.', 'Dauerausstellung frei. Wechselausstellungen 20 PLN, ermäßigt 15 PLN.') },
   'bernatek-footbridge': { kind: 'bridge', area: 'river' },
   'pilsudski-bridge': { kind: 'bridge', area: 'river' },
-  'ethnographic-museum': { kind: 'museum', area: 'river', price: [20, 15], source: 'https://etnomuzeum.eu/tickets' },
+  'ethnographic-museum': { kind: 'museum', area: 'river', schedule: [period(tueSun, '10:00–18:00'), t('最晚 17:30 入场。', 'Last admission 17:30.', 'Ostatnie wejście 17:30.', 'Последний вход в 17:30.', 'Letzter Einlass um 17:30.')], price: [20, 15], source: 'https://etnomuzeum.eu/tickets' },
   'engineering-museum': { kind: 'museum', area: 'river', schedule: [period(tueSun, '10:00–18:00')], source: 'https://www.mit.krakow.pl/en/opening-hours-ticket-prices-and-discounts-at-the-depot/' },
   'old-synagogue': { kind: 'synagogue', area: 'river', schedule: [period(mon, '10:00–15:00'), period(tueSun, '09:00–17:00')], price: [22, 16], source: museumHours, notice: gallery },
   'remuh-synagogue': { kind: 'synagogue', area: 'river', schedule: [communitySchedule], source: communityHours, notice: communityNotice, admission: ticketed },
@@ -100,7 +145,7 @@ export const siteDetails: Record<string, Site> = {
   'kupa-synagogue': { kind: 'synagogue', area: 'river', schedule: [communitySchedule], source: communityHours, notice: communityNotice, admission: ticketed },
   'tempel-synagogue': { kind: 'synagogue', area: 'river', schedule: [communitySchedule], source: communityHours, notice: communityNotice, admission: ticketed },
   'high-synagogue': { kind: 'synagogue', area: 'river' },
-  'popper-synagogue': { kind: 'synagogue', area: 'river' },
+  'popper-synagogue': { kind: 'synagogue', area: 'river', source: 'https://austeria.pl/w-synagodze-poppera-przy-ul-szerokiej-16/', schedule: [t('室内现为书店，逛店时间见书店公告。', 'The interior now houses a bookshop. See the shop for opening times.', 'We wnętrzu działa księgarnia. Godziny podaje księgarnia.', 'Внутри работает книжный магазин. Часы указаны на его сайте.', 'Im Inneren befindet sich eine Buchhandlung. Die Öffnungszeiten stehen auf ihrer Website.')], admission: t('由书店入口进入，沿街可看建筑外观。', 'Use the bookshop entrance for the interior or see the exterior from the street.', 'Do wnętrza wejdź przez księgarnię. Elewację widać z ulicy.', 'Вход внутрь через книжный магазин. Фасад виден с улицы.', 'Der Zugang führt durch die Buchhandlung. Die Fassade ist von der Straße zu sehen.') },
   'new-jewish-cemetery': { kind: 'cemetery', area: 'river', source: 'https://gwzkrakow.pl/en/cemeteries/' },
   'galicia-jewish-museum': { kind: 'museum', area: 'river', schedule: [period(daily, '10:00–18:00')], price: [35, 25], source: 'https://galiciajewishmuseum.org/en/visit/practical-information/' },
   'plac-nowy': { kind: 'square', area: 'river' },
@@ -111,11 +156,13 @@ export const siteDetails: Record<string, Site> = {
   manggha: { kind: 'museum', area: 'hill', schedule: [period(tueSun, '10:00–18:00')], price: [30, 20], source: 'https://manggha.pl/en/access-admission' },
   'wawel-royal-castle': { kind: 'castle', area: 'hill', source: 'https://wawel.krakow.pl/en/explore' },
   'wawel-cathedral': { kind: 'church', area: 'hill', schedule: [cathedralHours], price: [26, 18], source: 'https://www.katedra-wawelska.pl/en/katedra-wawelska/zaplanuj-wizyte/' },
-  'sandomierska-tower': { kind: 'castle', area: 'hill' },
-  'dragons-den': { kind: 'castle', area: 'hill' },
+  'sandomierska-tower': { kind: 'castle', area: 'hill', source: 'https://wawel.krakow.pl/wystawa-stala/baszta-sandomierska' },
+  'dragons-den': { kind: 'castle', area: 'hill', source: 'https://wawel.krakow.pl/en/route/looking-for-the-dragon' },
 };
 
 const stays: Record<Site['area'], Translation> = {
+  'old-town': t('住在环城绿带内侧可步行串联老城景点。想在早晨上土丘，从老城南端出发较方便。', 'Stay inside the Planty ring to walk between Old Town sights. The southern end is convenient for a morning visit to the mound.', 'Nocleg wewnątrz Plant ułatwia spacery po Starym Mieście. Na poranne wyjście na kopiec wybierz południową część.', 'Жильё внутри кольца Плант удобно для прогулок по Старому городу. Для утреннего похода на курган подойдёт южная часть.', 'Innerhalb der Planty erreichst du die Altstadtziele zu Fuß. Für einen frühen Hügelbesuch ist der Südteil günstig.'),
+  city: t('把住宿放在有电车换乘的老城边缘，白天逛公园或博物馆，另留半天去河南岸土丘。', 'Choose a base by a tram interchange at the edge of the Old Town. Visit the park or museum by day and set aside a separate half-day for the mound across the river.', 'Nocuj przy węźle tramwajowym na skraju Starego Miasta. Po wizycie w parku lub muzeum przeznacz osobne pół dnia na kopiec za Wisłą.', 'Остановитесь у трамвайной пересадки на краю Старого города. После парка или музея посвятите отдельные полдня кургану за Вислой.', 'Übernachte an einem Straßenbahnknoten am Altstadtrand. Plane nach Park oder Museum einen eigenen halben Tag für den Hügel auf der anderen Flussseite.'),
   south: t('把波德古热或扎布沃切作为落脚区，适合把河南岸的博物馆和土丘安排在同一天。', 'Base yourself in Podgórze or Zabłocie to combine south-bank museums with the mound in one day.', 'Nocleg na Podgórzu lub Zabłociu ułatwi połączenie muzeów na południowym brzegu z kopcem w jeden dzień.', 'Остановитесь в Подгуже или Заблоче, чтобы за день совместить музеи южного берега и курган.', 'Übernachte in Podgórze oder Zabłocie, wenn Südufermuseen und Hügel auf demselben Tagesplan stehen.'),
   river: t('住卡齐米日便于串联会堂和河岸。次日去土丘，可从贝尔纳泰克步行桥一带过河。', 'Kazimierz suits a synagogue-and-river itinerary. Cross near the Bernatek footbridge for the mound the next day.', 'Nocleg na Kazimierzu ułatwia zwiedzanie synagog i bulwarów. Nazajutrz przejdź przez Wisłę w rejonie kładki Bernatka.', 'Казимеж удобен для прогулок по синагогам и набережной. На следующий день перейдите Вислу у моста Бернатека.', 'Kazimierz eignet sich für Synagogen und Uferwege. Am nächsten Tag kannst du nahe dem Bernatek-Steg zum Hügel hinübergehen.'),
   hill: t('计划赶瓦维尔山的早场时，优先选斯特拉多姆或老城南侧住宿。想先逛对岸的芒加博物馆，可住登布尼基。', 'Choose Stradom or the southern Old Town for an early Wawel slot. Dębniki suits starting across the river at Manggha.', 'Na wczesne wejście na Wawel wybierz Stradom lub południe Starego Miasta. Na start po drugiej stronie rzeki, w Manggha, wybierz Dębniki.', 'Для раннего визита на Вавель подойдут Страдом или юг Старого города. Если начинаете с музея Манггха за рекой, выберите Дембники.', 'Für einen frühen Wawel-Termin eignen sich Stradom oder die südliche Altstadt. Beginnt dein Tag am Manggha-Museum, passt Dębniki.'),
