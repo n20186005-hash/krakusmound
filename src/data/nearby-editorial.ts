@@ -36,6 +36,13 @@ export const management: Record<string, { name: string; url: string }> = {
   'new-jewish-cemetery': { name: jewishCommunity, url: 'https://gwzkrakow.pl/en/cemeteries/' },
   'popper-synagogue': { name: 'Księgarnia Wydawnictwa Austeria', url: 'https://austeria.pl/w-synagodze-poppera-przy-ul-szerokiej-16/' },
   'plac-nowy': { name: 'Przedsiębiorstwo Handlowo-Usługowe „Kazimierz” Sp. z o.o.', url: 'https://www.bip.krakow.pl/?bip_id=1&mmi=10163' },
+  'st-adalbert': { name: 'Rektorat św. Wojciecha Biskupa i Męczennika', url: 'https://diecezja.pl/parafie/krakow-rektorat-kosciola-sw-wojciecha-bm/' },
+  'st-florian-church': { name: 'Parafia św. Floriana w Krakowie', url: 'https://diecezja.pl/parafie/krakow-parafia-sw-floriana/' },
+  'holy-cross-church': { name: 'Parafia Świętego Krzyża w Krakowie', url: 'https://diecezja.pl/parafie/krakow-parafia-swietego-krzyza/' },
+  'st-anne-church': { name: 'Parafia św. Anny w Krakowie', url: 'https://diecezja.pl/parafie/krakow-parafia-sw-anny/' },
+  'st-peter-paul': { name: 'Parafia Wszystkich Świętych w Krakowie', url: 'https://katecheza.diecezja.pl/parafie/krakow-parafia-wszystkich-swietych/' },
+  'st-andrew-church': { name: 'Klasztor Sióstr Klarysek w Krakowie', url: 'https://diecezja.pl/parafie/kosciol-sw-andrzeja-apostola/' },
+  blonia: { name: 'Zarząd Zieleni Miejskiej w Krakowie', url: 'https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=131760#page=3' },
 };
 
 export const localVisitorInfo: Record<string, string> = {
